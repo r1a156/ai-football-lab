@@ -3,8 +3,8 @@
   "version": "10.0.0",
   "sourceMarker": "V10_R15F_R3_FINAL_COGNITIVE_PORTFOLIO",
   "mode": "recovery-day",
-  "startedAt": "2026-11-28T21:17:21Z",
-  "finishedAt": "2026-11-28T21:28:38Z",
+  "startedAt": "2026-11-29T02:22:21Z",
+  "finishedAt": "2026-11-29T02:32:39Z",
   "diagnostics": {
     "history": {
       "status": "FREE_DATA_MESH",
@@ -17,8 +17,8 @@
           "STATSBOMB_OPEN_DATA": "GREEN",
           "CLUBELO": "RED"
         },
-        "ingested": 11141,
-        "duplicates": 11141,
+        "ingested": 10072,
+        "duplicates": 10072,
         "historyMatches": 18996,
         "coverageStart": "2019-06-01T00:00:00Z",
         "coverageEnd": "2027-05-30T00:00:00Z"
@@ -34,8 +34,8 @@
         "STATSBOMB_OPEN_DATA": "GREEN",
         "CLUBELO": "RED"
       },
-      "ingested": 11141,
-      "duplicates": 11141,
+      "ingested": 10072,
+      "duplicates": 10072,
       "historyMatches": 18996,
       "coverageStart": "2019-06-01T00:00:00Z",
       "coverageEnd": "2027-05-30T00:00:00Z"
@@ -44,7 +44,7 @@
       "status": "GREEN",
       "requests": 44,
       "matchesAdded": 44,
-      "historyMatches": 18996,
+      "historyMatches": 18998,
       "errors": [
         "136449:HTTPError",
         "136466:HTTPError",
@@ -85,19 +85,19 @@
       "operationalDateLocal": "2026-11-28",
       "operationalWindowStart": "2026-11-28T05:00:00Z",
       "operationalWindowEnd": "2026-11-29T05:00:00Z",
-      "queryWindowStart": "2026-11-28T22:02:21Z",
+      "queryWindowStart": "2026-11-29T03:07:21Z",
       "queryWindowEnd": "2026-11-29T05:00:00Z",
-      "searchWindowMaximumEnd": "2026-12-01T22:02:21Z",
+      "searchWindowMaximumEnd": "2026-12-02T03:07:21Z",
       "windowStartLocal": "2026-11-28T08:00:00+03:00",
       "windowEndLocal": "2026-11-29T08:00:00+03:00",
       "durationHours": 24,
       "searchHorizonHours": 72,
       "policy": "ROLLING_PREMATCH_HORIZON_72H_BREADTH_FIRST",
       "calendarWindowStart": "2026-11-28T05:00:00Z",
-      "selectionWindowStart": "2026-11-28T22:02:21Z",
+      "selectionWindowStart": "2026-11-29T03:07:21Z",
       "selectionWindowEnd": "2026-11-29T05:00:00Z",
-      "activeFootballCompetitions": 45,
-      "events": 31,
+      "activeFootballCompetitions": 43,
+      "events": 8,
       "targetEvents": 120,
       "targetReached": false,
       "stagesUsed": 1,
@@ -107,44 +107,30 @@
           "name": "CURRENT_OPERATIONAL_REMAINDER",
           "start": "2026-11-28T05:00:00Z",
           "end": "2026-11-29T05:00:00Z",
-          "newEvents": 31,
-          "cumulativeEvents": 31,
+          "newEvents": 8,
+          "cumulativeEvents": 8,
           "providerErrors": 0
         }
       ],
-      "sportKeysWithEvents": 19,
+      "sportKeysWithEvents": 5,
       "eventsBySportKey": {
-        "soccer_poland_ekstraklasa": 1,
-        "soccer_switzerland_superleague": 1,
-        "soccer_germany_bundesliga2": 1,
-        "soccer_usa_mls": 5,
-        "soccer_belgium_first_div": 2,
-        "soccer_france_ligue_one": 4,
-        "soccer_italy_serie_a": 1,
-        "soccer_spain_segunda_division": 1,
-        "soccer_spain_la_liga": 1,
-        "soccer_netherlands_eredivisie": 1,
-        "soccer_conmebol_copa_libertadores": 1,
-        "soccer_portugal_primeira_liga": 1,
-        "soccer_chile_campeonato": 2,
-        "soccer_argentina_primera_division": 2,
-        "soccer_brazil_serie_b": 1,
-        "soccer_brazil_campeonato": 1,
+        "soccer_argentina_primera_division": 1,
         "soccer_mexico_ligamx": 2,
+        "soccer_usa_mls": 2,
         "soccer_japan_j_league": 2,
         "soccer_korea_kleague1": 1
       },
       "errors": [],
-      "allDiscoveredEvents": 31,
-      "currentOperationalEvents": 11,
-      "excludedFutureOperationalEvents": 20,
+      "allDiscoveredEvents": 8,
+      "currentOperationalEvents": 2,
+      "excludedFutureOperationalEvents": 6,
       "publicationWindowPolicy": "CURRENT_MOSCOW_OPERATIONAL_24H_ONLY"
     },
     "quotaPlan": {
       "freeMonthlyMode": true,
       "quotaRemainingBeforeOdds": 0,
       "quotaHardReserve": 0,
-      "daysLeftInQuotaPeriod": 3,
+      "daysLeftInQuotaPeriod": 2,
       "dailyFairShare": 1,
       "dailyConfiguredBudget": 18,
       "dailyAvailableBeforeFeatured": 0,
@@ -157,12 +143,12 @@
       "portfolioCompletionBurstReasons": [
         "ADVANCED_RECOVERY_RESERVED_BEFORE_COMPETITION_BURST"
       ],
-      "minimumCompetitionsForPortfolio": 3,
-      "maximumCompetitionsForPortfolio": 6,
+      "minimumCompetitionsForPortfolio": 2,
+      "maximumCompetitionsForPortfolio": 2,
       "featuredCostPerCompetition": 2,
-      "competitionsWithEvents": 6,
+      "competitionsWithEvents": 2,
       "competitionsSelected": 0,
-      "competitionsDeferredByQuota": 6,
+      "competitionsDeferredByQuota": 2,
       "estimatedFeaturedCost": 0,
       "projectedEventsWithOdds": 0,
       "projectedHistoryCoveredEvents": 0,
@@ -171,17 +157,13 @@
       "candidateCompletionTarget": 84,
       "targetHistoryCoveredEvents": 15,
       "rankedCompetitionKeys": [
-        "soccer_brazil_serie_b",
-        "soccer_brazil_campeonato",
-        "soccer_argentina_primera_division",
         "soccer_mexico_ligamx",
-        "soccer_usa_mls",
-        "soccer_chile_campeonato"
+        "soccer_usa_mls"
       ],
       "initialCompetitionKeys": [],
       "completionCompetitionKeys": [],
       "completionRounds": [],
-      "allEventsHistoricallyInspected": 11,
+      "allEventsHistoricallyInspected": 2,
       "competitionKeysSelected": [],
       "portfolioCompletionBurstActual": false,
       "featuredEventsCollected": 0,
@@ -290,277 +272,265 @@
         "provider": "THE_ODDS_API",
         "label": "ODDS_SPORTS",
         "status": 200,
-        "elapsedSeconds": 0.243
+        "elapsedSeconds": 0.113
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_argentina_primera_division",
         "status": 200,
-        "elapsedSeconds": 0.18
+        "elapsedSeconds": 0.059
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_australia_aleague",
         "status": 200,
-        "elapsedSeconds": 0.222
+        "elapsedSeconds": 0.067
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_austria_bundesliga",
         "status": 200,
-        "elapsedSeconds": 0.176
+        "elapsedSeconds": 0.102
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_belgium_first_div",
         "status": 200,
-        "elapsedSeconds": 0.218
+        "elapsedSeconds": 0.067
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_brazil_campeonato",
         "status": 200,
-        "elapsedSeconds": 0.16
-      },
-      {
-        "provider": "THE_ODDS_API",
-        "label": "EVENTS:soccer_brazil_serie_b",
-        "status": 200,
-        "elapsedSeconds": 0.106
+        "elapsedSeconds": 0.071
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_chile_campeonato",
         "status": 200,
-        "elapsedSeconds": 0.104
-      },
-      {
-        "provider": "THE_ODDS_API",
-        "label": "EVENTS:soccer_conmebol_copa_libertadores",
-        "status": 200,
-        "elapsedSeconds": 0.128
+        "elapsedSeconds": 0.067
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_denmark_superliga",
         "status": 200,
-        "elapsedSeconds": 0.101
+        "elapsedSeconds": 0.061
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_efl_champ",
         "status": 200,
-        "elapsedSeconds": 0.165
+        "elapsedSeconds": 0.081
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_england_efl_cup",
         "status": 200,
-        "elapsedSeconds": 0.146
+        "elapsedSeconds": 0.065
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_england_league1",
         "status": 200,
-        "elapsedSeconds": 0.103
+        "elapsedSeconds": 0.062
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_england_league2",
         "status": 200,
-        "elapsedSeconds": 0.111
+        "elapsedSeconds": 0.068
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_epl",
         "status": 200,
-        "elapsedSeconds": 0.121
+        "elapsedSeconds": 0.067
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_fa_cup",
         "status": 200,
-        "elapsedSeconds": 0.17
+        "elapsedSeconds": 0.079
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_france_coupe_de_france",
         "status": 200,
-        "elapsedSeconds": 0.103
+        "elapsedSeconds": 0.086
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_france_ligue_one",
         "status": 200,
-        "elapsedSeconds": 0.133
+        "elapsedSeconds": 0.063
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_france_ligue_two",
         "status": 200,
-        "elapsedSeconds": 0.113
+        "elapsedSeconds": 0.061
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_germany_bundesliga",
         "status": 200,
-        "elapsedSeconds": 0.092
+        "elapsedSeconds": 0.073
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_germany_bundesliga2",
         "status": 200,
-        "elapsedSeconds": 0.108
+        "elapsedSeconds": 0.058
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_germany_dfb_pokal",
         "status": 200,
-        "elapsedSeconds": 0.097
+        "elapsedSeconds": 0.062
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_germany_liga3",
         "status": 200,
-        "elapsedSeconds": 0.102
+        "elapsedSeconds": 0.069
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_greece_super_league",
         "status": 200,
-        "elapsedSeconds": 0.087
+        "elapsedSeconds": 0.061
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_italy_coppa_italia",
         "status": 200,
-        "elapsedSeconds": 0.099
+        "elapsedSeconds": 0.074
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_italy_serie_a",
         "status": 200,
-        "elapsedSeconds": 0.108
+        "elapsedSeconds": 0.062
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_italy_serie_b",
         "status": 200,
-        "elapsedSeconds": 0.096
+        "elapsedSeconds": 0.077
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_japan_j_league",
         "status": 200,
-        "elapsedSeconds": 0.108
+        "elapsedSeconds": 0.105
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_korea_kleague1",
         "status": 200,
-        "elapsedSeconds": 0.088
+        "elapsedSeconds": 0.071
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_mexico_ligamx",
         "status": 200,
-        "elapsedSeconds": 0.111
+        "elapsedSeconds": 0.071
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_netherlands_eredivisie",
         "status": 200,
-        "elapsedSeconds": 0.105
+        "elapsedSeconds": 0.068
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_norway_eliteserien",
         "status": 200,
-        "elapsedSeconds": 0.103
+        "elapsedSeconds": 0.071
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_poland_ekstraklasa",
         "status": 200,
-        "elapsedSeconds": 0.101
+        "elapsedSeconds": 0.062
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_portugal_primeira_liga",
         "status": 200,
-        "elapsedSeconds": 0.109
+        "elapsedSeconds": 0.063
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_saudi_arabia_pro_league",
         "status": 200,
-        "elapsedSeconds": 0.112
+        "elapsedSeconds": 0.072
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_spain_la_liga",
         "status": 200,
-        "elapsedSeconds": 0.108
+        "elapsedSeconds": 0.063
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_spain_segunda_division",
         "status": 200,
-        "elapsedSeconds": 0.095
+        "elapsedSeconds": 0.069
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_spl",
         "status": 200,
-        "elapsedSeconds": 0.105
+        "elapsedSeconds": 0.06
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_sweden_allsvenskan",
         "status": 200,
-        "elapsedSeconds": 0.12
+        "elapsedSeconds": 0.059
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_switzerland_superleague",
         "status": 200,
-        "elapsedSeconds": 0.11
+        "elapsedSeconds": 0.072
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_turkey_super_league",
         "status": 200,
-        "elapsedSeconds": 0.095
+        "elapsedSeconds": 0.067
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_uefa_champs_league",
         "status": 200,
-        "elapsedSeconds": 0.103
+        "elapsedSeconds": 0.065
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_uefa_europa_conference_league",
         "status": 200,
-        "elapsedSeconds": 0.09
+        "elapsedSeconds": 0.076
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_uefa_europa_league",
         "status": 200,
-        "elapsedSeconds": 0.094
+        "elapsedSeconds": 0.069
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_uefa_nations_league",
         "status": 200,
-        "elapsedSeconds": 0.192
+        "elapsedSeconds": 0.064
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_usa_mls",
         "status": 200,
-        "elapsedSeconds": 0.096
+        "elapsedSeconds": 0.063
       }
     ],
     "quota": {
@@ -596,7 +566,7 @@
       "status": "UNAVAILABLE",
       "mode": "OBSERVATIONAL_SOURCE_INCOMPLETE",
       "confirmedEvents": 0,
-      "sourceUpdatedAt": "2026-11-28T21:28:38Z"
+      "sourceUpdatedAt": "2026-11-29T02:32:39Z"
     },
     "oddsProviderStatus": "LIMIT",
     "lossDiagnostics": {
