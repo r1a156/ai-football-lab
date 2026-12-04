@@ -1,7 +1,7 @@
 {
   "version": "10.0.0",
   "sourceMarker": "V10_R15F_R3_FINAL_COGNITIVE_PORTFOLIO",
-  "updatedAt": "2026-12-04T17:11:54Z",
+  "updatedAt": "2026-12-04T23:57:28Z",
   "analysisDateLocal": "2026-12-04",
   "batch": {
     "version": 1,
@@ -144,10 +144,10 @@
     "updatedAt": "2026-12-04T05:55:10Z"
   },
   "lossDiagnostics": {
-    "settledFinancialEntriesAudited": 50,
+    "settledFinancialEntriesAudited": 52,
     "recordLookupFailures": 0,
     "duplicateLedgerRecordIds": 0,
-    "auditedLedgerProfit": -6409.25,
+    "auditedLedgerProfit": -7270.07,
     "historicalNegativeConservativeEv": {
       "count": 20,
       "profit": -4514.09,
@@ -156,10 +156,10 @@
     "mostNegativeMarketFamilies": [
       {
         "name": "TOTAL",
-        "count": 38,
+        "count": 40,
         "won": 16,
-        "lost": 18,
-        "profit": -9199.3,
+        "lost": 20,
+        "profit": -10060.12,
         "sampleSufficientForConclusion": true
       },
       {
@@ -229,6 +229,14 @@
         "sampleSufficientForConclusion": false
       },
       {
+        "name": "Тотал больше 2.5",
+        "count": 7,
+        "won": 3,
+        "lost": 4,
+        "profit": -820.9,
+        "sampleSufficientForConclusion": false
+      },
+      {
         "name": "Победа Реннес",
         "count": 1,
         "won": 0,
@@ -250,14 +258,6 @@
         "won": 0,
         "lost": 0,
         "profit": 0.0,
-        "sampleSufficientForConclusion": false
-      },
-      {
-        "name": "Тотал больше 2.5",
-        "count": 5,
-        "won": 3,
-        "lost": 2,
-        "profit": 39.92,
         "sampleSufficientForConclusion": false
       },
       {
@@ -335,19 +335,19 @@
         "sampleSufficientForConclusion": false
       },
       {
+        "name": "Чемпионшип",
+        "count": 5,
+        "won": 1,
+        "lost": 4,
+        "profit": -1869.24,
+        "sampleSufficientForConclusion": false
+      },
+      {
         "name": "Лига 2",
         "count": 2,
         "won": 0,
         "lost": 2,
         "profit": -1620.48,
-        "sampleSufficientForConclusion": false
-      },
-      {
-        "name": "Чемпионшип",
-        "count": 4,
-        "won": 1,
-        "lost": 3,
-        "profit": -1438.83,
         "sampleSufficientForConclusion": false
       },
       {
@@ -395,11 +395,11 @@
   },
   "bank": {
     "starting": 10000,
-    "current": 4304.08,
+    "current": 3443.26,
     "stakePercent": 10,
-    "roi": -56.96,
-    "maxDrawdown": 75.11,
-    "activeExposure": 860.82,
+    "roi": -65.57,
+    "maxDrawdown": 80.09,
+    "activeExposure": 0,
     "history": [
       {
         "date": "2026-07-17",
@@ -929,12 +929,32 @@
         "eventId": "754fd36ffe7b5a7fcd922576da8b0c8a",
         "match": "Cruzeiro — Bahia",
         "profit": -538.01
+      },
+      {
+        "date": "2026-12-04",
+        "timestamp": "2026-12-04T23:57:28Z",
+        "value": 3873.67,
+        "event": "PREDICTION_LOST",
+        "recordId": "ranked-f8ac1e0df57f09d6ada9",
+        "eventId": "bb7e0cbeb7030e0c954aa0aeb5d1e8ee",
+        "match": "Sheffield United — West Ham United",
+        "profit": -430.41
+      },
+      {
+        "date": "2026-12-04",
+        "timestamp": "2026-12-04T23:57:28Z",
+        "value": 3443.26,
+        "event": "PREDICTION_LOST",
+        "recordId": "ranked-e55736bc852a06624ffb",
+        "eventId": "7a3763ed676aa657abff78f841bb851c",
+        "match": "Bologna — AS Roma",
+        "profit": -430.41
       }
     ],
-    "placedAmount": 860.82,
-    "activeBetsCount": 3,
+    "placedAmount": 0,
+    "activeBetsCount": 0,
     "available": 3443.26,
-    "closedBalance": 4304.08,
+    "closedBalance": 3443.26,
     "mode": "ACTIVE_SINGLE_BANK",
     "policy": "TOP_THREE_SINGLE_BETS_TEN_PERCENT_EACH",
     "policyEffectiveAt": "2026-10-07T07:44:56Z",
@@ -1542,10 +1562,10 @@
           }
         }
       ],
-      "status": "pending",
-      "score": "",
+      "status": "lost",
+      "score": "1:1",
       "publishedAt": "2026-12-04T05:55:10Z",
-      "settledAt": null,
+      "settledAt": "2026-12-04T23:57:28Z",
       "isBestBet": true,
       "stake": 0.0,
       "profit": 0.0,
@@ -1931,9 +1951,14 @@
       "batchSequence": 75,
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
-      "statusLabel": "Ожидается",
-      "settlementLastAttemptAt": "2026-12-04T17:11:54Z",
-      "settlementAttempts": 5
+      "statusLabel": "Проигрыш",
+      "settlementLastAttemptAt": "2026-12-04T23:57:28Z",
+      "settlementAttempts": 6,
+      "homeScore": 1,
+      "awayScore": 1,
+      "settlementSource": "THE_ODDS_API_SCORES",
+      "resultVisible": true,
+      "resultUpdatedAt": "2026-12-04T23:57:28Z"
     },
     {
       "id": "analysis-59a12f3a24fe019271e8",
@@ -2491,10 +2516,10 @@
           }
         }
       ],
-      "status": "pending",
-      "score": "",
+      "status": "lost",
+      "score": "1:0",
       "publishedAt": "2026-12-04T05:55:10Z",
-      "settledAt": null,
+      "settledAt": "2026-12-04T23:57:28Z",
       "isBestBet": true,
       "stake": 0.0,
       "profit": 0.0,
@@ -2878,9 +2903,14 @@
       "batchSequence": 75,
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
-      "statusLabel": "Ожидается",
-      "settlementLastAttemptAt": "2026-12-04T17:11:54Z",
-      "settlementAttempts": 5
+      "statusLabel": "Проигрыш",
+      "settlementLastAttemptAt": "2026-12-04T23:57:28Z",
+      "settlementAttempts": 6,
+      "homeScore": 1,
+      "awayScore": 0,
+      "settlementSource": "THE_ODDS_API_SCORES",
+      "resultVisible": true,
+      "resultUpdatedAt": "2026-12-04T23:57:28Z"
     },
     {
       "id": "analysis-8a67c9e2ccbcc13a50cb",
@@ -3478,10 +3508,10 @@
           }
         }
       ],
-      "status": "pending",
-      "score": "",
+      "status": "lost",
+      "score": "0:2",
       "publishedAt": "2026-12-04T05:55:10Z",
-      "settledAt": null,
+      "settledAt": "2026-12-04T23:57:28Z",
       "isBestBet": true,
       "stake": 0.0,
       "profit": 0.0,
@@ -3872,9 +3902,14 @@
       "batchSequence": 75,
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
-      "statusLabel": "Ожидается",
-      "settlementLastAttemptAt": "2026-12-04T17:11:54Z",
-      "settlementAttempts": 5
+      "statusLabel": "Проигрыш",
+      "settlementLastAttemptAt": "2026-12-04T23:57:28Z",
+      "settlementAttempts": 6,
+      "homeScore": 0,
+      "awayScore": 2,
+      "settlementSource": "THE_ODDS_API_SCORES",
+      "resultVisible": true,
+      "resultUpdatedAt": "2026-12-04T23:57:28Z"
     },
     {
       "id": "analysis-acac0ab08bdf435d9f3a",
@@ -4432,10 +4467,10 @@
           }
         }
       ],
-      "status": "pending",
-      "score": "",
+      "status": "lost",
+      "score": "2:2",
       "publishedAt": "2026-12-04T05:55:10Z",
-      "settledAt": null,
+      "settledAt": "2026-12-04T23:57:28Z",
       "isBestBet": false,
       "stake": 0.0,
       "profit": 0.0,
@@ -4808,9 +4843,14 @@
       "batchSequence": 75,
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
-      "statusLabel": "Ожидается",
-      "settlementLastAttemptAt": "2026-12-04T17:11:54Z",
-      "settlementAttempts": 5
+      "statusLabel": "Проигрыш",
+      "settlementLastAttemptAt": "2026-12-04T23:57:28Z",
+      "settlementAttempts": 6,
+      "homeScore": 2,
+      "awayScore": 2,
+      "settlementSource": "THE_ODDS_API_SCORES",
+      "resultVisible": true,
+      "resultUpdatedAt": "2026-12-04T23:57:28Z"
     },
     {
       "id": "analysis-9079cf36279598584003",
@@ -5092,10 +5132,10 @@
           }
         }
       ],
-      "status": "pending",
-      "score": "",
+      "status": "won",
+      "score": "0:2",
       "publishedAt": "2026-12-04T05:55:10Z",
-      "settledAt": null,
+      "settledAt": "2026-12-04T23:57:28Z",
       "isBestBet": false,
       "stake": 0.0,
       "profit": 0.0,
@@ -5196,9 +5236,14 @@
       "batchSequence": 75,
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
-      "statusLabel": "Ожидается",
-      "settlementLastAttemptAt": "2026-12-04T17:11:54Z",
-      "settlementAttempts": 5
+      "statusLabel": "Выигрыш",
+      "settlementLastAttemptAt": "2026-12-04T23:57:28Z",
+      "settlementAttempts": 6,
+      "homeScore": 0,
+      "awayScore": 2,
+      "settlementSource": "THE_ODDS_API_SCORES",
+      "resultVisible": true,
+      "resultUpdatedAt": "2026-12-04T23:57:28Z"
     },
     {
       "id": "analysis-e12cef82a0300046c4c8",
@@ -6401,8 +6446,8 @@
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
       "statusLabel": "Ожидается",
-      "settlementLastAttemptAt": "2026-12-04T17:11:54Z",
-      "settlementAttempts": 5
+      "settlementLastAttemptAt": "2026-12-04T23:57:28Z",
+      "settlementAttempts": 6
     },
     {
       "id": "analysis-55274517dc10d89d7899",
@@ -7158,10 +7203,10 @@
           }
         }
       ],
-      "status": "pending",
-      "score": "",
+      "status": "lost",
+      "score": "3:5",
       "publishedAt": "2026-12-04T05:55:10Z",
-      "settledAt": null,
+      "settledAt": "2026-12-04T23:57:28Z",
       "isBestBet": false,
       "stake": 0.0,
       "profit": 0.0,
@@ -7275,9 +7320,14 @@
       "batchSequence": 75,
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
-      "statusLabel": "Ожидается",
-      "settlementLastAttemptAt": "2026-12-04T17:11:54Z",
-      "settlementAttempts": 5
+      "statusLabel": "Проигрыш",
+      "settlementLastAttemptAt": "2026-12-04T23:57:28Z",
+      "settlementAttempts": 6,
+      "homeScore": 3,
+      "awayScore": 5,
+      "settlementSource": "THE_ODDS_API_SCORES",
+      "resultVisible": true,
+      "resultUpdatedAt": "2026-12-04T23:57:28Z"
     },
     {
       "id": "analysis-812de6448468b3d09d46",
@@ -8215,14 +8265,14 @@
           }
         }
       ],
-      "status": "pending",
-      "score": "",
+      "status": "lost",
+      "score": "1:1",
       "publishedAt": "2026-12-04T05:55:10Z",
-      "settledAt": null,
+      "settledAt": "2026-12-04T23:57:28Z",
       "isBestBet": true,
       "stake": 430.41,
       "stakePercent": 10.0,
-      "profit": 0.0,
+      "profit": -430.41,
       "sourceMarker": "V10_R15F_R3_FINAL_COGNITIVE_PORTFOLIO",
       "financialMode": "SINGLE_BANK_TOP_THREE",
       "obviousMarketScore": 80.65936,
@@ -8592,14 +8642,19 @@
       "rankLabel": "Самый надёжный прогноз",
       "stakeAssignedAt": "2026-12-04T05:55:10Z",
       "bankPolicy": "ONE_BANK_TOP_THREE_TEN_PERCENT_EACH",
-      "statusLabel": "Ожидается",
+      "statusLabel": "Проигрыш",
       "premiumLabel": null,
       "batchId": "batch-c23f2bddb0b461a33855",
       "batchSequence": 75,
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
-      "settlementLastAttemptAt": "2026-12-04T17:11:54Z",
-      "settlementAttempts": 5
+      "settlementLastAttemptAt": "2026-12-04T23:57:28Z",
+      "settlementAttempts": 6,
+      "homeScore": 1,
+      "awayScore": 1,
+      "settlementSource": "THE_ODDS_API_SCORES",
+      "resultVisible": true,
+      "resultUpdatedAt": "2026-12-04T23:57:28Z"
     },
     {
       "id": "ranked-e55736bc852a06624ffb",
@@ -9157,14 +9212,14 @@
           }
         }
       ],
-      "status": "pending",
-      "score": "",
+      "status": "lost",
+      "score": "1:0",
       "publishedAt": "2026-12-04T05:55:10Z",
-      "settledAt": null,
+      "settledAt": "2026-12-04T23:57:28Z",
       "isBestBet": true,
       "stake": 430.41,
       "stakePercent": 10.0,
-      "profit": 0.0,
+      "profit": -430.41,
       "sourceMarker": "V10_R15F_R3_FINAL_COGNITIVE_PORTFOLIO",
       "financialMode": "SINGLE_BANK_TOP_THREE",
       "obviousMarketScore": 75.04965,
@@ -9532,14 +9587,19 @@
       "rankLabel": "Надёжность №2",
       "stakeAssignedAt": "2026-12-04T05:55:10Z",
       "bankPolicy": "ONE_BANK_TOP_THREE_TEN_PERCENT_EACH",
-      "statusLabel": "Ожидается",
+      "statusLabel": "Проигрыш",
       "premiumLabel": null,
       "batchId": "batch-c23f2bddb0b461a33855",
       "batchSequence": 75,
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
-      "settlementLastAttemptAt": "2026-12-04T17:11:54Z",
-      "settlementAttempts": 5
+      "settlementLastAttemptAt": "2026-12-04T23:57:28Z",
+      "settlementAttempts": 6,
+      "homeScore": 1,
+      "awayScore": 0,
+      "settlementSource": "THE_ODDS_API_SCORES",
+      "resultVisible": true,
+      "resultUpdatedAt": "2026-12-04T23:57:28Z"
     },
     {
       "id": "ranked-a35e1da7c30043c8c4dc",
@@ -10137,10 +10197,10 @@
           }
         }
       ],
-      "status": "pending",
-      "score": "",
+      "status": "lost",
+      "score": "0:2",
       "publishedAt": "2026-12-04T05:55:10Z",
-      "settledAt": null,
+      "settledAt": "2026-12-04T23:57:28Z",
       "isBestBet": true,
       "stake": 0.0,
       "stakePercent": 0.0,
@@ -10519,14 +10579,19 @@
       "rankLabel": "Надёжность №3",
       "stakeAssignedAt": null,
       "bankPolicy": "NO_BANK_UNLESS_GUARD_AND_POSITIVE_EV",
-      "statusLabel": "Ожидается",
+      "statusLabel": "Проигрыш",
       "premiumLabel": null,
       "batchId": "batch-c23f2bddb0b461a33855",
       "batchSequence": 75,
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
-      "settlementLastAttemptAt": "2026-12-04T17:11:54Z",
-      "settlementAttempts": 5
+      "settlementLastAttemptAt": "2026-12-04T23:57:28Z",
+      "settlementAttempts": 6,
+      "homeScore": 0,
+      "awayScore": 2,
+      "settlementSource": "THE_ODDS_API_SCORES",
+      "resultVisible": true,
+      "resultUpdatedAt": "2026-12-04T23:57:28Z"
     }
   ],
   "dailyAudit": {

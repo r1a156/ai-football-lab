@@ -4,7 +4,7 @@
   "sourceMarker": "V10_R15F_R3_FINAL_COGNITIVE_PORTFOLIO",
   "mode": "settle",
   "startedAt": "2026-12-04T05:55:10Z",
-  "finishedAt": "2026-12-04T17:11:54Z",
+  "finishedAt": "2026-12-04T23:57:28Z",
   "diagnostics": {
     "history": {
       "status": "FREE_DATA_MESH",
@@ -69,8 +69,8 @@
       ]
     },
     "trackedHistory": {
-      "added": 2,
-      "matches": 19051,
+      "added": 6,
+      "matches": 19057,
       "coverageStart": "2019-06-01T00:00:00Z",
       "coverageEnd": "2027-05-30T00:00:00Z"
     },
@@ -602,25 +602,55 @@
         "provider": "THE_ODDS_API",
         "label": "SCORES:soccer_argentina_primera_division",
         "status": 200,
+        "elapsedSeconds": 0.115
+      },
+      {
+        "provider": "THE_ODDS_API",
+        "label": "SCORES:soccer_efl_champ",
+        "status": 200,
         "elapsedSeconds": 0.058
+      },
+      {
+        "provider": "THE_ODDS_API",
+        "label": "SCORES:soccer_fa_cup",
+        "status": 200,
+        "elapsedSeconds": 0.087
+      },
+      {
+        "provider": "THE_ODDS_API",
+        "label": "SCORES:soccer_italy_serie_a",
+        "status": 200,
+        "elapsedSeconds": 0.12
+      },
+      {
+        "provider": "THE_ODDS_API",
+        "label": "SCORES:soccer_norway_eliteserien",
+        "status": 200,
+        "elapsedSeconds": 0.061
       },
       {
         "provider": "THE_ODDS_API",
         "label": "SCORES:soccer_saudi_arabia_pro_league",
         "status": 200,
-        "elapsedSeconds": 0.063
+        "elapsedSeconds": 0.064
+      },
+      {
+        "provider": "THE_ODDS_API",
+        "label": "SCORES:soccer_spain_la_liga",
+        "status": 200,
+        "elapsedSeconds": 0.065
       },
       {
         "provider": "THE_ODDS_API",
         "label": "SCORES:soccer_spain_segunda_division",
         "status": 200,
-        "elapsedSeconds": 0.059
+        "elapsedSeconds": 0.086
       },
       {
         "provider": "THE_ODDS_API",
         "label": "SCORES:soccer_uefa_champs_league_women",
         "status": 200,
-        "elapsedSeconds": 0.069
+        "elapsedSeconds": 0.062
       }
     ],
     "quota": {
@@ -1277,10 +1307,10 @@
     "topSingles": 3,
     "oddsProviderStatus": "AVAILABLE",
     "lossDiagnostics": {
-      "settledFinancialEntriesAudited": 50,
+      "settledFinancialEntriesAudited": 52,
       "recordLookupFailures": 0,
       "duplicateLedgerRecordIds": 0,
-      "auditedLedgerProfit": -6409.25,
+      "auditedLedgerProfit": -7270.07,
       "historicalNegativeConservativeEv": {
         "count": 20,
         "profit": -4514.09,
@@ -1289,10 +1319,10 @@
       "mostNegativeMarketFamilies": [
         {
           "name": "TOTAL",
-          "count": 38,
+          "count": 40,
           "won": 16,
-          "lost": 18,
-          "profit": -9199.3,
+          "lost": 20,
+          "profit": -10060.12,
           "sampleSufficientForConclusion": true
         },
         {
@@ -1362,6 +1392,14 @@
           "sampleSufficientForConclusion": false
         },
         {
+          "name": "Тотал больше 2.5",
+          "count": 7,
+          "won": 3,
+          "lost": 4,
+          "profit": -820.9,
+          "sampleSufficientForConclusion": false
+        },
+        {
           "name": "Победа Реннес",
           "count": 1,
           "won": 0,
@@ -1383,14 +1421,6 @@
           "won": 0,
           "lost": 0,
           "profit": 0.0,
-          "sampleSufficientForConclusion": false
-        },
-        {
-          "name": "Тотал больше 2.5",
-          "count": 5,
-          "won": 3,
-          "lost": 2,
-          "profit": 39.92,
           "sampleSufficientForConclusion": false
         },
         {
@@ -1468,19 +1498,19 @@
           "sampleSufficientForConclusion": false
         },
         {
+          "name": "Чемпионшип",
+          "count": 5,
+          "won": 1,
+          "lost": 4,
+          "profit": -1869.24,
+          "sampleSufficientForConclusion": false
+        },
+        {
           "name": "Лига 2",
           "count": 2,
           "won": 0,
           "lost": 2,
           "profit": -1620.48,
-          "sampleSufficientForConclusion": false
-        },
-        {
-          "name": "Чемпионшип",
-          "count": 4,
-          "won": 1,
-          "lost": 3,
-          "profit": -1438.83,
           "sampleSufficientForConclusion": false
         },
         {
@@ -1526,12 +1556,12 @@
       "method": "ACTUAL_SETTLED_BANK_LEDGER_AND_FROZEN_PREMATCH_RECORDS",
       "policy": "DIAGNOSTIC_ONLY_NO_RETROACTIVE_REBALANCING_NO_AUTOMATIC_PROBABILITY_INCREASE"
     },
-    "dueRecords": 5,
-    "providerFinalResults": 7,
+    "dueRecords": 10,
+    "providerFinalResults": 16,
     "settlement": {
-      "analysisSettled": 2,
-      "bestBetsSettled": 0,
-      "unresolved": 15
+      "analysisSettled": 6,
+      "bestBetsSettled": 3,
+      "unresolved": 6
     },
     "shadowSettlement": {
       "settled": 0,
