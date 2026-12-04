@@ -1,15 +1,57 @@
 {
   "version": "1.2.0",
   "sourceMarker": "V10_R6_LIVE_MATCH_INTELLIGENCE",
-  "status": "IDLE",
-  "updatedAt": "2026-12-04T05:55:04Z",
+  "status": "TRACKING",
+  "updatedAt": "2026-12-04T08:17:24Z",
   "refreshMinutes": 10,
-  "events": [],
+  "events": [
+    {
+      "eventId": "997eab2ac86cc2f2880afe2c5b23b328",
+      "analysisId": "analysis-6d7ad9836a5415440514",
+      "isBestBet": false,
+      "sport": "soccer",
+      "sportLabel": "Футбол",
+      "sportKey": "soccer_japan_j_league",
+      "league": "J League",
+      "leagueRu": "Й Лига",
+      "country": "Япония",
+      "countryRu": "Япония",
+      "home": "FC Tokyo",
+      "away": "Kawasaki Frontale",
+      "homeRu": "ФК Токё",
+      "awayRu": "Кавасаки Фронтале",
+      "commenceTime": "2026-12-04T09:30:00Z",
+      "status": "SCHEDULED",
+      "statusRu": "Ожидается",
+      "homeScore": null,
+      "awayScore": null,
+      "score": "",
+      "clockLabel": "",
+      "minute": 0,
+      "period": null,
+      "elapsedFraction": 0.0,
+      "pick": "Победа FC Tokyo",
+      "pickRu": "Победа ФК Токё",
+      "market": "HOME_WIN",
+      "marketFamily": "OUTCOME",
+      "point": null,
+      "preMatchProbability": 0.566731,
+      "liveProbability": 0.566731,
+      "liveProbabilityPercent": 56.7,
+      "liveReason": "Матч ещё не начался. Используется предматчевая вероятность.",
+      "calibrationEvidence": null,
+      "provider": "ESPN_PUBLIC_SCOREBOARD",
+      "providerEventId": "401877522",
+      "updatedAt": "2026-12-04T08:17:24Z",
+      "freshnessSeconds": 0,
+      "originalPredictionImmutable": true
+    }
+  ],
   "activeEventIds": [],
   "providerHealth": {
     "status": "GREEN",
     "calls": 4,
-    "results": 57,
+    "results": 65,
     "oddsQuota": {
       "requestsRemaining": null,
       "requestsUsed": null,
@@ -18,11 +60,11 @@
     },
     "errors": [
       "Ключ глобального источника счёта не настроен",
-      "SofaScore 2026-12-03: SOFASCORE_PUBLIC:2026-12-03 failed HTTP 403: {\"error\": {\"code\": 403, \"reason\": \"Forbidden\" }}"
+      "SofaScore 2026-12-04: SOFASCORE_PUBLIC:2026-12-04 failed HTTP 403: {\"error\": {\"code\": 403, \"reason\": \"Forbidden\" }}"
     ],
     "freeScoreMesh": {
       "sofascore": 0,
-      "espn": 54,
+      "espn": 62,
       "theSportsDB": 3,
       "footballDataOptional": 0
     }
@@ -31,7 +73,7 @@
     "finishedRemoved": 0,
     "cancelledRemoved": 0,
     "postponedRemoved": 0,
-    "unconfirmedRemoved": 1
+    "unconfirmedRemoved": 0
   },
   "notice": "Исходный прогноз, коэффициент и размер виртуальной ставки неизменяемы. Завершённые матчи автоматически удаляются из раздела текущих матчей."
 }
