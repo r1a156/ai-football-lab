@@ -1,173 +1,24 @@
 {
   "version": "V10_R15F_CF_AI_R1",
-  "operationalDayId": "2026-12-02-MSK-0800",
-  "inputFingerprint": "de7dbe0723efead62cf09115325b0d4d1517ca408b0602156ae590ca71b86cf4",
-  "createdAt": "2026-12-02T10:44:16.513179Z",
+  "operationalDayId": "2026-12-05-MSK-0800",
+  "inputFingerprint": "f0ddfcfb7b238cf9d110018f677435adda4d2ba69257d327ac90b235aa4dd20b",
+  "createdAt": "2026-12-05T07:29:23.852898Z",
   "logicalRunConsumed": true,
   "technicalAttempts": 1,
+  "schemaValid": false,
+  "status": "INVALID_RESPONSE_FALLBACK",
   "modelRequested": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
   "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-  "requestId": "3ff01361-e9c9-40eb-90e0-fbf2ae999074",
+  "requestId": "54e942c6-aff2-4feb-bd02-033be8eba1c3",
   "usage": {
-    "prompt_tokens": 19316,
-    "completion_tokens": 1964,
-    "total_tokens": 21280,
+    "prompt_tokens": 19984,
+    "completion_tokens": 3094,
+    "total_tokens": 23078,
     "prompt_tokens_details": {
       "cached_tokens": 0
     },
-    "neurons": 917.3504028320312
+    "neurons": 1166.5943603515625
   },
-  "latencySeconds": 71.266,
-  "schemaValid": true,
-  "response": {
-    "status": "PASS",
-    "orderedEventIds": [
-      "9629fcc970336d106d144eaa25cec853",
-      "cbb3c0c95270a50d3d52f67257c45ca1",
-      "df0d05d99ce3261396e40d8c8a8968f3",
-      "c73d88d24c0f7e5dd9cae7ab6ec9867a",
-      "78e59dc78684b1b59d153bde56710ba3",
-      "cc7fce6d5621c8f33842c205d48da2ae",
-      "836ad618789e171f7357649ce8e62b49",
-      "2198fb9aab762e9e1c8c6af4113a1d31",
-      "b7cfd6b3b43668980874ccc787032ae2",
-      "1ddfef2420de06d39d39b6a5112d63da",
-      "c4512e2fdfb536f21ecd25d2fb23b8df",
-      "5b8e0533cccb7d5a4ac1145a19f9cd46",
-      "0ae48d3e3c8b8418a16ce740bea526a8",
-      "a54175297549e1fc3402aac4e94faac6",
-      "68ee9f314e4b26e5775a9f9008817774"
-    ],
-    "decisions": [
-      {
-        "eventId": "9629fcc970336d106d144eaa25cec853",
-        "selectedMarketKey": "totals",
-        "riskPenalty": 0.01,
-        "reason": "Ливерпуль сильнее Сандерленда, поэтому вероятность победы Ливерпуля выше, чем у Сандерленда."
-      },
-      {
-        "eventId": "cbb3c0c95270a50d3d52f67257c45ca1",
-        "selectedMarketKey": "totals",
-        "riskPenalty": 0.02,
-        "reason": "Харт оф Мидлотиан и Абердин имеют примерно равные шансы на победу, но Харт оф Мидлотиан имеет небольшое преимущество."
-      },
-      {
-        "eventId": "df0d05d99ce3261396e40d8c8a8968f3",
-        "selectedMarketKey": "h2h",
-        "riskPenalty": 0.03,
-        "reason": "Сент-Джонстон имеет больше шансов на победу, чем Сент-Миррен, учитывая их недавние выступления."
-      },
-      {
-        "eventId": "c73d88d24c0f7e5dd9cae7ab6ec9867a",
-        "selectedMarketKey": "totals",
-        "riskPenalty": 0.01,
-        "reason": "Килмарнок и Хайберниан имеют примерно равные шансы на победу, но тотал больше 2.5 имеет немного более высокую вероятность."
-      },
-      {
-        "eventId": "78e59dc78684b1b59d153bde56710ba3",
-        "selectedMarketKey": "totals",
-        "riskPenalty": 0.02,
-        "reason": "Баия и Атлетико Минейро имеют примерно равные шансы на победу, но тотал меньше 3.5 имеет немного более высокую вероятность."
-      },
-      {
-        "eventId": "cc7fce6d5621c8f33842c205d48da2ae",
-        "selectedMarketKey": "totals",
-        "riskPenalty": 0.03,
-        "reason": "Крузейро и Интернасьонал имеют примерно равные шансы на победу, но тотал меньше 3.5 имеет немного более высокую вероятность."
-      },
-      {
-        "eventId": "836ad618789e171f7357649ce8e62b49",
-        "selectedMarketKey": "h2h",
-        "riskPenalty": 0.01,
-        "reason": "Челси имеет больше шансов на победу, чем Кристал Пэлас, учитывая их недавние выступления."
-      },
-      {
-        "eventId": "2198fb9aab762e9e1c8c6af4113a1d31",
-        "selectedMarketKey": "h2h",
-        "riskPenalty": 0.02,
-        "reason": "Астон Вилла имеет больше шансов на победу, чем Эвертон, учитывая их недавние выступления."
-      },
-      {
-        "eventId": "b7cfd6b3b43668980874ccc787032ae2",
-        "selectedMarketKey": "totals",
-        "riskPenalty": 0.03,
-        "reason": "Фламенго имеет больше шансов на победу, чем Шапекоэнсе, учитывая их недавние выступления."
-      },
-      {
-        "eventId": "1ddfef2420de06d39d39b6a5112d63da",
-        "selectedMarketKey": "h2h",
-        "riskPenalty": 0.01,
-        "reason": "Боруссия Дортмунд имеет больше шансов на победу, чем Айнтрахт, учитывая их недавние выступления."
-      },
-      {
-        "eventId": "c4512e2fdfb536f21ecd25d2fb23b8df",
-        "selectedMarketKey": "h2h",
-        "riskPenalty": 0.02,
-        "reason": "Аугсбург имеет больше шансов на победу, чем Бохум, учитывая их недавние выступления."
-      },
-      {
-        "eventId": "5b8e0533cccb7d5a4ac1145a19f9cd46",
-        "selectedMarketKey": "totals",
-        "riskPenalty": 0.03,
-        "reason": "Эльденсе и Тенерифе имеют примерно равные шансы на победу, но тотал меньше 2.5 имеет немного более высокую вероятность."
-      },
-      {
-        "eventId": "0ae48d3e3c8b8418a16ce740bea526a8",
-        "selectedMarketKey": "totals",
-        "riskPenalty": 0.01,
-        "reason": "Байер 04 и РБ Лейпциг имеют примерно равные шансы на победу, но тотал больше 3.5 имеет немного более высокую вероятность."
-      },
-      {
-        "eventId": "a54175297549e1fc3402aac4e94faac6",
-        "selectedMarketKey": "h2h",
-        "riskPenalty": 0.02,
-        "reason": "Альмерия имеет больше шансов на победу, чем Гранада, учитывая их недавние выступления."
-      },
-      {
-        "eventId": "68ee9f314e4b26e5775a9f9008817774",
-        "selectedMarketKey": "h2h",
-        "riskPenalty": 0.03,
-        "reason": "Кастельон имеет больше шансов на победу, чем Культураль Леонеса, учитывая их недавние выступления."
-      }
-    ],
-    "topSingles": [
-      "9629fcc970336d106d144eaa25cec853",
-      "cbb3c0c95270a50d3d52f67257c45ca1",
-      "df0d05d99ce3261396e40d8c8a8968f3"
-    ],
-    "expresses": {
-      "A": [
-        "9629fcc970336d106d144eaa25cec853",
-        "cbb3c0c95270a50d3d52f67257c45ca1",
-        "df0d05d99ce3261396e40d8c8a8968f3",
-        "c73d88d24c0f7e5dd9cae7ab6ec9867a",
-        "78e59dc78684b1b59d153bde56710ba3"
-      ],
-      "B": [
-        "cc7fce6d5621c8f33842c205d48da2ae",
-        "836ad618789e171f7357649ce8e62b49",
-        "2198fb9aab762e9e1c8c6af4113a1d31",
-        "b7cfd6b3b43668980874ccc787032ae2",
-        "1ddfef2420de06d39d39b6a5112d63da"
-      ],
-      "C": [
-        "c4512e2fdfb536f21ecd25d2fb23b8df",
-        "5b8e0533cccb7d5a4ac1145a19f9cd46",
-        "0ae48d3e3c8b8418a16ce740bea526a8",
-        "a54175297549e1fc3402aac4e94faac6",
-        "68ee9f314e4b26e5775a9f9008817774"
-      ]
-    },
-    "systemMessage": {
-      "title": "Проверка и обучение",
-      "lead": "Система проверила и проанализировала предоставленные данные, чтобы сделать наиболее точные прогнозы на основе переданных событий.",
-      "body": "Система проанализировала 15 событий и выбрала для каждого из них наиболее вероятный исход, учитывая недавние выступления команд и их статистику. Система также определила три лучших ординара и распределила все события по категориям A, B и C без повторов.",
-      "focus": [
-        "Проверка и анализ данных",
-        "Выбор наиболее вероятных исходов",
-        "Определение лучших ординаров и распределение событий по категориям"
-      ]
-    },
-    "globalWarnings": []
-  }
+  "latencySeconds": 93.819,
+  "error": "CLOUDFLARE_AI_EXPRESS_DISTRIBUTION_INVALID"
 }
