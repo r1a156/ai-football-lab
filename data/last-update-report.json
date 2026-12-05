@@ -4,7 +4,7 @@
   "sourceMarker": "V10_R15F_R3_FINAL_COGNITIVE_PORTFOLIO",
   "mode": "settle",
   "startedAt": "2026-12-05T07:29:23Z",
-  "finishedAt": "2026-12-05T14:44:56Z",
+  "finishedAt": "2026-12-05T15:32:50Z",
   "diagnostics": {
     "history": {
       "status": "FREE_DATA_MESH",
@@ -69,8 +69,8 @@
       ]
     },
     "trackedHistory": {
-      "added": 0,
-      "matches": 19058,
+      "added": 4,
+      "matches": 19062,
       "coverageStart": "2019-06-01T00:00:00Z",
       "coverageEnd": "2027-05-30T00:00:00Z"
     },
@@ -1565,31 +1565,49 @@
         "provider": "THE_ODDS_API",
         "label": "SCORES:soccer_argentina_primera_division",
         "status": 200,
-        "elapsedSeconds": 0.039
+        "elapsedSeconds": 0.129
+      },
+      {
+        "provider": "THE_ODDS_API",
+        "label": "SCORES:soccer_efl_champ",
+        "status": 200,
+        "elapsedSeconds": 0.122
+      },
+      {
+        "provider": "THE_ODDS_API",
+        "label": "SCORES:soccer_epl",
+        "status": 200,
+        "elapsedSeconds": 0.129
+      },
+      {
+        "provider": "THE_ODDS_API",
+        "label": "SCORES:soccer_germany_liga3",
+        "status": 200,
+        "elapsedSeconds": 0.137
       },
       {
         "provider": "THE_ODDS_API",
         "label": "SCORES:soccer_italy_serie_b",
         "status": 200,
-        "elapsedSeconds": 0.078
+        "elapsedSeconds": 0.125
       },
       {
         "provider": "THE_ODDS_API",
         "label": "SCORES:soccer_saudi_arabia_pro_league",
         "status": 200,
-        "elapsedSeconds": 0.039
+        "elapsedSeconds": 0.131
       },
       {
         "provider": "THE_ODDS_API",
         "label": "SCORES:soccer_spain_segunda_division",
         "status": 200,
-        "elapsedSeconds": 0.11
+        "elapsedSeconds": 0.166
       },
       {
         "provider": "THE_ODDS_API",
         "label": "SCORES:soccer_uefa_champs_league_women",
         "status": 200,
-        "elapsedSeconds": 0.078
+        "elapsedSeconds": 0.203
       }
     ],
     "quota": {
@@ -2525,12 +2543,12 @@
       "method": "ACTUAL_SETTLED_BANK_LEDGER_AND_FROZEN_PREMATCH_RECORDS",
       "policy": "DIAGNOSTIC_ONLY_NO_RETROACTIVE_REBALANCING_NO_AUTOMATIC_PROBABILITY_INCREASE"
     },
-    "dueRecords": 4,
-    "providerFinalResults": 10,
+    "dueRecords": 8,
+    "providerFinalResults": 32,
     "settlement": {
-      "analysisSettled": 0,
-      "bestBetsSettled": 0,
-      "unresolved": 23
+      "analysisSettled": 4,
+      "bestBetsSettled": 2,
+      "unresolved": 17
     },
     "shadowSettlement": {
       "settled": 0,
@@ -2538,7 +2556,7 @@
       "lost": 0,
       "push": 0,
       "superseded": 0,
-      "unresolved": 1
+      "unresolved": 3
     },
     "overdueRelease": {
       "analysis": 0,
