@@ -4,7 +4,7 @@
   "sourceMarker": "V10_R15F_R3_FINAL_COGNITIVE_PORTFOLIO",
   "mode": "settle",
   "startedAt": "2026-12-06T12:39:55Z",
-  "finishedAt": "2026-12-06T15:35:39Z",
+  "finishedAt": "2026-12-06T20:57:49Z",
   "diagnostics": {
     "history": {
       "status": "FREE_DATA_MESH",
@@ -69,8 +69,8 @@
       ]
     },
     "trackedHistory": {
-      "added": 0,
-      "matches": 19065,
+      "added": 12,
+      "matches": 19077,
       "coverageStart": "2019-06-01T00:00:00Z",
       "coverageEnd": "2027-05-30T00:00:00Z"
     },
@@ -744,31 +744,55 @@
         "provider": "THE_ODDS_API",
         "label": "SCORES:soccer_argentina_primera_division",
         "status": 200,
-        "elapsedSeconds": 0.132
+        "elapsedSeconds": 0.117
       },
       {
         "provider": "THE_ODDS_API",
         "label": "SCORES:soccer_greece_super_league",
         "status": 200,
-        "elapsedSeconds": 0.116
+        "elapsedSeconds": 0.235
+      },
+      {
+        "provider": "THE_ODDS_API",
+        "label": "SCORES:soccer_italy_serie_b",
+        "status": 200,
+        "elapsedSeconds": 0.12
+      },
+      {
+        "provider": "THE_ODDS_API",
+        "label": "SCORES:soccer_portugal_primeira_liga",
+        "status": 200,
+        "elapsedSeconds": 0.146
       },
       {
         "provider": "THE_ODDS_API",
         "label": "SCORES:soccer_saudi_arabia_pro_league",
         "status": 200,
-        "elapsedSeconds": 0.098
+        "elapsedSeconds": 0.143
+      },
+      {
+        "provider": "THE_ODDS_API",
+        "label": "SCORES:soccer_spain_la_liga",
+        "status": 200,
+        "elapsedSeconds": 0.132
       },
       {
         "provider": "THE_ODDS_API",
         "label": "SCORES:soccer_spain_segunda_division",
         "status": 200,
-        "elapsedSeconds": 0.095
+        "elapsedSeconds": 0.217
+      },
+      {
+        "provider": "THE_ODDS_API",
+        "label": "SCORES:soccer_turkey_super_league",
+        "status": 200,
+        "elapsedSeconds": 0.121
       },
       {
         "provider": "THE_ODDS_API",
         "label": "SCORES:soccer_uefa_champs_league_women",
         "status": 200,
-        "elapsedSeconds": 0.105
+        "elapsedSeconds": 0.161
       }
     ],
     "quota": {
@@ -1694,20 +1718,20 @@
       "method": "ACTUAL_SETTLED_BANK_LEDGER_AND_FROZEN_PREMATCH_RECORDS",
       "policy": "DIAGNOSTIC_ONLY_NO_RETROACTIVE_REBALANCING_NO_AUTOMATIC_PROBABILITY_INCREASE"
     },
-    "dueRecords": 4,
-    "providerFinalResults": 14,
+    "dueRecords": 15,
+    "providerFinalResults": 53,
     "settlement": {
-      "analysisSettled": 0,
-      "bestBetsSettled": 0,
-      "unresolved": 22
+      "analysisSettled": 12,
+      "bestBetsSettled": 3,
+      "unresolved": 7
     },
     "shadowSettlement": {
-      "settled": 0,
+      "settled": 1,
       "won": 0,
-      "lost": 0,
+      "lost": 1,
       "push": 0,
       "superseded": 0,
-      "unresolved": 1
+      "unresolved": 0
     },
     "overdueRelease": {
       "analysis": 0,
