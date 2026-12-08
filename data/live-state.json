@@ -1,15 +1,57 @@
 {
   "version": "1.2.0",
   "sourceMarker": "V10_R6_LIVE_MATCH_INTELLIGENCE",
-  "status": "IDLE",
-  "updatedAt": "2026-12-08T01:51:46Z",
+  "status": "TRACKING",
+  "updatedAt": "2026-12-08T16:36:47Z",
   "refreshMinutes": 10,
-  "events": [],
+  "events": [
+    {
+      "eventId": "0e4ac9baa85b97d437b08b2f6a66e633",
+      "analysisId": "ranked-3a5a2bd7342864657b23",
+      "isBestBet": true,
+      "sport": "soccer",
+      "sportLabel": "Футбол",
+      "sportKey": "soccer_uefa_champs_league",
+      "league": "UEFA Champions League",
+      "leagueRu": "Лига чемпионов УЕФА",
+      "country": "Европа",
+      "countryRu": "Европа",
+      "home": "Villarreal",
+      "away": "Sabah FK",
+      "homeRu": "Вилларреал",
+      "awayRu": "Сабах ФК",
+      "commenceTime": "2026-12-08T17:45:00Z",
+      "status": "SCHEDULED",
+      "statusRu": "Ожидается",
+      "homeScore": null,
+      "awayScore": null,
+      "score": "",
+      "clockLabel": "",
+      "minute": 0,
+      "period": null,
+      "elapsedFraction": 0.0,
+      "pick": "Тотал меньше 4.5",
+      "pickRu": "Тотал меньше 4.5",
+      "market": "TOTAL_UNDER",
+      "marketFamily": "TOTAL",
+      "point": 4.5,
+      "preMatchProbability": 0.711865,
+      "liveProbability": 0.711865,
+      "liveProbabilityPercent": 71.2,
+      "liveReason": "Матч ещё не начался. Используется предматчевая вероятность.",
+      "calibrationEvidence": null,
+      "provider": "ESPN_PUBLIC_SCOREBOARD",
+      "providerEventId": "401915372",
+      "updatedAt": "2026-12-08T16:36:47Z",
+      "freshnessSeconds": 0,
+      "originalPredictionImmutable": true
+    }
+  ],
   "activeEventIds": [],
   "providerHealth": {
     "status": "GREEN",
     "calls": 4,
-    "results": 46,
+    "results": 60,
     "oddsQuota": {
       "requestsRemaining": null,
       "requestsUsed": null,
@@ -18,11 +60,11 @@
     },
     "errors": [
       "Ключ глобального источника счёта не настроен",
-      "SofaScore 2026-12-07: SOFASCORE_PUBLIC:2026-12-07 failed HTTP 403: {\"error\": {\"code\": 403, \"reason\": \"Forbidden\" }}"
+      "SofaScore 2026-12-08: SOFASCORE_PUBLIC:2026-12-08 failed HTTP 403: {\"error\": {\"code\": 403, \"reason\": \"Forbidden\" }}"
     ],
     "freeScoreMesh": {
       "sofascore": 0,
-      "espn": 43,
+      "espn": 57,
       "theSportsDB": 3,
       "footballDataOptional": 0
     }
@@ -31,7 +73,7 @@
     "finishedRemoved": 0,
     "cancelledRemoved": 0,
     "postponedRemoved": 0,
-    "unconfirmedRemoved": 7
+    "unconfirmedRemoved": 2
   },
   "notice": "Исходный прогноз, коэффициент и размер виртуальной ставки неизменяемы. Завершённые матчи автоматически удаляются из раздела текущих матчей."
 }
