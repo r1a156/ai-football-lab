@@ -4,7 +4,7 @@
   "sourceMarker": "V10_R15F_R3_FINAL_COGNITIVE_PORTFOLIO",
   "mode": "settle",
   "startedAt": "2026-12-09T09:45:05Z",
-  "finishedAt": "2026-12-09T19:28:18Z",
+  "finishedAt": "2026-12-09T20:39:04Z",
   "diagnostics": {
     "history": {
       "status": "FREE_DATA_MESH",
@@ -69,8 +69,8 @@
       ]
     },
     "trackedHistory": {
-      "added": 0,
-      "matches": 19223,
+      "added": 1,
+      "matches": 19224,
       "coverageStart": "2019-06-01T00:00:00Z",
       "coverageEnd": "2027-05-30T00:00:00Z"
     },
@@ -300,25 +300,31 @@
         "provider": "THE_ODDS_API",
         "label": "SCORES:soccer_argentina_primera_division",
         "status": 200,
-        "elapsedSeconds": 0.298
+        "elapsedSeconds": 0.156
+      },
+      {
+        "provider": "THE_ODDS_API",
+        "label": "SCORES:soccer_italy_serie_b",
+        "status": 200,
+        "elapsedSeconds": 0.154
       },
       {
         "provider": "THE_ODDS_API",
         "label": "SCORES:soccer_saudi_arabia_pro_league",
         "status": 200,
-        "elapsedSeconds": 0.13
+        "elapsedSeconds": 0.32
       },
       {
         "provider": "THE_ODDS_API",
         "label": "SCORES:soccer_spain_segunda_division",
         "status": 200,
-        "elapsedSeconds": 0.328
+        "elapsedSeconds": 0.186
       },
       {
         "provider": "THE_ODDS_API",
         "label": "SCORES:soccer_uefa_champs_league_women",
         "status": 200,
-        "elapsedSeconds": 0.206
+        "elapsedSeconds": 0.32
       }
     ],
     "quota": {
@@ -1247,12 +1253,12 @@
       "method": "ACTUAL_SETTLED_BANK_LEDGER_AND_FROZEN_PREMATCH_RECORDS",
       "policy": "DIAGNOSTIC_ONLY_NO_RETROACTIVE_REBALANCING_NO_AUTOMATIC_PROBABILITY_INCREASE"
     },
-    "dueRecords": 4,
-    "providerFinalResults": 7,
+    "dueRecords": 5,
+    "providerFinalResults": 12,
     "settlement": {
-      "analysisSettled": 0,
+      "analysisSettled": 1,
       "bestBetsSettled": 0,
-      "unresolved": 20
+      "unresolved": 19
     },
     "shadowSettlement": {
       "settled": 0,
