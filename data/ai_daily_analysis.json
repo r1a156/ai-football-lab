@@ -1,7 +1,7 @@
 {
   "version": "10.0.0",
   "sourceMarker": "V10_R15F_R3_FINAL_COGNITIVE_PORTFOLIO",
-  "updatedAt": "2026-12-10T14:49:26Z",
+  "updatedAt": "2026-12-10T20:48:32Z",
   "analysisDateLocal": "2026-12-10",
   "batch": {
     "version": 1,
@@ -397,7 +397,7 @@
     "stakePercent": 10,
     "roi": -65.57,
     "maxDrawdown": 80.09,
-    "activeExposure": 0,
+    "activeExposure": 0.0,
     "history": [
       {
         "date": "2026-07-17",
@@ -949,8 +949,8 @@
         "profit": -430.41
       }
     ],
-    "placedAmount": 0,
-    "activeBetsCount": 0,
+    "placedAmount": 0.0,
+    "activeBetsCount": 1,
     "available": 3443.26,
     "closedBalance": 3443.26,
     "mode": "ACTIVE_SINGLE_BANK",
@@ -963,8 +963,8 @@
       "id": "express-780e664abc0dba0de943",
       "label": "Экспресс A",
       "rank": 1,
-      "status": "pending",
-      "statusLabel": "Ожидается",
+      "status": "lost",
+      "statusLabel": "Проигрыш",
       "publishedAt": "2026-12-10T14:49:26Z",
       "operationalDayId": "2026-12-10-MSK-0800",
       "legs": [
@@ -990,8 +990,14 @@
           "odds": 1.7,
           "probability": 0.667733,
           "dataQuality": 85.5,
-          "status": "pending",
-          "score": ""
+          "status": "lost",
+          "score": "1:4",
+          "statusLabel": "Проигрыш",
+          "homeScore": 1,
+          "awayScore": 4,
+          "settledAt": "2026-12-10T20:48:32Z",
+          "settlementSource": "THE_ODDS_API_SCORES",
+          "resultUpdatedAt": "2026-12-10T20:48:32Z"
         },
         {
           "legNumber": 2,
@@ -1015,8 +1021,14 @@
           "odds": 1.74,
           "probability": 0.606903,
           "dataQuality": 86.0,
-          "status": "pending",
-          "score": ""
+          "status": "won",
+          "score": "4:1",
+          "statusLabel": "Выигрыш",
+          "homeScore": 4,
+          "awayScore": 1,
+          "settledAt": "2026-12-10T20:48:32Z",
+          "settlementSource": "THE_ODDS_API_SCORES",
+          "resultUpdatedAt": "2026-12-10T20:48:32Z"
         },
         {
           "legNumber": 3,
@@ -1040,8 +1052,14 @@
           "odds": 1.8,
           "probability": 0.55365,
           "dataQuality": 40.0,
-          "status": "pending",
-          "score": ""
+          "status": "lost",
+          "score": "0:4",
+          "statusLabel": "Проигрыш",
+          "homeScore": 0,
+          "awayScore": 4,
+          "settledAt": "2026-12-10T20:48:32Z",
+          "settlementSource": "THE_ODDS_API_SCORES",
+          "resultUpdatedAt": "2026-12-10T20:48:32Z"
         },
         {
           "legNumber": 4,
@@ -1065,8 +1083,14 @@
           "odds": 1.79,
           "probability": 0.530722,
           "dataQuality": 73.8,
-          "status": "pending",
-          "score": ""
+          "status": "won",
+          "score": "1:0",
+          "statusLabel": "Выигрыш",
+          "homeScore": 1,
+          "awayScore": 0,
+          "settledAt": "2026-12-10T20:48:32Z",
+          "settlementSource": "THE_ODDS_API_SCORES",
+          "resultUpdatedAt": "2026-12-10T20:48:32Z"
         },
         {
           "legNumber": 5,
@@ -1091,12 +1115,14 @@
           "probability": 0.61502,
           "dataQuality": 86.0,
           "status": "pending",
-          "score": ""
+          "score": "",
+          "statusLabel": "Ожидается",
+          "settledAt": null
         }
       ],
       "legCount": 5,
       "combinedOdds": 18.394,
-      "settledCombinedOdds": null,
+      "settledCombinedOdds": 3.115,
       "jointProbability": 0.073234,
       "jointProbabilityPercent": 7.32,
       "conservativeExpectedValue": 0.347084,
@@ -1107,15 +1133,17 @@
       "stake": 0.0,
       "potentialPayout": 0.0,
       "potentialProfit": 0.0,
-      "profit": 0.0,
+      "profit": -0.0,
       "financialMode": "EXPRESS_INFORMATIONAL_NO_BANK",
-      "bankPolicy": "THREE_BALANCED_EXPRESSES_FIVE_LEGS_INFORMATIONAL_ONLY"
+      "bankPolicy": "THREE_BALANCED_EXPRESSES_FIVE_LEGS_INFORMATIONAL_ONLY",
+      "settledAt": "2026-12-10T20:48:32Z",
+      "payout": 0.0
     }
   ],
   "dailyAnalysis": [
     {
       "id": "analysis-b8ad613a0be8486da93e",
-      "recordType": "DAILY_ANALYSIS",
+      "recordType": "ANALYSIS",
       "rank": 1,
       "eventId": "62756acb4634f1b47e135cca1ca7f96e",
       "sport": "soccer",
@@ -1127,8 +1155,8 @@
       "leagueRu": "Лига Европы УЕФА",
       "home": "Anderlecht",
       "away": "TSG Hoffenheim",
-      "homeRu": "Андерлехт",
-      "awayRu": "Хоффенхайм",
+      "homeRu": "Андерлечт",
+      "awayRu": "Цг Хоффенхеим",
       "commenceTime": "2026-12-10T17:45:00Z",
       "marketKey": "totals",
       "market": "TOTAL_UNDER",
@@ -1748,10 +1776,10 @@
           }
         }
       ],
-      "status": "pending",
-      "score": "",
+      "status": "lost",
+      "score": "1:4",
       "publishedAt": "2026-12-10T14:49:26Z",
-      "settledAt": null,
+      "settledAt": "2026-12-10T20:48:32Z",
       "isBestBet": true,
       "stake": 0.0,
       "profit": 0.0,
@@ -2139,13 +2167,19 @@
       "batchId": "batch-854727ab97c6eb18732e",
       "batchSequence": 81,
       "batchStatus": "ACTIVE",
-      "expressId": "express-780e664abc0dba0de943",
-      "expressLabel": "Экспресс A",
-      "expressLegNumber": 1
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "statusLabel": "Проигрыш",
+      "settlementLastAttemptAt": "2026-12-10T20:48:32Z",
+      "settlementAttempts": 1,
+      "homeScore": 1,
+      "awayScore": 4,
+      "settlementSource": "THE_ODDS_API_SCORES",
+      "resultVisible": true,
+      "resultUpdatedAt": "2026-12-10T20:48:32Z"
     },
     {
       "id": "analysis-af046d4c85b81da77dd0",
-      "recordType": "DAILY_ANALYSIS",
+      "recordType": "ANALYSIS",
       "rank": 2,
       "eventId": "e318db33dadbd04eb494dc55eb3b9765",
       "sport": "soccer",
@@ -2157,8 +2191,8 @@
       "leagueRu": "Уефа Еуропа Конференция Лига",
       "home": "Getafe",
       "away": "Inter Club d'Escaldes",
-      "homeRu": "Хетафе",
-      "awayRu": "Интер",
+      "homeRu": "Гетафе",
+      "awayRu": "Интер Клуб д'Ескалдес",
       "commenceTime": "2026-12-10T17:45:00Z",
       "marketKey": "totals",
       "market": "TOTAL_OVER",
@@ -2647,10 +2681,10 @@
           }
         }
       ],
-      "status": "pending",
-      "score": "",
+      "status": "won",
+      "score": "4:1",
       "publishedAt": "2026-12-10T14:49:26Z",
-      "settledAt": null,
+      "settledAt": "2026-12-10T20:48:32Z",
       "isBestBet": true,
       "stake": 0.0,
       "profit": 0.0,
@@ -3020,13 +3054,19 @@
       "batchId": "batch-854727ab97c6eb18732e",
       "batchSequence": 81,
       "batchStatus": "ACTIVE",
-      "expressId": "express-780e664abc0dba0de943",
-      "expressLabel": "Экспресс A",
-      "expressLegNumber": 2
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "statusLabel": "Выигрыш",
+      "settlementLastAttemptAt": "2026-12-10T20:48:32Z",
+      "settlementAttempts": 1,
+      "homeScore": 4,
+      "awayScore": 1,
+      "settlementSource": "THE_ODDS_API_SCORES",
+      "resultVisible": true,
+      "resultUpdatedAt": "2026-12-10T20:48:32Z"
     },
     {
       "id": "analysis-184674da9626aac30189",
-      "recordType": "DAILY_ANALYSIS",
+      "recordType": "ANALYSIS",
       "rank": 3,
       "eventId": "53e8fe5cddc0274fa5b093aa1c31b239",
       "sport": "soccer",
@@ -3039,7 +3079,7 @@
       "home": "AC Milan",
       "away": "Sunderland",
       "homeRu": "Милан",
-      "awayRu": "Сандерленд",
+      "awayRu": "Сундерланд",
       "commenceTime": "2026-12-10T20:00:00Z",
       "marketKey": "h2h",
       "market": "HOME_WIN",
@@ -3952,13 +3992,14 @@
       "batchId": "batch-854727ab97c6eb18732e",
       "batchSequence": 81,
       "batchStatus": "ACTIVE",
-      "expressId": "express-780e664abc0dba0de943",
-      "expressLabel": "Экспресс A",
-      "expressLegNumber": 5
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "statusLabel": "Ожидается",
+      "settlementLastAttemptAt": "2026-12-10T20:48:32Z",
+      "settlementAttempts": 1
     },
     {
       "id": "analysis-25e29d9e5d59f3602aec",
-      "recordType": "DAILY_ANALYSIS",
+      "recordType": "ANALYSIS",
       "rank": 4,
       "eventId": "d7f2662c36686eba478012abd04ebb5d",
       "sport": "soccer",
@@ -3970,8 +4011,8 @@
       "leagueRu": "Уефа Еуропа Конференция Лига",
       "home": "Lincoln Red Imps FC",
       "away": "FC Midtjylland",
-      "homeRu": "Линкольн",
-      "awayRu": "Мидтъюлланн",
+      "homeRu": "Линколн Ред Импс ФК",
+      "awayRu": "ФК Мидтйилланд",
       "commenceTime": "2026-12-10T17:45:00Z",
       "marketKey": "totals",
       "market": "TOTAL_UNDER",
@@ -4517,10 +4558,10 @@
           }
         }
       ],
-      "status": "pending",
-      "score": "",
+      "status": "lost",
+      "score": "0:4",
       "publishedAt": "2026-12-10T14:49:26Z",
-      "settledAt": null,
+      "settledAt": "2026-12-10T20:48:32Z",
       "isBestBet": false,
       "stake": 0.0,
       "profit": 0.0,
@@ -4893,13 +4934,19 @@
       "batchId": "batch-854727ab97c6eb18732e",
       "batchSequence": 81,
       "batchStatus": "ACTIVE",
-      "expressId": "express-780e664abc0dba0de943",
-      "expressLabel": "Экспресс A",
-      "expressLegNumber": 3
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "statusLabel": "Проигрыш",
+      "settlementLastAttemptAt": "2026-12-10T20:48:32Z",
+      "settlementAttempts": 1,
+      "homeScore": 0,
+      "awayScore": 4,
+      "settlementSource": "THE_ODDS_API_SCORES",
+      "resultVisible": true,
+      "resultUpdatedAt": "2026-12-10T20:48:32Z"
     },
     {
       "id": "analysis-aaf47bd309a5eac302fb",
-      "recordType": "DAILY_ANALYSIS",
+      "recordType": "ANALYSIS",
       "rank": 5,
       "eventId": "29b7977e60b22e9a6f53559a55d5c4e9",
       "sport": "soccer",
@@ -4911,8 +4958,8 @@
       "leagueRu": "Лига Европы УЕФА",
       "home": "AZ Alkmaar",
       "away": "SK Sturm Graz",
-      "homeRu": "АЗ",
-      "awayRu": "Штурм",
+      "homeRu": "Аз Алкмаар",
+      "awayRu": "Ск Стурм Граз",
       "commenceTime": "2026-12-10T17:45:00Z",
       "marketKey": "totals",
       "market": "TOTAL_UNDER",
@@ -5457,10 +5504,10 @@
           }
         }
       ],
-      "status": "pending",
-      "score": "",
+      "status": "won",
+      "score": "1:0",
       "publishedAt": "2026-12-10T14:49:26Z",
-      "settledAt": null,
+      "settledAt": "2026-12-10T20:48:32Z",
       "isBestBet": false,
       "stake": 0.0,
       "profit": 0.0,
@@ -5832,13 +5879,19 @@
       "batchId": "batch-854727ab97c6eb18732e",
       "batchSequence": 81,
       "batchStatus": "ACTIVE",
-      "expressId": "express-780e664abc0dba0de943",
-      "expressLabel": "Экспресс A",
-      "expressLegNumber": 4
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "statusLabel": "Выигрыш",
+      "settlementLastAttemptAt": "2026-12-10T20:48:32Z",
+      "settlementAttempts": 1,
+      "homeScore": 1,
+      "awayScore": 0,
+      "settlementSource": "THE_ODDS_API_SCORES",
+      "resultVisible": true,
+      "resultUpdatedAt": "2026-12-10T20:48:32Z"
     },
     {
       "id": "analysis-fe8aed8d51f1f3364c6e",
-      "recordType": "DAILY_ANALYSIS",
+      "recordType": "ANALYSIS",
       "rank": 6,
       "eventId": "53c0f3973337086defe6726f48f1cd98",
       "sport": "soccer",
@@ -5850,8 +5903,8 @@
       "leagueRu": "Уефа Еуропа Конференция Лига",
       "home": "AGF Aarhus",
       "away": "FC Twente Enschede",
-      "homeRu": "Орхус",
-      "awayRu": "Твенте",
+      "homeRu": "Агф Аархус",
+      "awayRu": "ФК Твенте Енщеде",
       "commenceTime": "2026-12-10T20:00:00Z",
       "marketKey": "totals",
       "market": "TOTAL_OVER",
@@ -6759,11 +6812,15 @@
       "stakePercent": 0.0,
       "batchId": "batch-854727ab97c6eb18732e",
       "batchSequence": 81,
-      "batchStatus": "ACTIVE"
+      "batchStatus": "ACTIVE",
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "statusLabel": "Ожидается",
+      "settlementLastAttemptAt": "2026-12-10T20:48:32Z",
+      "settlementAttempts": 1
     },
     {
       "id": "analysis-f7a6829790c5e2c1843c",
-      "recordType": "DAILY_ANALYSIS",
+      "recordType": "ANALYSIS",
       "rank": 7,
       "eventId": "dc71c589c63b5d49f80d1ebb5e37cc37",
       "sport": "soccer",
@@ -6775,8 +6832,8 @@
       "leagueRu": "Лига 1",
       "home": "Leicester City",
       "away": "Sheffield Wednesday",
-      "homeRu": "Лестер Сити",
-      "awayRu": "Шеффилд Уэнсдей",
+      "homeRu": "Леикестер Сити",
+      "awayRu": "Шеффиелд Веднесдаи",
       "commenceTime": "2026-12-10T20:00:00Z",
       "marketKey": "totals",
       "market": "TOTAL_UNDER",
@@ -7690,11 +7747,15 @@
       "stakePercent": 0.0,
       "batchId": "batch-854727ab97c6eb18732e",
       "batchSequence": 81,
-      "batchStatus": "ACTIVE"
+      "batchStatus": "ACTIVE",
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "statusLabel": "Ожидается",
+      "settlementLastAttemptAt": "2026-12-10T20:48:32Z",
+      "settlementAttempts": 1
     },
     {
       "id": "analysis-97582a5f349deae5a1d3",
-      "recordType": "DAILY_ANALYSIS",
+      "recordType": "ANALYSIS",
       "rank": 8,
       "eventId": "bc31ce76264f669e33cbf159f35e3c3e",
       "sport": "soccer",
@@ -7706,8 +7767,8 @@
       "leagueRu": "Лига Мкс",
       "home": "Cruz Azul",
       "away": "Guadalajara",
-      "homeRu": "Крус Асуль",
-      "awayRu": "Гвадалахара",
+      "homeRu": "Круз Азул",
+      "awayRu": "Гуадалайара",
       "commenceTime": "2026-12-11T02:00:00Z",
       "marketKey": "totals",
       "market": "TOTAL_UNDER",
@@ -8071,11 +8132,15 @@
       "stakePercent": 0.0,
       "batchId": "batch-854727ab97c6eb18732e",
       "batchSequence": 81,
-      "batchStatus": "ACTIVE"
+      "batchStatus": "ACTIVE",
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "statusLabel": "Ожидается",
+      "settlementLastAttemptAt": "2026-12-10T20:48:32Z",
+      "settlementAttempts": 1
     },
     {
       "id": "analysis-2cfb7f7dfe2b6ec27b39",
-      "recordType": "DAILY_ANALYSIS",
+      "recordType": "ANALYSIS",
       "rank": 9,
       "eventId": "d115e2ef1c31b1cda93b3381fede1184",
       "sport": "soccer",
@@ -8087,8 +8152,8 @@
       "leagueRu": "Сауди Про Лига",
       "home": "Diriyah Club",
       "away": "Al-Fayha",
-      "homeRu": "Дирия",
-      "awayRu": "Аль-Фейха",
+      "homeRu": "Дириях Клуб",
+      "awayRu": "Ал-Фаиха",
       "commenceTime": "2026-12-10T17:30:00Z",
       "marketKey": "h2h",
       "market": "HOME_WIN",
@@ -8343,10 +8408,10 @@
           }
         }
       ],
-      "status": "pending",
-      "score": "",
+      "status": "lost",
+      "score": "1:1",
       "publishedAt": "2026-12-10T14:49:26Z",
-      "settledAt": null,
+      "settledAt": "2026-12-10T20:48:32Z",
       "isBestBet": false,
       "stake": 0.0,
       "profit": 0.0,
@@ -8446,7 +8511,16 @@
       "stakePercent": 0.0,
       "batchId": "batch-854727ab97c6eb18732e",
       "batchSequence": 81,
-      "batchStatus": "ACTIVE"
+      "batchStatus": "ACTIVE",
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "statusLabel": "Проигрыш",
+      "settlementLastAttemptAt": "2026-12-10T20:48:32Z",
+      "settlementAttempts": 1,
+      "homeScore": 1,
+      "awayScore": 1,
+      "settlementSource": "THE_ODDS_API_SCORES",
+      "resultVisible": true,
+      "resultUpdatedAt": "2026-12-10T20:48:32Z"
     }
   ],
   "bestBets": [
@@ -8464,8 +8538,8 @@
       "leagueRu": "Лига Европы УЕФА",
       "home": "Anderlecht",
       "away": "TSG Hoffenheim",
-      "homeRu": "Андерлехт",
-      "awayRu": "Хоффенхайм",
+      "homeRu": "Андерлечт",
+      "awayRu": "Цг Хоффенхеим",
       "commenceTime": "2026-12-10T17:45:00Z",
       "marketKey": "totals",
       "market": "TOTAL_UNDER",
@@ -9085,10 +9159,10 @@
           }
         }
       ],
-      "status": "pending",
-      "score": "",
+      "status": "lost",
+      "score": "1:4",
       "publishedAt": "2026-12-10T14:49:26Z",
-      "settledAt": null,
+      "settledAt": "2026-12-10T20:48:32Z",
       "isBestBet": true,
       "stake": 0.0,
       "stakePercent": 0.0,
@@ -9465,11 +9539,19 @@
       "rankLabel": "Самый надёжный прогноз",
       "stakeAssignedAt": null,
       "bankPolicy": "NO_BANK_UNLESS_GUARD_AND_POSITIVE_EV",
-      "statusLabel": "Ожидается",
+      "statusLabel": "Проигрыш",
       "premiumLabel": "Премиум",
       "batchId": "batch-854727ab97c6eb18732e",
       "batchSequence": 81,
-      "batchStatus": "ACTIVE"
+      "batchStatus": "ACTIVE",
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "settlementLastAttemptAt": "2026-12-10T20:48:32Z",
+      "settlementAttempts": 1,
+      "homeScore": 1,
+      "awayScore": 4,
+      "settlementSource": "THE_ODDS_API_SCORES",
+      "resultVisible": true,
+      "resultUpdatedAt": "2026-12-10T20:48:32Z"
     },
     {
       "id": "ranked-0fc722bce3ba035c6556",
@@ -9486,7 +9568,7 @@
       "home": "AC Milan",
       "away": "Sunderland",
       "homeRu": "Милан",
-      "awayRu": "Сандерленд",
+      "awayRu": "Сундерланд",
       "commenceTime": "2026-12-10T20:00:00Z",
       "marketKey": "h2h",
       "market": "HOME_WIN",
@@ -10392,7 +10474,10 @@
       "premiumLabel": "Премиум",
       "batchId": "batch-854727ab97c6eb18732e",
       "batchSequence": 81,
-      "batchStatus": "ACTIVE"
+      "batchStatus": "ACTIVE",
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "settlementLastAttemptAt": "2026-12-10T20:48:32Z",
+      "settlementAttempts": 1
     },
     {
       "id": "ranked-5196c539e53444fdd22f",
@@ -10408,8 +10493,8 @@
       "leagueRu": "Уефа Еуропа Конференция Лига",
       "home": "Getafe",
       "away": "Inter Club d'Escaldes",
-      "homeRu": "Хетафе",
-      "awayRu": "Интер",
+      "homeRu": "Гетафе",
+      "awayRu": "Интер Клуб д'Ескалдес",
       "commenceTime": "2026-12-10T17:45:00Z",
       "marketKey": "totals",
       "market": "TOTAL_OVER",
@@ -10898,10 +10983,10 @@
           }
         }
       ],
-      "status": "pending",
-      "score": "",
+      "status": "won",
+      "score": "4:1",
       "publishedAt": "2026-12-10T14:49:26Z",
-      "settledAt": null,
+      "settledAt": "2026-12-10T20:48:32Z",
       "isBestBet": true,
       "stake": 0.0,
       "stakePercent": 0.0,
@@ -11260,11 +11345,19 @@
       "rankLabel": "Надёжность №3",
       "stakeAssignedAt": null,
       "bankPolicy": "NO_BANK_UNLESS_GUARD_AND_POSITIVE_EV",
-      "statusLabel": "Ожидается",
+      "statusLabel": "Выигрыш",
       "premiumLabel": "Премиум",
       "batchId": "batch-854727ab97c6eb18732e",
       "batchSequence": 81,
-      "batchStatus": "ACTIVE"
+      "batchStatus": "ACTIVE",
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "settlementLastAttemptAt": "2026-12-10T20:48:32Z",
+      "settlementAttempts": 1,
+      "homeScore": 4,
+      "awayScore": 1,
+      "settlementSource": "THE_ODDS_API_SCORES",
+      "resultVisible": true,
+      "resultUpdatedAt": "2026-12-10T20:48:32Z"
     }
   ],
   "dailyAudit": {
@@ -11288,285 +11381,13 @@
   "shadowLearning": {
     "statistics": {
       "tracked": 101,
-      "pending": 4,
-      "settled": 97,
-      "won": 47,
+      "pending": 2,
+      "settled": 88,
+      "won": 49,
       "lost": 39,
       "push": 0
     },
     "pending": [
-      {
-        "id": "bff811098ef4c4b4899b",
-        "recordType": "SHADOW_CANDIDATE",
-        "learningSampleSource": "SHADOW_REJECTED",
-        "eventId": "23d7ab98be2847a627ca6657665ce228",
-        "sport": "soccer",
-        "sportKey": "soccer_uefa_europa_conference_league",
-        "league": "UEFA Europa Conference League",
-        "home": "Riga FC",
-        "away": "Atalanta BC",
-        "commenceTime": "2026-12-10T17:45:00Z",
-        "status": "pending",
-        "trackedAt": "2026-12-10T14:49:26Z",
-        "failures": [
-          "Направление тотала противоречит модели матча"
-        ],
-        "market": "TOTAL_OVER",
-        "marketKey": "totals",
-        "marketFamily": "TOTAL",
-        "selectionCode": "OVER",
-        "point": 2.5,
-        "pick": "Тотал больше 2.5",
-        "pickRu": "Тотал больше 2.5",
-        "bookmakerOdds": 1.61,
-        "modelProbability": 0.586568,
-        "conservativeProbability": 0.465568,
-        "marketProbability": 0.608532,
-        "expectedValue": -0.250435,
-        "edge": -0.142963,
-        "dataTier": "MARKET",
-        "dataQuality": 34.0,
-        "quoteCount": 5,
-        "agreement": 81.0,
-        "marketStability": 83.9,
-        "anomaly": 10.1,
-        "obviousMarketScore": 66.5458,
-        "qualification": {
-          "qualified": false,
-          "failures": [
-            "Модель счёта не подтверждает выбранное направление тотала",
-            "Недостаточная консервативная вероятность",
-            "Недостаточная расчётная вероятность",
-            "Недостаточное преимущество над рынком",
-            "Недостаточное математическое ожидание",
-            "Недостаточная полнота данных",
-            "Нет независимой статистической модели команд"
-          ]
-        },
-        "strategyFailures": [
-          "Основной фильтр: Модель счёта не подтверждает выбранное направление тотала",
-          "Основной фильтр: Недостаточная консервативная вероятность",
-          "Основной фильтр: Недостаточная расчётная вероятность",
-          "Основной фильтр: Недостаточное преимущество над рынком",
-          "Основной фильтр: Недостаточное математическое ожидание",
-          "Основной фильтр: Недостаточная полнота данных",
-          "Основной фильтр: Нет независимой статистической модели команд",
-          "Нет полноценной истории обеих команд",
-          "Недостаточное качество данных",
-          "Недостаточная консервативная вероятность",
-          "История и модель голов противоречат направлению тотала"
-        ],
-        "goalDirectionConflict": true,
-        "learningAdjustment": -0.010838,
-        "learningEvidence": [
-          {
-            "segment": "SPORT|soccer",
-            "samples": 643,
-            "bias": -0.0128,
-            "weight": 1.0,
-            "hitRate": 0.5443,
-            "averagePredicted": 0.5571,
-            "brierScore": 0.249799
-          },
-          {
-            "segment": "MARKET|soccer|TOTAL",
-            "samples": 397,
-            "bias": -0.0261,
-            "weight": 1.0,
-            "hitRate": 0.5642,
-            "averagePredicted": 0.5903,
-            "brierScore": 0.248268
-          },
-          {
-            "segment": "MARKET_DETAIL|soccer|TOTAL_OVER@2.5",
-            "samples": 109,
-            "bias": 0.0392,
-            "weight": 0.579,
-            "hitRate": 0.6239,
-            "averagePredicted": 0.5847,
-            "brierScore": 0.238084
-          },
-          {
-            "segment": "ODDS|soccer|MID",
-            "samples": 359,
-            "bias": -0.0077,
-            "weight": 1.0,
-            "hitRate": 0.585,
-            "averagePredicted": 0.5927,
-            "brierScore": 0.249662
-          },
-          {
-            "segment": "DATA_TIER|soccer|MARKET",
-            "samples": 100,
-            "bias": -0.0577,
-            "weight": 0.504,
-            "hitRate": 0.5,
-            "averagePredicted": 0.5577,
-            "brierScore": 0.247867
-          },
-          {
-            "segment": "PROBABILITY|soccer|P50",
-            "samples": 282,
-            "bias": -0.0049,
-            "weight": 1.0,
-            "hitRate": 0.5532,
-            "averagePredicted": 0.5581,
-            "brierScore": 0.245767
-          },
-          {
-            "segment": "MARKET_TIER|soccer|TOTAL|MARKET",
-            "samples": 64,
-            "bias": -0.0587,
-            "weight": 0.207,
-            "hitRate": 0.5,
-            "averagePredicted": 0.5587,
-            "brierScore": 0.250907
-          }
-        ],
-        "probability": 0.586568,
-        "odds": 1.61,
-        "shadowRankScore": 64.7628
-      },
-      {
-        "id": "239ed1ca39df5391b4d0",
-        "recordType": "SHADOW_CANDIDATE",
-        "learningSampleSource": "SHADOW_REJECTED",
-        "eventId": "d53edd76832cb10e01dc73412241d3f4",
-        "sport": "soccer",
-        "sportKey": "soccer_uefa_europa_league",
-        "league": "UEFA Europa League",
-        "home": "NK Celje",
-        "away": "Olympiakos Piraeus",
-        "commenceTime": "2026-12-10T17:45:00Z",
-        "status": "pending",
-        "trackedAt": "2026-12-10T14:49:26Z",
-        "failures": [
-          "Направление тотала противоречит модели матча"
-        ],
-        "market": "TOTAL_UNDER",
-        "marketKey": "totals",
-        "marketFamily": "TOTAL",
-        "selectionCode": "UNDER",
-        "point": 2.5,
-        "pick": "Тотал меньше 2.5",
-        "pickRu": "Тотал меньше 2.5",
-        "bookmakerOdds": 2.35,
-        "modelProbability": 0.482196,
-        "conservativeProbability": 0.414596,
-        "marketProbability": 0.421861,
-        "expectedValue": -0.0257,
-        "edge": -0.007266,
-        "dataTier": "HYBRID",
-        "dataQuality": 47.4,
-        "quoteCount": 10,
-        "agreement": 72.6,
-        "marketStability": 72.9,
-        "anomaly": 17.6,
-        "obviousMarketScore": 61.7926,
-        "qualification": {
-          "qualified": false,
-          "failures": [
-            "Консенсус букмекеров не подтверждает выбранное направление тотала",
-            "Ожидаемая сумма голов слишком высока для ставки на меньше",
-            "Недостаточная консервативная вероятность",
-            "Недостаточная расчётная вероятность",
-            "Недостаточное преимущество над рынком",
-            "Недостаточное математическое ожидание",
-            "Недостаточная полнота данных"
-          ]
-        },
-        "strategyFailures": [
-          "Основной фильтр: Консенсус букмекеров не подтверждает выбранное направление тотала",
-          "Основной фильтр: Ожидаемая сумма голов слишком высока для ставки на меньше",
-          "Основной фильтр: Недостаточная консервативная вероятность",
-          "Основной фильтр: Недостаточная расчётная вероятность",
-          "Основной фильтр: Недостаточное преимущество над рынком",
-          "Основной фильтр: Недостаточное математическое ожидание",
-          "Основной фильтр: Недостаточная полнота данных",
-          "Недостаточное качество данных",
-          "Недостаточная консервативная вероятность",
-          "История и модель голов противоречат направлению тотала"
-        ],
-        "goalDirectionConflict": true,
-        "learningAdjustment": -0.025418,
-        "learningEvidence": [
-          {
-            "segment": "SPORT|soccer",
-            "samples": 643,
-            "bias": -0.0128,
-            "weight": 1.0,
-            "hitRate": 0.5443,
-            "averagePredicted": 0.5571,
-            "brierScore": 0.249799
-          },
-          {
-            "segment": "MARKET|soccer|TOTAL",
-            "samples": 397,
-            "bias": -0.0261,
-            "weight": 1.0,
-            "hitRate": 0.5642,
-            "averagePredicted": 0.5903,
-            "brierScore": 0.248268
-          },
-          {
-            "segment": "MARKET_DETAIL|soccer|TOTAL_UNDER@2.5",
-            "samples": 75,
-            "bias": -0.0327,
-            "weight": 0.298,
-            "hitRate": 0.5467,
-            "averagePredicted": 0.5793,
-            "brierScore": 0.245839
-          },
-          {
-            "segment": "ODDS|soccer|HIGH",
-            "samples": 66,
-            "bias": -0.0328,
-            "weight": 0.223,
-            "hitRate": 0.3939,
-            "averagePredicted": 0.4267,
-            "brierScore": 0.241768
-          },
-          {
-            "segment": "DATA_TIER|soccer|HYBRID",
-            "samples": 242,
-            "bias": -0.0414,
-            "weight": 1.0,
-            "hitRate": 0.5083,
-            "averagePredicted": 0.5497,
-            "brierScore": 0.254283
-          },
-          {
-            "segment": "PROBABILITY|soccer|P50",
-            "samples": 282,
-            "bias": -0.0049,
-            "weight": 1.0,
-            "hitRate": 0.5532,
-            "averagePredicted": 0.5581,
-            "brierScore": 0.245767
-          },
-          {
-            "segment": "MARKET_TIER|soccer|TOTAL|HYBRID",
-            "samples": 151,
-            "bias": -0.0508,
-            "weight": 0.926,
-            "hitRate": 0.543,
-            "averagePredicted": 0.5939,
-            "brierScore": 0.258265
-          },
-          {
-            "segment": "MARKET_DETAIL_TIER|soccer|TOTAL_UNDER@2.5|HYBRID",
-            "samples": 46,
-            "bias": -0.0353,
-            "weight": 0.058,
-            "hitRate": 0.5435,
-            "averagePredicted": 0.5787,
-            "brierScore": 0.244978
-          }
-        ],
-        "probability": 0.482196,
-        "odds": 2.35,
-        "shadowRankScore": 60.4471
-      },
       {
         "id": "c136d4a779d3a86f279c",
         "recordType": "SHADOW_CANDIDATE",
