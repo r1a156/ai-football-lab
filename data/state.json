@@ -2,7 +2,7 @@
   "meta": {
     "version": "10.0.0",
     "mode": "real",
-    "updatedAt": "2026-12-18T15:42:45Z",
+    "updatedAt": "2026-12-18T23:43:08Z",
     "analysisDateLocal": "2026-12-18",
     "status": "RECOVERY_DAY",
     "sourceMarker": "V10_R15F_R3_FINAL_COGNITIVE_PORTFOLIO",
@@ -86,7 +86,7 @@
     "maximumDailyExposurePercent": 30,
     "stakePolicy": "PER_PREDICTION_PERCENT_OF_BANK",
     "migrationAt": "2026-08-03T18:22:26Z",
-    "analysisGeneratedAt": "2026-12-18T15:42:45Z",
+    "analysisGeneratedAt": "2026-12-18T23:43:08Z",
     "analysisTarget": 15,
     "analysisPublished": 2,
     "bestBetsTarget": 3,
@@ -138,13 +138,13 @@
     "marketPolicy": "R14_FOOTBALL_STANDARD_MARKETS_ONLY",
     "futurePublicationPolicy": "FOOTBALL_ONLY_NO_ASIAN_MARKETS",
     "translationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
-    "batchUnresolvedReleaseAt": "2026-12-18T02:46:13Z",
+    "batchUnresolvedReleaseAt": "2026-12-18T23:43:08Z",
     "batchUnresolvedRelease": {
-      "analysis": 3,
-      "bestBets": 3
+      "analysis": 2,
+      "bestBets": 2
     },
     "footballOnly": true,
-    "r15SettlementAt": "2026-12-18T15:42:41Z",
+    "r15SettlementAt": "2026-12-18T23:43:08Z",
     "nextPortfolioStatus": "PUBLISHED",
     "firstActiveOperationalDate": "2026-10-05",
     "firstActiveWindowStart": "2026-10-05T05:00:00Z",
@@ -262,7 +262,7 @@
   "dailyAnalysis": [
     {
       "id": "analysis-5145f68366541bda6a46",
-      "recordType": "DAILY_ANALYSIS",
+      "recordType": "ANALYSIS",
       "rank": 1,
       "eventId": "986482be02b11ae3818dd624e2463771",
       "sport": "soccer",
@@ -274,8 +274,8 @@
       "leagueRu": "Дутч Ередивисие",
       "home": "SC Telstar",
       "away": "Willem II",
-      "homeRu": "Телстар",
-      "awayRu": "Виллем II",
+      "homeRu": "СК Телстар",
+      "awayRu": "Виллем Ии",
       "commenceTime": "2026-12-18T19:00:00Z",
       "marketKey": "h2h",
       "market": "HOME_WIN",
@@ -715,10 +715,10 @@
         ]
       },
       "alternatives": [],
-      "status": "pending",
+      "status": "unresolved",
       "score": "",
       "publishedAt": "2026-12-18T15:42:45Z",
-      "settledAt": null,
+      "settledAt": "2026-12-18T23:43:08Z",
       "isBestBet": true,
       "stake": 0.0,
       "profit": 0.0,
@@ -1086,11 +1086,17 @@
       },
       "batchId": "batch-76437459c06e5816ef22",
       "batchSequence": 89,
-      "batchStatus": "ACTIVE"
+      "batchStatus": "ACTIVE",
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "statusLabel": "Результат не подтверждён",
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 1,
+      "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
+      "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     },
     {
       "id": "analysis-a539deb29a5561ab2643",
-      "recordType": "DAILY_ANALYSIS",
+      "recordType": "ANALYSIS",
       "rank": 2,
       "eventId": "a59c135ff20f24b122d68dc19653f8b5",
       "sport": "soccer",
@@ -1102,8 +1108,8 @@
       "leagueRu": "Серие А - Итали",
       "home": "Frosinone",
       "away": "Lazio",
-      "homeRu": "Frosinone Calcio (women)",
-      "awayRu": "Лацио",
+      "homeRu": "Фросиноне",
+      "awayRu": "Лазио",
       "commenceTime": "2026-12-18T17:30:00Z",
       "marketKey": "h2h",
       "market": "AWAY_WIN",
@@ -1537,10 +1543,10 @@
         ]
       },
       "alternatives": [],
-      "status": "pending",
+      "status": "unresolved",
       "score": "",
       "publishedAt": "2026-12-18T15:42:45Z",
-      "settledAt": null,
+      "settledAt": "2026-12-18T23:43:08Z",
       "isBestBet": true,
       "stake": 0.0,
       "profit": 0.0,
@@ -1920,7 +1926,13 @@
       },
       "batchId": "batch-76437459c06e5816ef22",
       "batchSequence": 89,
-      "batchStatus": "ACTIVE"
+      "batchStatus": "ACTIVE",
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "statusLabel": "Результат не подтверждён",
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 1,
+      "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
+      "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     }
   ],
   "bestBets": [
@@ -1938,8 +1950,8 @@
       "leagueRu": "Дутч Ередивисие",
       "home": "SC Telstar",
       "away": "Willem II",
-      "homeRu": "Телстар",
-      "awayRu": "Виллем II",
+      "homeRu": "СК Телстар",
+      "awayRu": "Виллем Ии",
       "commenceTime": "2026-12-18T19:00:00Z",
       "marketKey": "h2h",
       "market": "HOME_WIN",
@@ -2379,10 +2391,10 @@
         ]
       },
       "alternatives": [],
-      "status": "pending",
+      "status": "unresolved",
       "score": "",
       "publishedAt": "2026-12-18T15:42:45Z",
-      "settledAt": null,
+      "settledAt": "2026-12-18T23:43:08Z",
       "isBestBet": true,
       "stake": 0.0,
       "stakePercent": 0.0,
@@ -2740,11 +2752,16 @@
       "rankLabel": "Самый надёжный прогноз",
       "stakeAssignedAt": null,
       "bankPolicy": "NO_BANK_UNLESS_GUARD_AND_POSITIVE_EV",
-      "statusLabel": "Ожидается",
+      "statusLabel": "Результат не подтверждён",
       "premiumLabel": null,
       "batchId": "batch-76437459c06e5816ef22",
       "batchSequence": 89,
-      "batchStatus": "ACTIVE"
+      "batchStatus": "ACTIVE",
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 1,
+      "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
+      "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     },
     {
       "id": "ranked-51c89877b919f244c1e9",
@@ -2760,8 +2777,8 @@
       "leagueRu": "Серие А - Итали",
       "home": "Frosinone",
       "away": "Lazio",
-      "homeRu": "Frosinone Calcio (women)",
-      "awayRu": "Лацио",
+      "homeRu": "Фросиноне",
+      "awayRu": "Лазио",
       "commenceTime": "2026-12-18T17:30:00Z",
       "marketKey": "h2h",
       "market": "AWAY_WIN",
@@ -3195,10 +3212,10 @@
         ]
       },
       "alternatives": [],
-      "status": "pending",
+      "status": "unresolved",
       "score": "",
       "publishedAt": "2026-12-18T15:42:45Z",
-      "settledAt": null,
+      "settledAt": "2026-12-18T23:43:08Z",
       "isBestBet": true,
       "stake": 0.0,
       "stakePercent": 0.0,
@@ -3568,11 +3585,16 @@
       "rankLabel": "Надёжность №2",
       "stakeAssignedAt": null,
       "bankPolicy": "NO_BANK_UNLESS_GUARD_AND_POSITIVE_EV",
-      "statusLabel": "Ожидается",
+      "statusLabel": "Результат не подтверждён",
       "premiumLabel": null,
       "batchId": "batch-76437459c06e5816ef22",
       "batchSequence": 89,
-      "batchStatus": "ACTIVE"
+      "batchStatus": "ACTIVE",
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 1,
+      "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
+      "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     }
   ],
   "predictions": [
@@ -3590,8 +3612,8 @@
       "leagueRu": "Дутч Ередивисие",
       "home": "SC Telstar",
       "away": "Willem II",
-      "homeRu": "Телстар",
-      "awayRu": "Виллем II",
+      "homeRu": "СК Телстар",
+      "awayRu": "Виллем Ии",
       "commenceTime": "2026-12-18T19:00:00Z",
       "marketKey": "h2h",
       "market": "HOME_WIN",
@@ -4031,10 +4053,10 @@
         ]
       },
       "alternatives": [],
-      "status": "pending",
+      "status": "unresolved",
       "score": "",
       "publishedAt": "2026-12-18T15:42:45Z",
-      "settledAt": null,
+      "settledAt": "2026-12-18T23:43:08Z",
       "isBestBet": true,
       "stake": 0.0,
       "stakePercent": 0.0,
@@ -4392,11 +4414,16 @@
       "rankLabel": "Самый надёжный прогноз",
       "stakeAssignedAt": null,
       "bankPolicy": "NO_BANK_UNLESS_GUARD_AND_POSITIVE_EV",
-      "statusLabel": "Ожидается",
+      "statusLabel": "Результат не подтверждён",
       "premiumLabel": null,
       "batchId": "batch-76437459c06e5816ef22",
       "batchSequence": 89,
-      "batchStatus": "ACTIVE"
+      "batchStatus": "ACTIVE",
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 1,
+      "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
+      "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     },
     {
       "id": "ranked-51c89877b919f244c1e9",
@@ -4412,8 +4439,8 @@
       "leagueRu": "Серие А - Итали",
       "home": "Frosinone",
       "away": "Lazio",
-      "homeRu": "Frosinone Calcio (women)",
-      "awayRu": "Лацио",
+      "homeRu": "Фросиноне",
+      "awayRu": "Лазио",
       "commenceTime": "2026-12-18T17:30:00Z",
       "marketKey": "h2h",
       "market": "AWAY_WIN",
@@ -4847,10 +4874,10 @@
         ]
       },
       "alternatives": [],
-      "status": "pending",
+      "status": "unresolved",
       "score": "",
       "publishedAt": "2026-12-18T15:42:45Z",
-      "settledAt": null,
+      "settledAt": "2026-12-18T23:43:08Z",
       "isBestBet": true,
       "stake": 0.0,
       "stakePercent": 0.0,
@@ -5220,11 +5247,16 @@
       "rankLabel": "Надёжность №2",
       "stakeAssignedAt": null,
       "bankPolicy": "NO_BANK_UNLESS_GUARD_AND_POSITIVE_EV",
-      "statusLabel": "Ожидается",
+      "statusLabel": "Результат не подтверждён",
       "premiumLabel": null,
       "batchId": "batch-76437459c06e5816ef22",
       "batchSequence": 89,
-      "batchStatus": "ACTIVE"
+      "batchStatus": "ACTIVE",
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 1,
+      "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
+      "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     }
   ],
   "analysisHistory": [
@@ -20610,8 +20642,8 @@
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
       "statusLabel": "Результат не подтверждён",
-      "settlementLastAttemptAt": "2026-12-18T15:42:41Z",
-      "settlementAttempts": 1518,
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 1519,
       "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
       "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     },
@@ -165776,8 +165808,8 @@
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
       "statusLabel": "Результат не подтверждён",
-      "settlementLastAttemptAt": "2026-12-18T15:42:41Z",
-      "settlementAttempts": 492,
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 493,
       "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
       "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     },
@@ -311464,8 +311496,8 @@
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
       "statusLabel": "Результат не подтверждён",
-      "settlementLastAttemptAt": "2026-12-18T15:42:41Z",
-      "settlementAttempts": 281,
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 282,
       "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
       "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     },
@@ -342694,8 +342726,8 @@
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
       "statusLabel": "Результат не подтверждён",
-      "settlementLastAttemptAt": "2026-12-18T15:42:41Z",
-      "settlementAttempts": 249,
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 250,
       "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
       "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     },
@@ -523064,8 +523096,8 @@
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
       "statusLabel": "Результат не подтверждён",
-      "settlementLastAttemptAt": "2026-12-18T15:42:41Z",
-      "settlementAttempts": 14,
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 15,
       "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
       "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     },
@@ -523901,8 +523933,8 @@
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
       "statusLabel": "Результат не подтверждён",
-      "settlementLastAttemptAt": "2026-12-18T15:42:41Z",
-      "settlementAttempts": 14,
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 15,
       "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
       "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     },
@@ -524738,8 +524770,8 @@
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
       "statusLabel": "Результат не подтверждён",
-      "settlementLastAttemptAt": "2026-12-18T15:42:41Z",
-      "settlementAttempts": 14,
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 15,
       "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
       "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     },
@@ -525198,10 +525230,10 @@
         ]
       },
       "alternatives": [],
-      "status": "pending",
+      "status": "unresolved",
       "score": "",
       "publishedAt": "2026-12-18T15:42:45Z",
-      "settledAt": null,
+      "settledAt": "2026-12-18T23:43:08Z",
       "isBestBet": true,
       "stake": 0.0,
       "profit": 0.0,
@@ -525571,7 +525603,11 @@
       "batchSequence": 89,
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
-      "statusLabel": "Ожидается"
+      "statusLabel": "Результат не подтверждён",
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 1,
+      "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
+      "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     },
     {
       "id": "analysis-a539deb29a5561ab2643",
@@ -526022,10 +526058,10 @@
         ]
       },
       "alternatives": [],
-      "status": "pending",
+      "status": "unresolved",
       "score": "",
       "publishedAt": "2026-12-18T15:42:45Z",
-      "settledAt": null,
+      "settledAt": "2026-12-18T23:43:08Z",
       "isBestBet": true,
       "stake": 0.0,
       "profit": 0.0,
@@ -526407,7 +526443,11 @@
       "batchSequence": 89,
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
-      "statusLabel": "Ожидается"
+      "statusLabel": "Результат не подтверждён",
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 1,
+      "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
+      "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     }
   ],
   "history": [
@@ -631018,8 +631058,8 @@
       "batchSequence": 61,
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
-      "settlementLastAttemptAt": "2026-12-18T15:42:41Z",
-      "settlementAttempts": 249,
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 250,
       "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
       "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     },
@@ -693514,8 +693554,8 @@
       "batchSequence": 88,
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
-      "settlementLastAttemptAt": "2026-12-18T15:42:41Z",
-      "settlementAttempts": 14,
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 15,
       "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
       "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     },
@@ -694344,8 +694384,8 @@
       "batchSequence": 88,
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
-      "settlementLastAttemptAt": "2026-12-18T15:42:41Z",
-      "settlementAttempts": 14,
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 15,
       "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
       "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     },
@@ -695174,8 +695214,8 @@
       "batchSequence": 88,
       "batchStatus": "ACTIVE",
       "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
-      "settlementLastAttemptAt": "2026-12-18T15:42:41Z",
-      "settlementAttempts": 14,
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 15,
       "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
       "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     },
@@ -695634,10 +695674,10 @@
         ]
       },
       "alternatives": [],
-      "status": "pending",
+      "status": "unresolved",
       "score": "",
       "publishedAt": "2026-12-18T15:42:45Z",
-      "settledAt": null,
+      "settledAt": "2026-12-18T23:43:08Z",
       "isBestBet": true,
       "stake": 0.0,
       "stakePercent": 0.0,
@@ -695995,12 +696035,16 @@
       "rankLabel": "Самый надёжный прогноз",
       "stakeAssignedAt": null,
       "bankPolicy": "NO_BANK_UNLESS_GUARD_AND_POSITIVE_EV",
-      "statusLabel": "Ожидается",
+      "statusLabel": "Результат не подтверждён",
       "premiumLabel": null,
       "batchId": "batch-76437459c06e5816ef22",
       "batchSequence": 89,
       "batchStatus": "ACTIVE",
-      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT"
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 1,
+      "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
+      "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     },
     {
       "id": "ranked-51c89877b919f244c1e9",
@@ -696451,10 +696495,10 @@
         ]
       },
       "alternatives": [],
-      "status": "pending",
+      "status": "unresolved",
       "score": "",
       "publishedAt": "2026-12-18T15:42:45Z",
-      "settledAt": null,
+      "settledAt": "2026-12-18T23:43:08Z",
       "isBestBet": true,
       "stake": 0.0,
       "stakePercent": 0.0,
@@ -696824,12 +696868,16 @@
       "rankLabel": "Надёжность №2",
       "stakeAssignedAt": null,
       "bankPolicy": "NO_BANK_UNLESS_GUARD_AND_POSITIVE_EV",
-      "statusLabel": "Ожидается",
+      "statusLabel": "Результат не подтверждён",
       "premiumLabel": null,
       "batchId": "batch-76437459c06e5816ef22",
       "batchSequence": 89,
       "batchStatus": "ACTIVE",
-      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT"
+      "localizationPolicy": "OFFICIAL_DICTIONARY_THEN_FULL_UNICODE_TRANSLITERATION_NO_MIXED_SCRIPT",
+      "settlementLastAttemptAt": "2026-12-18T23:43:08Z",
+      "settlementAttempts": 1,
+      "settlementSource": "BATCH_TIMEOUT_NO_CONFIRMED_FINAL",
+      "batchReleaseReason": "RESULT_NOT_CONFIRMED_AFTER_CONSERVATIVE_WINDOW"
     }
   ],
   "bank": {
@@ -697410,7 +697458,7 @@
     "wonBestBets": 101,
     "lostBestBets": 92,
     "pushBestBets": 0,
-    "pendingBestBets": 2,
+    "pendingBestBets": 0,
     "allPredictions": {
       "total": 631,
       "settled": 622,
@@ -697419,8 +697467,8 @@
       "lost": 287,
       "push": 0,
       "void": 0,
-      "unresolved": 7,
-      "pending": 2,
+      "unresolved": 9,
+      "pending": 0,
       "accuracy": 53.9,
       "profit": 0.0
     },
@@ -697432,37 +697480,37 @@
       "lost": 92,
       "push": 0,
       "void": 19,
-      "unresolved": 4,
-      "pending": 2,
+      "unresolved": 6,
+      "pending": 0,
       "accuracy": 52.3,
       "profit": -6556.74
     },
     "windows": {
       "7": {
         "allPredictions": {
-          "total": 61,
-          "settled": 56,
-          "decided": 56,
-          "won": 28,
-          "lost": 28,
+          "total": 51,
+          "settled": 46,
+          "decided": 46,
+          "won": 24,
+          "lost": 22,
           "push": 0,
           "void": 0,
-          "unresolved": 3,
-          "pending": 2,
-          "accuracy": 50.0,
+          "unresolved": 5,
+          "pending": 0,
+          "accuracy": 52.2,
           "profit": 0.0
         },
         "bestBets": {
-          "total": 23,
-          "settled": 18,
-          "decided": 18,
-          "won": 10,
-          "lost": 8,
+          "total": 20,
+          "settled": 15,
+          "decided": 15,
+          "won": 9,
+          "lost": 6,
           "push": 0,
           "void": 0,
-          "unresolved": 3,
-          "pending": 2,
-          "accuracy": 55.6,
+          "unresolved": 5,
+          "pending": 0,
+          "accuracy": 60.0,
           "profit": 0.0
         }
       },
@@ -697475,8 +697523,8 @@
           "lost": 84,
           "push": 0,
           "void": 0,
-          "unresolved": 3,
-          "pending": 2,
+          "unresolved": 5,
+          "pending": 0,
           "accuracy": 52.0,
           "profit": 0.0
         },
@@ -697488,8 +697536,8 @@
           "lost": 20,
           "push": 0,
           "void": 0,
-          "unresolved": 3,
-          "pending": 2,
+          "unresolved": 5,
+          "pending": 0,
           "accuracy": 59.2,
           "profit": -860.82
         }
@@ -697503,8 +697551,8 @@
           "lost": 259,
           "push": 0,
           "void": 0,
-          "unresolved": 6,
-          "pending": 2,
+          "unresolved": 8,
+          "pending": 0,
           "accuracy": 53.2,
           "profit": 0.0
         },
@@ -697516,8 +697564,8 @@
           "lost": 82,
           "push": 0,
           "void": 3,
-          "unresolved": 4,
-          "pending": 2,
+          "unresolved": 6,
+          "pending": 0,
           "accuracy": 51.8,
           "profit": -3527.82
         }
@@ -697531,8 +697579,8 @@
           "lost": 287,
           "push": 0,
           "void": 0,
-          "unresolved": 7,
-          "pending": 2,
+          "unresolved": 9,
+          "pending": 0,
           "accuracy": 53.9,
           "profit": 0.0
         },
@@ -697544,8 +697592,8 @@
           "lost": 92,
           "push": 0,
           "void": 19,
-          "unresolved": 4,
-          "pending": 2,
+          "unresolved": 6,
+          "pending": 0,
           "accuracy": 52.3,
           "profit": -6556.74
         }
@@ -697561,8 +697609,8 @@
         "lost": 287,
         "push": 0,
         "void": 0,
-        "unresolved": 7,
-        "pending": 2,
+        "unresolved": 9,
+        "pending": 0,
         "accuracy": 53.9,
         "profit": 0.0
       }
@@ -697591,8 +697639,8 @@
         "lost": 128,
         "push": 0,
         "void": 0,
-        "unresolved": 5,
-        "pending": 2,
+        "unresolved": 7,
+        "pending": 0,
         "accuracy": 50.4,
         "profit": 0.0
       },
@@ -697733,8 +697781,8 @@
         "lost": 8,
         "push": 0,
         "void": 0,
-        "unresolved": 0,
-        "pending": 1,
+        "unresolved": 1,
+        "pending": 0,
         "accuracy": 68.0,
         "profit": 0.0
       },
@@ -697845,8 +697893,8 @@
         "lost": 13,
         "push": 0,
         "void": 0,
-        "unresolved": 0,
-        "pending": 1,
+        "unresolved": 1,
+        "pending": 0,
         "accuracy": 27.8,
         "profit": 0.0
       },
@@ -697917,8 +697965,8 @@
         "lost": 151,
         "push": 0,
         "void": 0,
-        "unresolved": 5,
-        "pending": 1,
+        "unresolved": 6,
+        "pending": 0,
         "accuracy": 57.1,
         "profit": 0.0
       },
@@ -697931,8 +697979,8 @@
         "lost": 97,
         "push": 0,
         "void": 0,
-        "unresolved": 1,
-        "pending": 1,
+        "unresolved": 2,
+        "pending": 0,
         "accuracy": 52.0,
         "profit": 0.0
       },
@@ -697976,7 +698024,7 @@
   },
   "learning": {
     "version": 2,
-    "updatedAt": "2026-12-18T15:42:41Z",
+    "updatedAt": "2026-12-18T23:43:08Z",
     "segments": {
       "SPORT|soccer": {
         "settled": 720,
@@ -759760,7 +759808,7 @@
       "minimumSamples": 40,
       "fullWeightSamples": 160,
       "maximumProbabilityAdjustment": 0.04,
-      "updatedAt": "2026-12-18T15:53:08Z"
+      "updatedAt": "2026-12-18T23:43:10Z"
     },
     "integrityRepair": {
       "appliedAt": "2026-07-31T17:06:14Z",
@@ -759972,7 +760020,7 @@
   },
   "historyMaintenance": {
     "version": 1,
-    "updatedAt": "2026-12-18T15:53:07Z",
+    "updatedAt": "2026-12-18T23:43:08Z",
     "analysisHistory": {
       "input": 631,
       "output": 631,
@@ -785084,11 +785132,11 @@
         "financialMode": "SHADOW_LEARNING_ONLY"
       }
     ],
-    "updatedAt": "2026-12-18T15:42:45Z",
+    "updatedAt": "2026-12-18T23:43:08Z",
     "statistics": {
       "tracked": 109,
       "pending": 0,
-      "settled": 109,
+      "settled": 98,
       "won": 55,
       "lost": 43,
       "push": 0
