@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T12:32:34Z",
+  "updatedAt": "2026-12-18T15:42:45Z",
   "operationalDayId": "2026-12-18-MSK-0800",
   "operationalWindowStart": "2026-12-18T05:00:00Z",
   "operationalWindowEnd": "2026-12-19T05:00:00Z",
@@ -8,7 +8,7 @@
     "realFixtures": 30,
     "historicalModelForecasts": 13,
     "withoutReliableHistoricalForecast": 17,
-    "verifiedOddsEvents": 0
+    "verifiedOddsEvents": 3
   },
   "fixtures": [
     {
@@ -65,8 +65,8 @@
       "stake": 0.0,
       "forecast": null,
       "analysisStatus": "INSUFFICIENT_VERIFIED_HISTORY_OR_ALREADY_STARTED",
-      "reasonRu": "Недостаточно подтверждённой истории или надёжного сопоставления команд для расчёта вероятности",
-      "historyDiagnostic": "HISTORY_OR_TEAM_MATCH_UNVERIFIED"
+      "reasonRu": "Матч уже начался: предматчевый прогноз не рассчитывается",
+      "historyDiagnostic": "ALREADY_STARTED"
     },
     {
       "eventId": "cf8deff15fa1c82529ac3ea26c0a79cc",
@@ -356,7 +356,7 @@
       "away": "Lazio",
       "awayRu": "Лазио",
       "commenceTime": "2026-12-18T17:30:00Z",
-      "oddsAvailable": false,
+      "oddsAvailable": true,
       "publicationMode": "FIXTURE_INFORMATION_ONLY",
       "stake": 0.0,
       "forecast": {
@@ -419,7 +419,7 @@
       "away": "Willem II",
       "awayRu": "Виллем Ии",
       "commenceTime": "2026-12-18T19:00:00Z",
-      "oddsAvailable": false,
+      "oddsAvailable": true,
       "publicationMode": "FIXTURE_INFORMATION_ONLY",
       "stake": 0.0,
       "forecast": {
@@ -463,7 +463,7 @@
       "away": "Werder Bremen",
       "awayRu": "Вердер Бремен",
       "commenceTime": "2026-12-18T19:30:00Z",
-      "oddsAvailable": false,
+      "oddsAvailable": true,
       "publicationMode": "FIXTURE_INFORMATION_ONLY",
       "stake": 0.0,
       "forecast": {
