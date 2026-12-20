@@ -3,8 +3,8 @@
   "version": "10.0.0",
   "sourceMarker": "V10_R15F_R3_FINAL_COGNITIVE_PORTFOLIO",
   "mode": "recovery-day",
-  "startedAt": "2026-12-20T13:11:34Z",
-  "finishedAt": "2026-12-20T13:21:57Z",
+  "startedAt": "2026-12-20T17:49:28Z",
+  "finishedAt": "2026-12-20T17:59:46Z",
   "diagnostics": {
     "history": {
       "status": "FREE_DATA_MESH",
@@ -17,8 +17,8 @@
           "STATSBOMB_OPEN_DATA": "GREEN",
           "CLUBELO": "RED"
         },
-        "ingested": 2107,
-        "duplicates": 2107,
+        "ingested": 10076,
+        "duplicates": 10076,
         "historyMatches": 19697,
         "coverageStart": "2019-06-01T00:00:00Z",
         "coverageEnd": "2027-05-30T00:00:00Z"
@@ -34,21 +34,20 @@
         "STATSBOMB_OPEN_DATA": "GREEN",
         "CLUBELO": "RED"
       },
-      "ingested": 2107,
-      "duplicates": 2107,
+      "ingested": 10076,
+      "duplicates": 10076,
       "historyMatches": 19697,
       "coverageStart": "2019-06-01T00:00:00Z",
       "coverageEnd": "2027-05-30T00:00:00Z"
     },
     "theSportsDbCurrentHistory": {
       "status": "GREEN",
-      "requests": 44,
-      "matchesAdded": 44,
+      "requests": 43,
+      "matchesAdded": 43,
       "historyMatches": 19697,
       "errors": [
-        "136449:HTTPError",
         "136466:HTTPError",
-        "134506:HTTPError",
+        "135981:HTTPError",
         "136457:HTTPError",
         "136250:HTTPError",
         "145389:HTTPError",
@@ -57,7 +56,7 @@
         "134147:HTTPError",
         "134280:HTTPError",
         "134464:HTTPError",
-        "137932:HTTPError",
+        "134285:HTTPError",
         "145171:HTTPError",
         "145207:HTTPError",
         "145176:HTTPError",
@@ -65,7 +64,8 @@
         "137889:HTTPError",
         "137887:HTTPError",
         "134449:HTTPError",
-        "133953:HTTPError"
+        "133953:HTTPError",
+        "137878:HTTPError"
       ]
     },
     "trackedHistory": {
@@ -85,19 +85,19 @@
       "operationalDateLocal": "2026-12-20",
       "operationalWindowStart": "2026-12-20T05:00:00Z",
       "operationalWindowEnd": "2026-12-21T05:00:00Z",
-      "queryWindowStart": "2026-12-20T13:56:34Z",
+      "queryWindowStart": "2026-12-20T18:34:28Z",
       "queryWindowEnd": "2026-12-21T05:00:00Z",
-      "searchWindowMaximumEnd": "2026-12-23T13:56:34Z",
+      "searchWindowMaximumEnd": "2026-12-23T18:34:28Z",
       "windowStartLocal": "2026-12-20T08:00:00+03:00",
       "windowEndLocal": "2026-12-21T08:00:00+03:00",
       "durationHours": 24,
       "searchHorizonHours": 72,
       "policy": "ROLLING_PREMATCH_HORIZON_72H_BREADTH_FIRST",
       "calendarWindowStart": "2026-12-20T05:00:00Z",
-      "selectionWindowStart": "2026-12-20T13:56:34Z",
+      "selectionWindowStart": "2026-12-20T18:34:28Z",
       "selectionWindowEnd": "2026-12-21T05:00:00Z",
       "activeFootballCompetitions": 30,
-      "events": 67,
+      "events": 28,
       "targetEvents": 120,
       "targetReached": false,
       "stagesUsed": 1,
@@ -107,36 +107,32 @@
           "name": "CURRENT_OPERATIONAL_REMAINDER",
           "start": "2026-12-20T05:00:00Z",
           "end": "2026-12-21T05:00:00Z",
-          "newEvents": 67,
-          "cumulativeEvents": 67,
+          "newEvents": 28,
+          "cumulativeEvents": 28,
           "providerErrors": 0
         }
       ],
-      "sportKeysWithEvents": 18,
+      "sportKeysWithEvents": 14,
       "eventsBySportKey": {
-        "soccer_netherlands_eredivisie": 5,
-        "soccer_italy_serie_a": 5,
-        "soccer_spl": 2,
-        "soccer_belgium_first_div": 4,
-        "soccer_germany_bundesliga2": 3,
-        "soccer_germany_liga3": 3,
-        "soccer_england_league2": 1,
-        "soccer_switzerland_superleague": 3,
-        "soccer_turkey_super_league": 2,
-        "soccer_germany_bundesliga_women": 3,
-        "soccer_spain_la_liga": 5,
-        "soccer_spain_segunda_division": 5,
-        "soccer_france_coupe_de_france": 10,
-        "soccer_epl": 4,
-        "soccer_italy_serie_b": 2,
-        "soccer_germany_bundesliga": 3,
-        "soccer_greece_super_league": 4,
-        "soccer_portugal_primeira_liga": 3
+        "soccer_netherlands_eredivisie": 2,
+        "soccer_turkey_super_league": 1,
+        "soccer_italy_serie_b": 1,
+        "soccer_greece_super_league": 2,
+        "soccer_epl": 1,
+        "soccer_france_coupe_de_france": 5,
+        "soccer_germany_bundesliga": 2,
+        "soccer_italy_serie_a": 2,
+        "soccer_germany_bundesliga_women": 1,
+        "soccer_spain_segunda_division": 3,
+        "soccer_spain_la_liga": 3,
+        "soccer_belgium_first_div": 2,
+        "soccer_portugal_primeira_liga": 2,
+        "soccer_germany_liga3": 1
       },
       "errors": [],
-      "allDiscoveredEvents": 67,
-      "currentOperationalEvents": 53,
-      "excludedFutureOperationalEvents": 14,
+      "allDiscoveredEvents": 28,
+      "currentOperationalEvents": 9,
+      "excludedFutureOperationalEvents": 19,
       "publicationWindowPolicy": "CURRENT_MOSCOW_OPERATIONAL_24H_ONLY"
     },
     "quotaPlan": {
@@ -159,9 +155,9 @@
       "minimumCompetitionsForPortfolio": 3,
       "maximumCompetitionsForPortfolio": 8,
       "featuredCostPerCompetition": 2,
-      "competitionsWithEvents": 16,
+      "competitionsWithEvents": 8,
       "competitionsSelected": 0,
-      "competitionsDeferredByQuota": 16,
+      "competitionsDeferredByQuota": 8,
       "estimatedFeaturedCost": 0,
       "projectedEventsWithOdds": 0,
       "projectedHistoryCoveredEvents": 0,
@@ -170,30 +166,22 @@
       "candidateCompletionTarget": 84,
       "targetHistoryCoveredEvents": 15,
       "rankedCompetitionKeys": [
-        "soccer_netherlands_eredivisie",
-        "soccer_epl",
-        "soccer_italy_serie_a",
-        "soccer_greece_super_league",
-        "soccer_spain_la_liga",
-        "soccer_spain_segunda_division",
-        "soccer_germany_bundesliga",
         "soccer_portugal_primeira_liga",
-        "soccer_italy_serie_b",
-        "soccer_germany_bundesliga_women",
-        "soccer_germany_liga3",
         "soccer_belgium_first_div",
-        "soccer_france_coupe_de_france",
-        "soccer_spl",
-        "soccer_turkey_super_league",
-        "soccer_switzerland_superleague"
+        "soccer_germany_bundesliga",
+        "soccer_germany_liga3",
+        "soccer_netherlands_eredivisie",
+        "soccer_italy_serie_a",
+        "soccer_spain_la_liga",
+        "soccer_spain_segunda_division"
       ],
       "initialCompetitionKeys": [],
       "completionCompetitionKeys": [],
       "completionRounds": [],
-      "allEventsHistoricallyInspected": 53,
+      "allEventsHistoricallyInspected": 9,
       "competitionKeysSelected": [],
       "portfolioCompletionBurstActual": false,
-      "featuredEventsCollected": 17,
+      "featuredEventsCollected": 2,
       "advancedRecoveryReservedBeforeFeatured": 0,
       "advancedRecoveryRequested": 0,
       "advancedRecoveryReturned": 0,
@@ -204,8 +192,8 @@
       "qualifiedAfterAdvanced": 0,
       "noKeyFixtureOddsEnabled": true,
       "noKeyFixtureOddsStatus": "GREEN",
-      "noKeyFixtureOddsEvents": 17,
-      "noKeyFixtureOddsEventsWithThreeBookmakers": 17,
+      "noKeyFixtureOddsEvents": 2,
+      "noKeyFixtureOddsEventsWithThreeBookmakers": 2,
       "noKeyFixtureOddsSourceUpdatedAt": "2026-12-18T13:53:09Z",
       "noKeyFixtureOddsUsedCache": false,
       "noKeyFixtureOddsError": null,
@@ -234,10 +222,10 @@
       "advancedRecoveryAttemptedPairs": 0,
       "advancedRecoveryUnsupportedMarkets": {}
     },
-    "featuredOddsEvents": 17,
+    "featuredOddsEvents": 2,
     "advancedOddsEvents": 0,
     "analysis": {
-      "oddsEvents": 17,
+      "oddsEvents": 2,
       "eventsWithHistory": 0,
       "eventsWithMarkets": 0,
       "eventsQualified": 0,
@@ -245,221 +233,11 @@
       "premiumQualifiedEvents": 0,
       "marketCandidates": 0,
       "rejectedByQuality": 0,
-      "rejectedWithoutMarkets": 17,
+      "rejectedWithoutMarkets": 2,
       "rejectionReasons": {
-        "Нет пригодных рынков или котировок": 17
+        "Нет пригодных рынков или котировок": 2
       },
       "rejectedEvents": [
-        {
-          "eventId": "d77966ec6ba0c8de6c15541c939b1485",
-          "sportKey": "soccer_epl",
-          "league": "EPL",
-          "leagueRu": "Епл",
-          "home": "Sunderland",
-          "homeRu": "Сундерланд",
-          "away": "Crystal Palace",
-          "awayRu": "Кристал Палаке",
-          "commenceTime": "2026-12-20T14:00:00Z",
-          "failures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "e00b62b544ba4129ded230c9b0070d16",
-          "sportKey": "soccer_italy_serie_a",
-          "league": "Serie A - Italy",
-          "leagueRu": "Серие А - Итали",
-          "home": "Torino",
-          "homeRu": "Торино",
-          "away": "Cagliari",
-          "awayRu": "Каглиари",
-          "commenceTime": "2026-12-20T14:00:00Z",
-          "failures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "3696f180e157affafd42bcf81e2e1f5f",
-          "sportKey": "soccer_italy_serie_a",
-          "league": "Serie A - Italy",
-          "leagueRu": "Серие А - Итали",
-          "home": "Venezia",
-          "homeRu": "Венезиа",
-          "away": "Monza",
-          "awayRu": "Монза",
-          "commenceTime": "2026-12-20T14:00:00Z",
-          "failures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "73ed939a2476928463f2dbd7c2d133b1",
-          "sportKey": "soccer_spl",
-          "league": "Premiership - Scotland",
-          "leagueRu": "Премиершип - Скотланд",
-          "home": "Rangers",
-          "homeRu": "Рейнджерс",
-          "away": "Hearts",
-          "awayRu": "Хеарц",
-          "commenceTime": "2026-12-20T14:30:00Z",
-          "failures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "7bcc2e2904ac67074348683ae376805b",
-          "sportKey": "soccer_spain_segunda_division",
-          "league": "La Liga 2 - Spain",
-          "leagueRu": "Ла Лига 2 - Спаин",
-          "home": "Tenerife",
-          "homeRu": "Тенерифе",
-          "away": "Oviedo",
-          "awayRu": "Овиедо",
-          "commenceTime": "2026-12-20T15:15:00Z",
-          "failures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "8a01a3531f00891e2ebb38fa795d56af",
-          "sportKey": "soccer_greece_super_league",
-          "league": "Super League - Greece",
-          "leagueRu": "Супер Лига - Грееке",
-          "home": "Panathinaikos",
-          "homeRu": "Панатинаикос",
-          "away": "Iraklis FC",
-          "awayRu": "Ираклис ФК",
-          "commenceTime": "2026-12-20T15:30:00Z",
-          "failures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "ce674cd40905622e485f4f077a734c84",
-          "sportKey": "soccer_portugal_primeira_liga",
-          "league": "Primeira Liga - Portugal",
-          "leagueRu": "Примеира Лига - Португал",
-          "home": "Nacional",
-          "homeRu": "Накионал",
-          "away": "Moreirense FC",
-          "awayRu": "Мореиренсе ФК",
-          "commenceTime": "2026-12-20T15:30:00Z",
-          "failures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "bfcd460f28a448ec83a6fc205ec7164d",
-          "sportKey": "soccer_netherlands_eredivisie",
-          "league": "Dutch Eredivisie",
-          "leagueRu": "Дутч Ередивисие",
-          "home": "Go Ahead Eagles",
-          "homeRu": "Го Ахеад Еаглес",
-          "away": "Ajax",
-          "awayRu": "Аякс",
-          "commenceTime": "2026-12-20T15:45:00Z",
-          "failures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "a4ffd16f2876f9a4652014db1ab35f54",
-          "sportKey": "soccer_italy_serie_b",
-          "league": "Serie B - Italy",
-          "leagueRu": "Серие Б - Итали",
-          "home": "Palermo",
-          "homeRu": "Палермо",
-          "away": "Virtus Entella",
-          "awayRu": "Виртус Ентелла",
-          "commenceTime": "2026-12-20T16:15:00Z",
-          "failures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "2d570c6c039c264ed8f61c929c0d1788",
-          "sportKey": "soccer_greece_super_league",
-          "league": "Super League - Greece",
-          "leagueRu": "Супер Лига - Грееке",
-          "home": "OFI Crete",
-          "homeRu": "Офи Крете",
-          "away": "Kalamata FC",
-          "awayRu": "Каламата ФК",
-          "commenceTime": "2026-12-20T16:30:00Z",
-          "failures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "2876473402d898662157c4c2fbf7a033",
-          "sportKey": "soccer_italy_serie_a",
-          "league": "Serie A - Italy",
-          "leagueRu": "Серие А - Итали",
-          "home": "Genoa",
-          "homeRu": "Геноа",
-          "away": "Udinese",
-          "awayRu": "Удинесе",
-          "commenceTime": "2026-12-20T17:00:00Z",
-          "failures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "b6df888a4e89e3e431437e7d5bc8c56b",
-          "sportKey": "soccer_spain_la_liga",
-          "league": "La Liga - Spain",
-          "leagueRu": "Ла Лига - Спаин",
-          "home": "Alavés",
-          "homeRu": "Алавес",
-          "away": "Elche CF",
-          "awayRu": "Елче ФК",
-          "commenceTime": "2026-12-20T17:30:00Z",
-          "failures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "e37452b3e3fadd50727efd890672c99b",
-          "sportKey": "soccer_spain_la_liga",
-          "league": "La Liga - Spain",
-          "leagueRu": "Ла Лига - Спаин",
-          "home": "Getafe",
-          "homeRu": "Гетафе",
-          "away": "Levante",
-          "awayRu": "Леванте",
-          "commenceTime": "2026-12-20T17:30:00Z",
-          "failures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "a9d88281b1746b83bc9b7faa51689886",
-          "sportKey": "soccer_spain_segunda_division",
-          "league": "La Liga 2 - Spain",
-          "leagueRu": "Ла Лига 2 - Спаин",
-          "home": "Andorra CF",
-          "homeRu": "Андорра ФК",
-          "away": "Cádiz CF",
-          "awayRu": "Кадиз ФК",
-          "commenceTime": "2026-12-20T17:30:00Z",
-          "failures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "ee7b5dfe96f21f199ef99fdf31d4ebf8",
-          "sportKey": "soccer_belgium_first_div",
-          "league": "Belgium First Div",
-          "leagueRu": "Белгиум Фирст Див",
-          "home": "Westerlo",
-          "homeRu": "Вестерло",
-          "away": "Gent",
-          "awayRu": "Гент",
-          "commenceTime": "2026-12-20T18:15:00Z",
-          "failures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
         {
           "eventId": "64ebd69afb820c20cacf734c23e4325e",
           "sportKey": "soccer_netherlands_eredivisie",
@@ -500,324 +278,9 @@
       "partialPublication": false,
       "hardRejectionReasons": {},
       "marketRejectionReasons": {
-        "Нет пригодных рынков или котировок": 17
+        "Нет пригодных рынков или котировок": 2
       },
       "nearMissCandidates": [
-        {
-          "eventId": "d77966ec6ba0c8de6c15541c939b1485",
-          "league": "EPL",
-          "leagueRu": "Епл",
-          "home": "Sunderland",
-          "homeRu": "Сундерланд",
-          "away": "Crystal Palace",
-          "awayRu": "Кристал Палаке",
-          "bestCandidate": null,
-          "bestProbability": 0.0,
-          "bestOdds": null,
-          "dataQuality": 0.0,
-          "quoteCount": 0,
-          "probabilityGap": 0.56,
-          "qualityGap": 58.0,
-          "bookmakerGap": 3,
-          "hardFailures": [],
-          "marketFailures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "e00b62b544ba4129ded230c9b0070d16",
-          "league": "Serie A - Italy",
-          "leagueRu": "Серие А - Итали",
-          "home": "Torino",
-          "homeRu": "Торино",
-          "away": "Cagliari",
-          "awayRu": "Каглиари",
-          "bestCandidate": null,
-          "bestProbability": 0.0,
-          "bestOdds": null,
-          "dataQuality": 0.0,
-          "quoteCount": 0,
-          "probabilityGap": 0.56,
-          "qualityGap": 58.0,
-          "bookmakerGap": 3,
-          "hardFailures": [],
-          "marketFailures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "3696f180e157affafd42bcf81e2e1f5f",
-          "league": "Serie A - Italy",
-          "leagueRu": "Серие А - Итали",
-          "home": "Venezia",
-          "homeRu": "Венезиа",
-          "away": "Monza",
-          "awayRu": "Монза",
-          "bestCandidate": null,
-          "bestProbability": 0.0,
-          "bestOdds": null,
-          "dataQuality": 0.0,
-          "quoteCount": 0,
-          "probabilityGap": 0.56,
-          "qualityGap": 58.0,
-          "bookmakerGap": 3,
-          "hardFailures": [],
-          "marketFailures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "73ed939a2476928463f2dbd7c2d133b1",
-          "league": "Premiership - Scotland",
-          "leagueRu": "Премиершип - Скотланд",
-          "home": "Rangers",
-          "homeRu": "Рейнджерс",
-          "away": "Hearts",
-          "awayRu": "Хеарц",
-          "bestCandidate": null,
-          "bestProbability": 0.0,
-          "bestOdds": null,
-          "dataQuality": 0.0,
-          "quoteCount": 0,
-          "probabilityGap": 0.56,
-          "qualityGap": 58.0,
-          "bookmakerGap": 3,
-          "hardFailures": [],
-          "marketFailures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "7bcc2e2904ac67074348683ae376805b",
-          "league": "La Liga 2 - Spain",
-          "leagueRu": "Ла Лига 2 - Спаин",
-          "home": "Tenerife",
-          "homeRu": "Тенерифе",
-          "away": "Oviedo",
-          "awayRu": "Овиедо",
-          "bestCandidate": null,
-          "bestProbability": 0.0,
-          "bestOdds": null,
-          "dataQuality": 0.0,
-          "quoteCount": 0,
-          "probabilityGap": 0.56,
-          "qualityGap": 58.0,
-          "bookmakerGap": 3,
-          "hardFailures": [],
-          "marketFailures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "8a01a3531f00891e2ebb38fa795d56af",
-          "league": "Super League - Greece",
-          "leagueRu": "Супер Лига - Грееке",
-          "home": "Panathinaikos",
-          "homeRu": "Панатинаикос",
-          "away": "Iraklis FC",
-          "awayRu": "Ираклис ФК",
-          "bestCandidate": null,
-          "bestProbability": 0.0,
-          "bestOdds": null,
-          "dataQuality": 0.0,
-          "quoteCount": 0,
-          "probabilityGap": 0.56,
-          "qualityGap": 58.0,
-          "bookmakerGap": 3,
-          "hardFailures": [],
-          "marketFailures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "ce674cd40905622e485f4f077a734c84",
-          "league": "Primeira Liga - Portugal",
-          "leagueRu": "Примеира Лига - Португал",
-          "home": "Nacional",
-          "homeRu": "Накионал",
-          "away": "Moreirense FC",
-          "awayRu": "Мореиренсе ФК",
-          "bestCandidate": null,
-          "bestProbability": 0.0,
-          "bestOdds": null,
-          "dataQuality": 0.0,
-          "quoteCount": 0,
-          "probabilityGap": 0.56,
-          "qualityGap": 58.0,
-          "bookmakerGap": 3,
-          "hardFailures": [],
-          "marketFailures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "bfcd460f28a448ec83a6fc205ec7164d",
-          "league": "Dutch Eredivisie",
-          "leagueRu": "Дутч Ередивисие",
-          "home": "Go Ahead Eagles",
-          "homeRu": "Го Ахеад Еаглес",
-          "away": "Ajax",
-          "awayRu": "Аякс",
-          "bestCandidate": null,
-          "bestProbability": 0.0,
-          "bestOdds": null,
-          "dataQuality": 0.0,
-          "quoteCount": 0,
-          "probabilityGap": 0.56,
-          "qualityGap": 58.0,
-          "bookmakerGap": 3,
-          "hardFailures": [],
-          "marketFailures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "a4ffd16f2876f9a4652014db1ab35f54",
-          "league": "Serie B - Italy",
-          "leagueRu": "Серие Б - Итали",
-          "home": "Palermo",
-          "homeRu": "Палермо",
-          "away": "Virtus Entella",
-          "awayRu": "Виртус Ентелла",
-          "bestCandidate": null,
-          "bestProbability": 0.0,
-          "bestOdds": null,
-          "dataQuality": 0.0,
-          "quoteCount": 0,
-          "probabilityGap": 0.56,
-          "qualityGap": 58.0,
-          "bookmakerGap": 3,
-          "hardFailures": [],
-          "marketFailures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "2d570c6c039c264ed8f61c929c0d1788",
-          "league": "Super League - Greece",
-          "leagueRu": "Супер Лига - Грееке",
-          "home": "OFI Crete",
-          "homeRu": "Офи Крете",
-          "away": "Kalamata FC",
-          "awayRu": "Каламата ФК",
-          "bestCandidate": null,
-          "bestProbability": 0.0,
-          "bestOdds": null,
-          "dataQuality": 0.0,
-          "quoteCount": 0,
-          "probabilityGap": 0.56,
-          "qualityGap": 58.0,
-          "bookmakerGap": 3,
-          "hardFailures": [],
-          "marketFailures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "2876473402d898662157c4c2fbf7a033",
-          "league": "Serie A - Italy",
-          "leagueRu": "Серие А - Итали",
-          "home": "Genoa",
-          "homeRu": "Геноа",
-          "away": "Udinese",
-          "awayRu": "Удинесе",
-          "bestCandidate": null,
-          "bestProbability": 0.0,
-          "bestOdds": null,
-          "dataQuality": 0.0,
-          "quoteCount": 0,
-          "probabilityGap": 0.56,
-          "qualityGap": 58.0,
-          "bookmakerGap": 3,
-          "hardFailures": [],
-          "marketFailures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "b6df888a4e89e3e431437e7d5bc8c56b",
-          "league": "La Liga - Spain",
-          "leagueRu": "Ла Лига - Спаин",
-          "home": "Alavés",
-          "homeRu": "Алавес",
-          "away": "Elche CF",
-          "awayRu": "Елче ФК",
-          "bestCandidate": null,
-          "bestProbability": 0.0,
-          "bestOdds": null,
-          "dataQuality": 0.0,
-          "quoteCount": 0,
-          "probabilityGap": 0.56,
-          "qualityGap": 58.0,
-          "bookmakerGap": 3,
-          "hardFailures": [],
-          "marketFailures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "e37452b3e3fadd50727efd890672c99b",
-          "league": "La Liga - Spain",
-          "leagueRu": "Ла Лига - Спаин",
-          "home": "Getafe",
-          "homeRu": "Гетафе",
-          "away": "Levante",
-          "awayRu": "Леванте",
-          "bestCandidate": null,
-          "bestProbability": 0.0,
-          "bestOdds": null,
-          "dataQuality": 0.0,
-          "quoteCount": 0,
-          "probabilityGap": 0.56,
-          "qualityGap": 58.0,
-          "bookmakerGap": 3,
-          "hardFailures": [],
-          "marketFailures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "a9d88281b1746b83bc9b7faa51689886",
-          "league": "La Liga 2 - Spain",
-          "leagueRu": "Ла Лига 2 - Спаин",
-          "home": "Andorra CF",
-          "homeRu": "Андорра ФК",
-          "away": "Cádiz CF",
-          "awayRu": "Кадиз ФК",
-          "bestCandidate": null,
-          "bestProbability": 0.0,
-          "bestOdds": null,
-          "dataQuality": 0.0,
-          "quoteCount": 0,
-          "probabilityGap": 0.56,
-          "qualityGap": 58.0,
-          "bookmakerGap": 3,
-          "hardFailures": [],
-          "marketFailures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
-        {
-          "eventId": "ee7b5dfe96f21f199ef99fdf31d4ebf8",
-          "league": "Belgium First Div",
-          "leagueRu": "Белгиум Фирст Див",
-          "home": "Westerlo",
-          "homeRu": "Вестерло",
-          "away": "Gent",
-          "awayRu": "Гент",
-          "bestCandidate": null,
-          "bestProbability": 0.0,
-          "bestOdds": null,
-          "dataQuality": 0.0,
-          "quoteCount": 0,
-          "probabilityGap": 0.56,
-          "qualityGap": 58.0,
-          "bookmakerGap": 3,
-          "hardFailures": [],
-          "marketFailures": [
-            "Нет пригодных рынков или котировок"
-          ]
-        },
         {
           "eventId": "64ebd69afb820c20cacf734c23e4325e",
           "league": "Dutch Eredivisie",
@@ -862,26 +325,12 @@
         }
       ],
       "advancedRecoveryEventIds": [
-        "d77966ec6ba0c8de6c15541c939b1485",
-        "e00b62b544ba4129ded230c9b0070d16",
-        "3696f180e157affafd42bcf81e2e1f5f",
-        "73ed939a2476928463f2dbd7c2d133b1",
-        "7bcc2e2904ac67074348683ae376805b",
-        "8a01a3531f00891e2ebb38fa795d56af",
-        "ce674cd40905622e485f4f077a734c84",
-        "bfcd460f28a448ec83a6fc205ec7164d",
-        "a4ffd16f2876f9a4652014db1ab35f54",
-        "2d570c6c039c264ed8f61c929c0d1788",
-        "2876473402d898662157c4c2fbf7a033",
-        "b6df888a4e89e3e431437e7d5bc8c56b",
-        "e37452b3e3fadd50727efd890672c99b",
-        "a9d88281b1746b83bc9b7faa51689886",
-        "ee7b5dfe96f21f199ef99fdf31d4ebf8",
-        "64ebd69afb820c20cacf734c23e4325e"
+        "64ebd69afb820c20cacf734c23e4325e",
+        "f39ad3b2d7ee539f8c661ce41b931a29"
       ],
       "recoveryDayAttempt": {
         "mode": "BOOTSTRAP_PREVIEW",
-        "oddsEvents": 17,
+        "oddsEvents": 2,
         "eventsWithHistory": 0,
         "eventsEligible": 0,
         "minimumDataQuality": 58.0,
@@ -917,187 +366,187 @@
         "provider": "THE_ODDS_API",
         "label": "ODDS_SPORTS",
         "status": 200,
-        "elapsedSeconds": 0.133
+        "elapsedSeconds": 0.112
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_australia_aleague",
         "status": 200,
-        "elapsedSeconds": 0.143
+        "elapsedSeconds": 0.133
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_belgium_first_div",
         "status": 200,
-        "elapsedSeconds": 0.153
+        "elapsedSeconds": 0.098
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_efl_champ",
         "status": 200,
-        "elapsedSeconds": 0.134
+        "elapsedSeconds": 0.116
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_england_efl_cup",
         "status": 200,
-        "elapsedSeconds": 0.128
+        "elapsedSeconds": 0.085
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_england_efl_trophy",
         "status": 200,
-        "elapsedSeconds": 0.117
+        "elapsedSeconds": 0.091
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_england_league1",
         "status": 200,
-        "elapsedSeconds": 0.121
+        "elapsedSeconds": 0.102
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_england_league2",
         "status": 200,
-        "elapsedSeconds": 0.238
+        "elapsedSeconds": 0.178
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_epl",
         "status": 200,
-        "elapsedSeconds": 0.114
+        "elapsedSeconds": 0.16
+      },
+      {
+        "provider": "THE_ODDS_API",
+        "label": "EVENTS:soccer_fa_cup",
+        "status": 200,
+        "elapsedSeconds": 0.09
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_france_coupe_de_france",
         "status": 200,
-        "elapsedSeconds": 0.277
+        "elapsedSeconds": 0.095
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_france_ligue_one",
         "status": 200,
-        "elapsedSeconds": 0.119
+        "elapsedSeconds": 0.115
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_germany_bundesliga",
         "status": 200,
-        "elapsedSeconds": 0.115
-      },
-      {
-        "provider": "THE_ODDS_API",
-        "label": "EVENTS:soccer_germany_bundesliga2",
-        "status": 200,
-        "elapsedSeconds": 0.125
+        "elapsedSeconds": 0.179
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_germany_bundesliga_women",
         "status": 200,
-        "elapsedSeconds": 0.16
+        "elapsedSeconds": 0.116
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_germany_dfb_pokal",
         "status": 200,
-        "elapsedSeconds": 0.13
+        "elapsedSeconds": 0.095
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_germany_liga3",
         "status": 200,
-        "elapsedSeconds": 0.258
+        "elapsedSeconds": 0.098
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_greece_super_league",
         "status": 200,
-        "elapsedSeconds": 0.138
+        "elapsedSeconds": 0.087
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_italy_serie_a",
         "status": 200,
-        "elapsedSeconds": 0.126
+        "elapsedSeconds": 0.089
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_italy_serie_b",
         "status": 200,
-        "elapsedSeconds": 0.123
+        "elapsedSeconds": 0.09
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_netherlands_eredivisie",
         "status": 200,
-        "elapsedSeconds": 0.282
+        "elapsedSeconds": 0.111
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_norway_eliteserien",
         "status": 200,
-        "elapsedSeconds": 0.225
+        "elapsedSeconds": 0.085
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_portugal_primeira_liga",
         "status": 200,
-        "elapsedSeconds": 0.5
+        "elapsedSeconds": 0.098
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_saudi_arabia_pro_league",
         "status": 200,
-        "elapsedSeconds": 0.152
+        "elapsedSeconds": 0.102
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_spain_la_liga",
         "status": 200,
-        "elapsedSeconds": 0.124
+        "elapsedSeconds": 0.095
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_spain_segunda_division",
         "status": 200,
-        "elapsedSeconds": 0.132
+        "elapsedSeconds": 0.197
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_spl",
         "status": 200,
-        "elapsedSeconds": 0.25
+        "elapsedSeconds": 0.096
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_switzerland_superleague",
         "status": 200,
-        "elapsedSeconds": 0.214
+        "elapsedSeconds": 0.109
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_turkey_super_league",
         "status": 200,
-        "elapsedSeconds": 0.517
+        "elapsedSeconds": 0.087
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_uefa_champs_league",
         "status": 200,
-        "elapsedSeconds": 0.124
+        "elapsedSeconds": 0.099
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_uefa_europa_league",
         "status": 200,
-        "elapsedSeconds": 0.129
+        "elapsedSeconds": 0.104
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_uefa_nations_league",
         "status": 200,
-        "elapsedSeconds": 0.118
+        "elapsedSeconds": 0.094
       }
     ],
     "quota": {
@@ -1133,7 +582,7 @@
       "status": "UNAVAILABLE",
       "mode": "OBSERVATIONAL_SOURCE_INCOMPLETE",
       "confirmedEvents": 0,
-      "sourceUpdatedAt": "2026-12-20T13:21:57Z"
+      "sourceUpdatedAt": "2026-12-20T17:59:46Z"
     },
     "oddsProviderStatus": "LIMIT",
     "lossDiagnostics": {
