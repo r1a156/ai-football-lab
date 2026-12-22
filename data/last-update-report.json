@@ -3,8 +3,8 @@
   "version": "10.0.0",
   "sourceMarker": "V10_R15F_R3_FINAL_COGNITIVE_PORTFOLIO",
   "mode": "recovery-day",
-  "startedAt": "2026-12-22T04:03:31Z",
-  "finishedAt": "2026-12-22T04:15:07Z",
+  "startedAt": "2026-12-22T11:27:52Z",
+  "finishedAt": "2026-12-22T11:38:07Z",
   "diagnostics": {
     "history": {
       "status": "FREE_DATA_MESH",
@@ -17,9 +17,9 @@
           "STATSBOMB_OPEN_DATA": "GREEN",
           "CLUBELO": "RED"
         },
-        "ingested": 19827,
-        "duplicates": 19674,
-        "historyMatches": 19852,
+        "ingested": 2107,
+        "duplicates": 1985,
+        "historyMatches": 19766,
         "coverageStart": "2019-06-01T00:00:00Z",
         "coverageEnd": "2027-05-30T00:00:00Z"
       },
@@ -34,9 +34,9 @@
         "STATSBOMB_OPEN_DATA": "GREEN",
         "CLUBELO": "RED"
       },
-      "ingested": 19827,
-      "duplicates": 19674,
-      "historyMatches": 19852,
+      "ingested": 2107,
+      "duplicates": 1985,
+      "historyMatches": 19766,
       "coverageStart": "2019-06-01T00:00:00Z",
       "coverageEnd": "2027-05-30T00:00:00Z"
     },
@@ -44,10 +44,12 @@
       "status": "GREEN",
       "requests": 44,
       "matchesAdded": 44,
-      "historyMatches": 19852,
+      "historyMatches": 19766,
       "errors": [
-        "136449:HTTPError",
-        "136466:HTTPError",
+        "137782:HTTPError",
+        "144737:HTTPError",
+        "136460:HTTPError",
+        "135983:HTTPError",
         "134506:HTTPError",
         "136457:HTTPError",
         "136250:HTTPError",
@@ -55,17 +57,15 @@
         "134295:HTTPError",
         "134154:HTTPError",
         "134147:HTTPError",
-        "134280:HTTPError",
-        "134464:HTTPError",
+        "145212:HTTPError",
+        "137932:HTTPError",
         "145171:HTTPError",
         "145207:HTTPError",
         "145176:HTTPError",
         "145187:HTTPError",
         "137889:HTTPError",
         "137887:HTTPError",
-        "134449:HTTPError",
-        "133953:HTTPError",
-        "137878:HTTPError"
+        "134449:HTTPError"
       ]
     },
     "trackedHistory": {
@@ -75,29 +75,29 @@
       "coverageEnd": "2027-05-30T00:00:00Z"
     },
     "fixtureCoverage": {
-      "realFixtures": 11,
-      "historicalModelForecasts": 5,
-      "withoutReliableHistoricalForecast": 6,
+      "realFixtures": 7,
+      "historicalModelForecasts": 3,
+      "withoutReliableHistoricalForecast": 4,
       "verifiedOddsEvents": 0
     },
     "discovery": {
-      "operationalDayId": "2026-12-21-MSK-0800",
-      "operationalDateLocal": "2026-12-21",
-      "operationalWindowStart": "2026-12-21T05:00:00Z",
-      "operationalWindowEnd": "2026-12-22T05:00:00Z",
-      "queryWindowStart": "2026-12-22T04:48:31Z",
-      "queryWindowEnd": "2026-12-22T05:00:00Z",
-      "searchWindowMaximumEnd": "2026-12-25T04:48:31Z",
-      "windowStartLocal": "2026-12-21T08:00:00+03:00",
-      "windowEndLocal": "2026-12-22T08:00:00+03:00",
+      "operationalDayId": "2026-12-22-MSK-0800",
+      "operationalDateLocal": "2026-12-22",
+      "operationalWindowStart": "2026-12-22T05:00:00Z",
+      "operationalWindowEnd": "2026-12-23T05:00:00Z",
+      "queryWindowStart": "2026-12-22T12:12:52Z",
+      "queryWindowEnd": "2026-12-23T05:00:00Z",
+      "searchWindowMaximumEnd": "2026-12-25T12:12:52Z",
+      "windowStartLocal": "2026-12-22T08:00:00+03:00",
+      "windowEndLocal": "2026-12-23T08:00:00+03:00",
       "durationHours": 24,
       "searchHorizonHours": 72,
       "policy": "ROLLING_PREMATCH_HORIZON_72H_BREADTH_FIRST",
-      "calendarWindowStart": "2026-12-21T05:00:00Z",
-      "selectionWindowStart": "2026-12-22T04:48:31Z",
-      "selectionWindowEnd": "2026-12-22T05:00:00Z",
+      "calendarWindowStart": "2026-12-22T05:00:00Z",
+      "selectionWindowStart": "2026-12-22T12:12:52Z",
+      "selectionWindowEnd": "2026-12-23T05:00:00Z",
       "activeFootballCompetitions": 26,
-      "events": 0,
+      "events": 7,
       "targetEvents": 120,
       "targetReached": false,
       "stagesUsed": 1,
@@ -105,18 +105,22 @@
         {
           "stage": 0,
           "name": "CURRENT_OPERATIONAL_REMAINDER",
-          "start": "2026-12-21T05:00:00Z",
-          "end": "2026-12-22T05:00:00Z",
-          "newEvents": 0,
-          "cumulativeEvents": 0,
+          "start": "2026-12-22T05:00:00Z",
+          "end": "2026-12-23T05:00:00Z",
+          "newEvents": 7,
+          "cumulativeEvents": 7,
           "providerErrors": 0
         }
       ],
-      "sportKeysWithEvents": 0,
-      "eventsBySportKey": {},
+      "sportKeysWithEvents": 3,
+      "eventsBySportKey": {
+        "soccer_portugal_primeira_liga": 2,
+        "soccer_england_efl_trophy": 4,
+        "soccer_england_league1": 1
+      },
       "errors": [],
-      "allDiscoveredEvents": 0,
-      "currentOperationalEvents": 0,
+      "allDiscoveredEvents": 7,
+      "currentOperationalEvents": 7,
       "excludedFutureOperationalEvents": 0,
       "publicationWindowPolicy": "CURRENT_MOSCOW_OPERATIONAL_24H_ONLY"
     },
@@ -137,12 +141,12 @@
       "portfolioCompletionBurstReasons": [
         "ADVANCED_RECOVERY_RESERVED_BEFORE_COMPETITION_BURST"
       ],
-      "minimumCompetitionsForPortfolio": 0,
-      "maximumCompetitionsForPortfolio": 0,
+      "minimumCompetitionsForPortfolio": 3,
+      "maximumCompetitionsForPortfolio": 3,
       "featuredCostPerCompetition": 2,
-      "competitionsWithEvents": 0,
+      "competitionsWithEvents": 3,
       "competitionsSelected": 0,
-      "competitionsDeferredByQuota": 0,
+      "competitionsDeferredByQuota": 3,
       "estimatedFeaturedCost": 0,
       "projectedEventsWithOdds": 0,
       "projectedHistoryCoveredEvents": 0,
@@ -150,11 +154,15 @@
       "expectedQualifiedFromInitialPool": 0,
       "candidateCompletionTarget": 84,
       "targetHistoryCoveredEvents": 15,
-      "rankedCompetitionKeys": [],
+      "rankedCompetitionKeys": [
+        "soccer_england_efl_trophy",
+        "soccer_england_league1",
+        "soccer_portugal_primeira_liga"
+      ],
       "initialCompetitionKeys": [],
       "completionCompetitionKeys": [],
       "completionRounds": [],
-      "allEventsHistoricallyInspected": 0,
+      "allEventsHistoricallyInspected": 7,
       "competitionKeysSelected": [],
       "portfolioCompletionBurstActual": false,
       "featuredEventsCollected": 0,
@@ -167,10 +175,10 @@
       "premiumQualifiedAfterAdvanced": 0,
       "qualifiedAfterAdvanced": 0,
       "noKeyFixtureOddsEnabled": true,
-      "noKeyFixtureOddsStatus": "STALE",
+      "noKeyFixtureOddsStatus": "NO_MATCHED_EVENTS",
       "noKeyFixtureOddsEvents": 0,
       "noKeyFixtureOddsEventsWithThreeBookmakers": 0,
-      "noKeyFixtureOddsSourceUpdatedAt": "2026-12-18T13:53:09Z",
+      "noKeyFixtureOddsSourceUpdatedAt": "2026-12-22T09:01:30Z",
       "noKeyFixtureOddsUsedCache": false,
       "noKeyFixtureOddsError": null,
       "oddsCacheEnabled": true,
@@ -263,163 +271,163 @@
         "provider": "THE_ODDS_API",
         "label": "ODDS_SPORTS",
         "status": 200,
-        "elapsedSeconds": 0.15
+        "elapsedSeconds": 0.104
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_australia_aleague",
         "status": 200,
-        "elapsedSeconds": 0.112
+        "elapsedSeconds": 0.083
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_austria_bundesliga",
         "status": 200,
-        "elapsedSeconds": 0.098
+        "elapsedSeconds": 0.118
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_belgium_first_div",
         "status": 200,
-        "elapsedSeconds": 0.12
+        "elapsedSeconds": 0.06
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_efl_champ",
         "status": 200,
-        "elapsedSeconds": 0.196
+        "elapsedSeconds": 0.064
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_england_efl_cup",
         "status": 200,
-        "elapsedSeconds": 0.113
+        "elapsedSeconds": 0.09
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_england_efl_trophy",
         "status": 200,
-        "elapsedSeconds": 0.1
+        "elapsedSeconds": 0.081
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_england_league1",
         "status": 200,
-        "elapsedSeconds": 0.104
+        "elapsedSeconds": 0.06
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_england_league2",
         "status": 200,
-        "elapsedSeconds": 0.102
+        "elapsedSeconds": 0.148
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_epl",
         "status": 200,
-        "elapsedSeconds": 0.107
+        "elapsedSeconds": 0.123
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_fa_cup",
         "status": 200,
-        "elapsedSeconds": 0.148
+        "elapsedSeconds": 0.074
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_france_ligue_one",
         "status": 200,
-        "elapsedSeconds": 0.124
+        "elapsedSeconds": 0.088
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_france_ligue_two",
         "status": 200,
-        "elapsedSeconds": 0.105
+        "elapsedSeconds": 0.059
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_germany_bundesliga",
         "status": 200,
-        "elapsedSeconds": 0.131
+        "elapsedSeconds": 0.132
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_germany_dfb_pokal",
         "status": 200,
-        "elapsedSeconds": 0.11
+        "elapsedSeconds": 0.069
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_germany_liga3",
         "status": 200,
-        "elapsedSeconds": 0.099
+        "elapsedSeconds": 0.116
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_greece_super_league",
         "status": 200,
-        "elapsedSeconds": 0.16
+        "elapsedSeconds": 0.123
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_italy_serie_a",
         "status": 200,
-        "elapsedSeconds": 0.126
+        "elapsedSeconds": 0.116
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_italy_serie_b",
         "status": 200,
-        "elapsedSeconds": 0.096
+        "elapsedSeconds": 0.117
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_netherlands_eredivisie",
         "status": 200,
-        "elapsedSeconds": 0.154
+        "elapsedSeconds": 0.058
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_portugal_primeira_liga",
         "status": 200,
-        "elapsedSeconds": 0.114
+        "elapsedSeconds": 0.067
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_spain_la_liga",
         "status": 200,
-        "elapsedSeconds": 0.113
+        "elapsedSeconds": 0.058
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_spain_segunda_division",
         "status": 200,
-        "elapsedSeconds": 0.121
+        "elapsedSeconds": 0.129
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_spl",
         "status": 200,
-        "elapsedSeconds": 0.093
+        "elapsedSeconds": 0.056
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_uefa_champs_league",
         "status": 200,
-        "elapsedSeconds": 0.095
+        "elapsedSeconds": 0.061
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_uefa_europa_league",
         "status": 200,
-        "elapsedSeconds": 0.099
+        "elapsedSeconds": 0.066
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_uefa_nations_league",
         "status": 200,
-        "elapsedSeconds": 0.1
+        "elapsedSeconds": 0.098
       }
     ],
     "quota": {
@@ -455,7 +463,7 @@
       "status": "UNAVAILABLE",
       "mode": "OBSERVATIONAL_SOURCE_INCOMPLETE",
       "confirmedEvents": 0,
-      "sourceUpdatedAt": "2026-12-22T04:15:06Z"
+      "sourceUpdatedAt": "2026-12-22T11:38:06Z"
     },
     "oddsProviderStatus": "LIMIT",
     "lossDiagnostics": {
