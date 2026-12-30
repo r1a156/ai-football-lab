@@ -3,8 +3,8 @@
   "version": "10.0.0",
   "sourceMarker": "V10_R15F_R3_FINAL_COGNITIVE_PORTFOLIO",
   "mode": "recovery-day",
-  "startedAt": "2026-12-30T03:15:26Z",
-  "finishedAt": "2026-12-30T03:26:48Z",
+  "startedAt": "2026-12-30T11:00:06Z",
+  "finishedAt": "2026-12-30T11:10:30Z",
   "diagnostics": {
     "history": {
       "status": "FREE_DATA_MESH",
@@ -17,8 +17,8 @@
           "STATSBOMB_OPEN_DATA": "GREEN",
           "CLUBELO": "RED"
         },
-        "ingested": 11942,
-        "duplicates": 11942,
+        "ingested": 10076,
+        "duplicates": 10076,
         "historyMatches": 19931,
         "coverageStart": "2019-06-01T00:00:00Z",
         "coverageEnd": "2027-05-30T00:00:00Z"
@@ -34,8 +34,8 @@
         "STATSBOMB_OPEN_DATA": "GREEN",
         "CLUBELO": "RED"
       },
-      "ingested": 11942,
-      "duplicates": 11942,
+      "ingested": 10076,
+      "duplicates": 10076,
       "historyMatches": 19931,
       "coverageStart": "2019-06-01T00:00:00Z",
       "coverageEnd": "2027-05-30T00:00:00Z"
@@ -75,29 +75,29 @@
       "coverageEnd": "2027-05-30T00:00:00Z"
     },
     "fixtureCoverage": {
-      "realFixtures": 42,
-      "historicalModelForecasts": 21,
-      "withoutReliableHistoricalForecast": 21,
+      "realFixtures": 14,
+      "historicalModelForecasts": 13,
+      "withoutReliableHistoricalForecast": 1,
       "verifiedOddsEvents": 0
     },
     "discovery": {
-      "operationalDayId": "2026-12-29-MSK-0800",
-      "operationalDateLocal": "2026-12-29",
-      "operationalWindowStart": "2026-12-29T05:00:00Z",
-      "operationalWindowEnd": "2026-12-30T05:00:00Z",
-      "queryWindowStart": "2026-12-30T04:00:26Z",
-      "queryWindowEnd": "2026-12-30T05:00:00Z",
-      "searchWindowMaximumEnd": "2027-01-02T04:00:26Z",
-      "windowStartLocal": "2026-12-29T08:00:00+03:00",
-      "windowEndLocal": "2026-12-30T08:00:00+03:00",
+      "operationalDayId": "2026-12-30-MSK-0800",
+      "operationalDateLocal": "2026-12-30",
+      "operationalWindowStart": "2026-12-30T05:00:00Z",
+      "operationalWindowEnd": "2026-12-31T05:00:00Z",
+      "queryWindowStart": "2026-12-30T11:45:06Z",
+      "queryWindowEnd": "2026-12-31T05:00:00Z",
+      "searchWindowMaximumEnd": "2027-01-02T11:45:06Z",
+      "windowStartLocal": "2026-12-30T08:00:00+03:00",
+      "windowEndLocal": "2026-12-31T08:00:00+03:00",
       "durationHours": 24,
       "searchHorizonHours": 72,
       "policy": "ROLLING_PREMATCH_HORIZON_72H_BREADTH_FIRST",
-      "calendarWindowStart": "2026-12-29T05:00:00Z",
-      "selectionWindowStart": "2026-12-30T04:00:26Z",
-      "selectionWindowEnd": "2026-12-30T05:00:00Z",
+      "calendarWindowStart": "2026-12-30T05:00:00Z",
+      "selectionWindowStart": "2026-12-30T11:45:06Z",
+      "selectionWindowEnd": "2026-12-31T05:00:00Z",
       "activeFootballCompetitions": 28,
-      "events": 0,
+      "events": 14,
       "targetEvents": 120,
       "targetReached": false,
       "stagesUsed": 1,
@@ -105,18 +105,22 @@
         {
           "stage": 0,
           "name": "CURRENT_OPERATIONAL_REMAINDER",
-          "start": "2026-12-29T05:00:00Z",
-          "end": "2026-12-30T05:00:00Z",
-          "newEvents": 0,
-          "cumulativeEvents": 0,
+          "start": "2026-12-30T05:00:00Z",
+          "end": "2026-12-31T05:00:00Z",
+          "newEvents": 14,
+          "cumulativeEvents": 14,
           "providerErrors": 0
         }
       ],
-      "sportKeysWithEvents": 0,
-      "eventsBySportKey": {},
+      "sportKeysWithEvents": 3,
+      "eventsBySportKey": {
+        "soccer_epl": 7,
+        "soccer_spl": 6,
+        "soccer_portugal_primeira_liga": 1
+      },
       "errors": [],
-      "allDiscoveredEvents": 0,
-      "currentOperationalEvents": 0,
+      "allDiscoveredEvents": 14,
+      "currentOperationalEvents": 14,
       "excludedFutureOperationalEvents": 0,
       "publicationWindowPolicy": "CURRENT_MOSCOW_OPERATIONAL_24H_ONLY"
     },
@@ -137,12 +141,12 @@
       "portfolioCompletionBurstReasons": [
         "ADVANCED_RECOVERY_RESERVED_BEFORE_COMPETITION_BURST"
       ],
-      "minimumCompetitionsForPortfolio": 0,
-      "maximumCompetitionsForPortfolio": 0,
+      "minimumCompetitionsForPortfolio": 3,
+      "maximumCompetitionsForPortfolio": 3,
       "featuredCostPerCompetition": 2,
-      "competitionsWithEvents": 0,
+      "competitionsWithEvents": 3,
       "competitionsSelected": 0,
-      "competitionsDeferredByQuota": 0,
+      "competitionsDeferredByQuota": 3,
       "estimatedFeaturedCost": 0,
       "projectedEventsWithOdds": 0,
       "projectedHistoryCoveredEvents": 0,
@@ -150,14 +154,18 @@
       "expectedQualifiedFromInitialPool": 0,
       "candidateCompletionTarget": 84,
       "targetHistoryCoveredEvents": 15,
-      "rankedCompetitionKeys": [],
+      "rankedCompetitionKeys": [
+        "soccer_epl",
+        "soccer_spl",
+        "soccer_portugal_primeira_liga"
+      ],
       "initialCompetitionKeys": [],
       "completionCompetitionKeys": [],
       "completionRounds": [],
-      "allEventsHistoricallyInspected": 0,
+      "allEventsHistoricallyInspected": 14,
       "competitionKeysSelected": [],
       "portfolioCompletionBurstActual": false,
-      "featuredEventsCollected": 0,
+      "featuredEventsCollected": 10,
       "advancedRecoveryReservedBeforeFeatured": 0,
       "advancedRecoveryRequested": 0,
       "advancedRecoveryReturned": 0,
@@ -167,9 +175,9 @@
       "premiumQualifiedAfterAdvanced": 0,
       "qualifiedAfterAdvanced": 0,
       "noKeyFixtureOddsEnabled": true,
-      "noKeyFixtureOddsStatus": "NO_MATCHED_EVENTS",
-      "noKeyFixtureOddsEvents": 0,
-      "noKeyFixtureOddsEventsWithThreeBookmakers": 0,
+      "noKeyFixtureOddsStatus": "GREEN",
+      "noKeyFixtureOddsEvents": 10,
+      "noKeyFixtureOddsEventsWithThreeBookmakers": 10,
       "noKeyFixtureOddsSourceUpdatedAt": "2026-12-29T11:12:24Z",
       "noKeyFixtureOddsUsedCache": false,
       "noKeyFixtureOddsError": null,
@@ -183,7 +191,7 @@
       "quotaExhaustedAtStart": true,
       "quotaExhaustedAfterAcquisition": true,
       "automaticResumeOnQuotaRecovery": true,
-      "quotaLifecycleStatus": "WAITING_FOR_ODDS_QUOTA_RESET",
+      "quotaLifecycleStatus": "NO_KEY_FIXTURE_ODDS_INSUFFICIENT_WAITING_FOR_REFRESH_OR_QUOTA",
       "secondaryKeyFallback": {
         "enabled": true,
         "activated": false,
@@ -198,10 +206,10 @@
       "advancedRecoveryAttemptedPairs": 0,
       "advancedRecoveryUnsupportedMarkets": {}
     },
-    "featuredOddsEvents": 0,
+    "featuredOddsEvents": 10,
     "advancedOddsEvents": 0,
     "analysis": {
-      "oddsEvents": 0,
+      "oddsEvents": 10,
       "eventsWithHistory": 0,
       "eventsWithMarkets": 0,
       "eventsQualified": 0,
@@ -209,9 +217,152 @@
       "premiumQualifiedEvents": 0,
       "marketCandidates": 0,
       "rejectedByQuality": 0,
-      "rejectedWithoutMarkets": 0,
-      "rejectionReasons": {},
-      "rejectedEvents": [],
+      "rejectedWithoutMarkets": 10,
+      "rejectionReasons": {
+        "Нет пригодных рынков или котировок": 10
+      },
+      "rejectedEvents": [
+        {
+          "eventId": "614e16c3fea8e90c03ccb61f5f66eea7",
+          "sportKey": "soccer_epl",
+          "league": "EPL",
+          "leagueRu": "Епл",
+          "home": "Crystal Palace",
+          "homeRu": "Кристал Палаке",
+          "away": "Bournemouth",
+          "awayRu": "Боурнемоут",
+          "commenceTime": "2026-12-30T19:30:00Z",
+          "failures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        },
+        {
+          "eventId": "dd26c58d8d16d61459d2f466db206ed5",
+          "sportKey": "soccer_epl",
+          "league": "EPL",
+          "leagueRu": "Епл",
+          "home": "Fulham",
+          "homeRu": "Фулхам",
+          "away": "Arsenal",
+          "awayRu": "Арсенал",
+          "commenceTime": "2026-12-30T19:30:00Z",
+          "failures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        },
+        {
+          "eventId": "d7690d3de319809afb38e627cffedcf4",
+          "sportKey": "soccer_spl",
+          "league": "Premiership - Scotland",
+          "leagueRu": "Премиершип - Скотланд",
+          "home": "Aberdeen",
+          "homeRu": "Абердеен",
+          "away": "Motherwell",
+          "awayRu": "Мотервелл",
+          "commenceTime": "2026-12-30T19:45:00Z",
+          "failures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        },
+        {
+          "eventId": "17aa0a8fc30c9f26db7f7b3036ad89e1",
+          "sportKey": "soccer_spl",
+          "league": "Premiership - Scotland",
+          "leagueRu": "Премиершип - Скотланд",
+          "home": "Dundee United",
+          "homeRu": "Дундее Юнайтед",
+          "away": "Celtic",
+          "awayRu": "Селтик",
+          "commenceTime": "2026-12-30T19:45:00Z",
+          "failures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        },
+        {
+          "eventId": "ff10d6d866152ad58b51dba063e53230",
+          "sportKey": "soccer_spl",
+          "league": "Premiership - Scotland",
+          "leagueRu": "Премиершип - Скотланд",
+          "home": "Hibernian",
+          "homeRu": "Хиберниан",
+          "away": "St Mirren",
+          "awayRu": "Ст Миррен",
+          "commenceTime": "2026-12-30T19:45:00Z",
+          "failures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        },
+        {
+          "eventId": "e7ff75466d68b3ed4cf5991364aaf453",
+          "sportKey": "soccer_spl",
+          "league": "Premiership - Scotland",
+          "leagueRu": "Премиершип - Скотланд",
+          "home": "Kilmarnock",
+          "homeRu": "Килмарнок",
+          "away": "Falkirk F.C.",
+          "awayRu": "Фалкирк Ф.К.",
+          "commenceTime": "2026-12-30T19:45:00Z",
+          "failures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        },
+        {
+          "eventId": "1ab7c73655a4bd8084c599fdfed40988",
+          "sportKey": "soccer_spl",
+          "league": "Premiership - Scotland",
+          "leagueRu": "Премиершип - Скотланд",
+          "home": "Rangers",
+          "homeRu": "Рейнджерс",
+          "away": "Dundee FC",
+          "awayRu": "Дундее ФК",
+          "commenceTime": "2026-12-30T19:45:00Z",
+          "failures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        },
+        {
+          "eventId": "790a640b1f3643b34515321d27c49149",
+          "sportKey": "soccer_spl",
+          "league": "Premiership - Scotland",
+          "leagueRu": "Премиершип - Скотланд",
+          "home": "St Johnstone",
+          "homeRu": "Ст Йохнстоне",
+          "away": "Hearts",
+          "awayRu": "Хеарц",
+          "commenceTime": "2026-12-30T19:45:00Z",
+          "failures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        },
+        {
+          "eventId": "3a22512dccf13c475e6592e80fc898e3",
+          "sportKey": "soccer_epl",
+          "league": "EPL",
+          "leagueRu": "Епл",
+          "home": "Aston Villa",
+          "homeRu": "Астон Вилла",
+          "away": "Liverpool",
+          "awayRu": "Ливерпоол",
+          "commenceTime": "2026-12-30T20:15:00Z",
+          "failures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        },
+        {
+          "eventId": "9d9180226dc7290c9f2031a598678ed0",
+          "sportKey": "soccer_portugal_primeira_liga",
+          "league": "Primeira Liga - Portugal",
+          "leagueRu": "Примеира Лига - Португал",
+          "home": "Estoril",
+          "homeRu": "Есторил",
+          "away": "Alverca",
+          "awayRu": "Алверка",
+          "commenceTime": "2026-12-30T20:15:00Z",
+          "failures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        }
+      ],
       "dataTiers": {},
       "marketFamilies": {},
       "qualifiedEventIds": [],
@@ -222,12 +373,236 @@
       "status": "NO_TOP_THREE_ELIGIBLE_EVENTS",
       "partialPublication": false,
       "hardRejectionReasons": {},
-      "marketRejectionReasons": {},
-      "nearMissCandidates": [],
-      "advancedRecoveryEventIds": [],
+      "marketRejectionReasons": {
+        "Нет пригодных рынков или котировок": 10
+      },
+      "nearMissCandidates": [
+        {
+          "eventId": "614e16c3fea8e90c03ccb61f5f66eea7",
+          "league": "EPL",
+          "leagueRu": "Епл",
+          "home": "Crystal Palace",
+          "homeRu": "Кристал Палаке",
+          "away": "Bournemouth",
+          "awayRu": "Боурнемоут",
+          "bestCandidate": null,
+          "bestProbability": 0.0,
+          "bestOdds": null,
+          "dataQuality": 0.0,
+          "quoteCount": 0,
+          "probabilityGap": 0.56,
+          "qualityGap": 58.0,
+          "bookmakerGap": 3,
+          "hardFailures": [],
+          "marketFailures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        },
+        {
+          "eventId": "dd26c58d8d16d61459d2f466db206ed5",
+          "league": "EPL",
+          "leagueRu": "Епл",
+          "home": "Fulham",
+          "homeRu": "Фулхам",
+          "away": "Arsenal",
+          "awayRu": "Арсенал",
+          "bestCandidate": null,
+          "bestProbability": 0.0,
+          "bestOdds": null,
+          "dataQuality": 0.0,
+          "quoteCount": 0,
+          "probabilityGap": 0.56,
+          "qualityGap": 58.0,
+          "bookmakerGap": 3,
+          "hardFailures": [],
+          "marketFailures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        },
+        {
+          "eventId": "d7690d3de319809afb38e627cffedcf4",
+          "league": "Premiership - Scotland",
+          "leagueRu": "Премиершип - Скотланд",
+          "home": "Aberdeen",
+          "homeRu": "Абердеен",
+          "away": "Motherwell",
+          "awayRu": "Мотервелл",
+          "bestCandidate": null,
+          "bestProbability": 0.0,
+          "bestOdds": null,
+          "dataQuality": 0.0,
+          "quoteCount": 0,
+          "probabilityGap": 0.56,
+          "qualityGap": 58.0,
+          "bookmakerGap": 3,
+          "hardFailures": [],
+          "marketFailures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        },
+        {
+          "eventId": "17aa0a8fc30c9f26db7f7b3036ad89e1",
+          "league": "Premiership - Scotland",
+          "leagueRu": "Премиершип - Скотланд",
+          "home": "Dundee United",
+          "homeRu": "Дундее Юнайтед",
+          "away": "Celtic",
+          "awayRu": "Селтик",
+          "bestCandidate": null,
+          "bestProbability": 0.0,
+          "bestOdds": null,
+          "dataQuality": 0.0,
+          "quoteCount": 0,
+          "probabilityGap": 0.56,
+          "qualityGap": 58.0,
+          "bookmakerGap": 3,
+          "hardFailures": [],
+          "marketFailures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        },
+        {
+          "eventId": "ff10d6d866152ad58b51dba063e53230",
+          "league": "Premiership - Scotland",
+          "leagueRu": "Премиершип - Скотланд",
+          "home": "Hibernian",
+          "homeRu": "Хиберниан",
+          "away": "St Mirren",
+          "awayRu": "Ст Миррен",
+          "bestCandidate": null,
+          "bestProbability": 0.0,
+          "bestOdds": null,
+          "dataQuality": 0.0,
+          "quoteCount": 0,
+          "probabilityGap": 0.56,
+          "qualityGap": 58.0,
+          "bookmakerGap": 3,
+          "hardFailures": [],
+          "marketFailures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        },
+        {
+          "eventId": "e7ff75466d68b3ed4cf5991364aaf453",
+          "league": "Premiership - Scotland",
+          "leagueRu": "Премиершип - Скотланд",
+          "home": "Kilmarnock",
+          "homeRu": "Килмарнок",
+          "away": "Falkirk F.C.",
+          "awayRu": "Фалкирк Ф.К.",
+          "bestCandidate": null,
+          "bestProbability": 0.0,
+          "bestOdds": null,
+          "dataQuality": 0.0,
+          "quoteCount": 0,
+          "probabilityGap": 0.56,
+          "qualityGap": 58.0,
+          "bookmakerGap": 3,
+          "hardFailures": [],
+          "marketFailures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        },
+        {
+          "eventId": "1ab7c73655a4bd8084c599fdfed40988",
+          "league": "Premiership - Scotland",
+          "leagueRu": "Премиершип - Скотланд",
+          "home": "Rangers",
+          "homeRu": "Рейнджерс",
+          "away": "Dundee FC",
+          "awayRu": "Дундее ФК",
+          "bestCandidate": null,
+          "bestProbability": 0.0,
+          "bestOdds": null,
+          "dataQuality": 0.0,
+          "quoteCount": 0,
+          "probabilityGap": 0.56,
+          "qualityGap": 58.0,
+          "bookmakerGap": 3,
+          "hardFailures": [],
+          "marketFailures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        },
+        {
+          "eventId": "790a640b1f3643b34515321d27c49149",
+          "league": "Premiership - Scotland",
+          "leagueRu": "Премиершип - Скотланд",
+          "home": "St Johnstone",
+          "homeRu": "Ст Йохнстоне",
+          "away": "Hearts",
+          "awayRu": "Хеарц",
+          "bestCandidate": null,
+          "bestProbability": 0.0,
+          "bestOdds": null,
+          "dataQuality": 0.0,
+          "quoteCount": 0,
+          "probabilityGap": 0.56,
+          "qualityGap": 58.0,
+          "bookmakerGap": 3,
+          "hardFailures": [],
+          "marketFailures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        },
+        {
+          "eventId": "3a22512dccf13c475e6592e80fc898e3",
+          "league": "EPL",
+          "leagueRu": "Епл",
+          "home": "Aston Villa",
+          "homeRu": "Астон Вилла",
+          "away": "Liverpool",
+          "awayRu": "Ливерпоол",
+          "bestCandidate": null,
+          "bestProbability": 0.0,
+          "bestOdds": null,
+          "dataQuality": 0.0,
+          "quoteCount": 0,
+          "probabilityGap": 0.56,
+          "qualityGap": 58.0,
+          "bookmakerGap": 3,
+          "hardFailures": [],
+          "marketFailures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        },
+        {
+          "eventId": "9d9180226dc7290c9f2031a598678ed0",
+          "league": "Primeira Liga - Portugal",
+          "leagueRu": "Примеира Лига - Португал",
+          "home": "Estoril",
+          "homeRu": "Есторил",
+          "away": "Alverca",
+          "awayRu": "Алверка",
+          "bestCandidate": null,
+          "bestProbability": 0.0,
+          "bestOdds": null,
+          "dataQuality": 0.0,
+          "quoteCount": 0,
+          "probabilityGap": 0.56,
+          "qualityGap": 58.0,
+          "bookmakerGap": 3,
+          "hardFailures": [],
+          "marketFailures": [
+            "Нет пригодных рынков или котировок"
+          ]
+        }
+      ],
+      "advancedRecoveryEventIds": [
+        "614e16c3fea8e90c03ccb61f5f66eea7",
+        "dd26c58d8d16d61459d2f466db206ed5",
+        "d7690d3de319809afb38e627cffedcf4",
+        "17aa0a8fc30c9f26db7f7b3036ad89e1",
+        "ff10d6d866152ad58b51dba063e53230",
+        "e7ff75466d68b3ed4cf5991364aaf453",
+        "1ab7c73655a4bd8084c599fdfed40988",
+        "790a640b1f3643b34515321d27c49149",
+        "3a22512dccf13c475e6592e80fc898e3",
+        "9d9180226dc7290c9f2031a598678ed0"
+      ],
       "recoveryDayAttempt": {
         "mode": "BOOTSTRAP_PREVIEW",
-        "oddsEvents": 0,
+        "oddsEvents": 10,
         "eventsWithHistory": 0,
         "eventsEligible": 0,
         "minimumDataQuality": 58.0,
@@ -263,175 +638,175 @@
         "provider": "THE_ODDS_API",
         "label": "ODDS_SPORTS",
         "status": 200,
-        "elapsedSeconds": 0.158
+        "elapsedSeconds": 0.15
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_australia_aleague",
         "status": 200,
-        "elapsedSeconds": 0.158
+        "elapsedSeconds": 0.122
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_austria_bundesliga",
         "status": 200,
-        "elapsedSeconds": 0.15
+        "elapsedSeconds": 0.126
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_belgium_first_div",
         "status": 200,
-        "elapsedSeconds": 0.154
+        "elapsedSeconds": 0.266
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_efl_champ",
         "status": 200,
-        "elapsedSeconds": 0.125
+        "elapsedSeconds": 0.127
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_england_efl_cup",
         "status": 200,
-        "elapsedSeconds": 0.169
+        "elapsedSeconds": 0.121
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_england_league1",
         "status": 200,
-        "elapsedSeconds": 0.148
+        "elapsedSeconds": 0.294
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_england_league2",
         "status": 200,
-        "elapsedSeconds": 0.222
+        "elapsedSeconds": 0.135
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_epl",
         "status": 200,
-        "elapsedSeconds": 0.167
+        "elapsedSeconds": 0.137
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_fa_cup",
         "status": 200,
-        "elapsedSeconds": 0.12
+        "elapsedSeconds": 0.132
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_france_ligue_one",
         "status": 200,
-        "elapsedSeconds": 0.134
+        "elapsedSeconds": 0.131
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_france_ligue_two",
         "status": 200,
-        "elapsedSeconds": 0.145
+        "elapsedSeconds": 0.122
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_germany_bundesliga",
         "status": 200,
-        "elapsedSeconds": 0.173
+        "elapsedSeconds": 0.126
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_germany_bundesliga2",
         "status": 200,
-        "elapsedSeconds": 0.334
+        "elapsedSeconds": 0.131
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_germany_dfb_pokal",
         "status": 200,
-        "elapsedSeconds": 0.234
+        "elapsedSeconds": 0.132
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_germany_liga3",
         "status": 200,
-        "elapsedSeconds": 0.232
+        "elapsedSeconds": 0.131
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_italy_serie_a",
         "status": 200,
-        "elapsedSeconds": 0.135
+        "elapsedSeconds": 0.139
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_italy_serie_b",
         "status": 200,
-        "elapsedSeconds": 0.183
+        "elapsedSeconds": 0.276
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_netherlands_eredivisie",
         "status": 200,
-        "elapsedSeconds": 0.152
+        "elapsedSeconds": 0.135
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_portugal_primeira_liga",
         "status": 200,
-        "elapsedSeconds": 0.144
+        "elapsedSeconds": 0.129
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_saudi_arabia_pro_league",
         "status": 200,
-        "elapsedSeconds": 0.16
+        "elapsedSeconds": 0.129
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_spain_la_liga",
         "status": 200,
-        "elapsedSeconds": 0.124
+        "elapsedSeconds": 0.132
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_spain_segunda_division",
         "status": 200,
-        "elapsedSeconds": 0.141
+        "elapsedSeconds": 0.136
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_spl",
         "status": 200,
-        "elapsedSeconds": 0.141
+        "elapsedSeconds": 0.283
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_switzerland_superleague",
         "status": 200,
-        "elapsedSeconds": 0.151
+        "elapsedSeconds": 0.139
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_turkey_super_league",
         "status": 200,
-        "elapsedSeconds": 0.225
+        "elapsedSeconds": 0.145
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_uefa_champs_league",
         "status": 200,
-        "elapsedSeconds": 0.175
+        "elapsedSeconds": 0.131
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_uefa_europa_league",
         "status": 200,
-        "elapsedSeconds": 0.177
+        "elapsedSeconds": 0.263
       },
       {
         "provider": "THE_ODDS_API",
         "label": "EVENTS:soccer_uefa_nations_league",
         "status": 200,
-        "elapsedSeconds": 0.158
+        "elapsedSeconds": 0.127
       }
     ],
     "quota": {
@@ -467,7 +842,7 @@
       "status": "UNAVAILABLE",
       "mode": "OBSERVATIONAL_SOURCE_INCOMPLETE",
       "confirmedEvents": 0,
-      "sourceUpdatedAt": "2026-12-30T03:26:47Z"
+      "sourceUpdatedAt": "2026-12-30T11:10:30Z"
     },
     "oddsProviderStatus": "LIMIT",
     "lossDiagnostics": {
