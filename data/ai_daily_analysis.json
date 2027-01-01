@@ -1,69 +1,59 @@
 {
   "version": "10.0.0",
   "sourceMarker": "V10_R15F_R3_FINAL_COGNITIVE_PORTFOLIO",
-  "updatedAt": "2026-12-31T21:27:17Z",
+  "updatedAt": "2027-01-01T02:05:00Z",
   "analysisDateLocal": "2026-12-31",
   "batch": {
-    "id": "",
-    "status": "WAITING_FOR_NEXT_SELECTION",
-    "statusLabel": "Ожидается качественная подборка",
+    "version": 1,
+    "id": "batch-1b0f582888d82a1a6d05",
+    "sequence": 97,
+    "status": "ACTIVE",
+    "statusLabel": "Подборка активна",
+    "createdAt": "2027-01-01T02:05:00Z",
+    "updatedAt": "2027-01-01T02:05:00Z",
+    "analysisCount": 1,
+    "bestBetsCount": 1,
+    "terminalAnalysisCount": 0,
+    "terminalBestBetsCount": 0,
+    "pendingAnalysisCount": 1,
+    "pendingBestBetsCount": 1,
+    "activeBestBetsCount": 1,
     "completed": false,
-    "analysisCount": 0,
-    "bestBetsCount": 0,
-    "pendingAnalysisCount": 0,
-    "pendingBestBetsCount": 0,
-    "updatedAt": "2026-12-31T21:27:17Z",
-    "reason": "NO_QUALIFIED_EVENTS_IN_CURRENT_OPERATIONAL_DAY"
+    "completedAt": null,
+    "eventIds": [
+      "78cc63b9496334fc174f074da3dd75a8"
+    ],
+    "bestBetEventIds": [
+      "78cc63b9496334fc174f074da3dd75a8"
+    ],
+    "startingBank": 3443.26,
+    "currentBank": 3443.26,
+    "placedAmount": 0.0,
+    "availableAmount": 3443.26,
+    "operationalDayId": "2026-12-31-MSK-0800",
+    "operationalWindowStart": "2026-12-31T05:00:00Z",
+    "operationalWindowEnd": "2027-01-01T05:00:00Z",
+    "selectionWindowStart": "2027-01-01T02:50:00Z",
+    "selectionWindowEnd": "2027-01-01T05:00:00Z",
+    "rolloverExecutionPolicy": "IMMEDIATE_AFTER_ALL_CURRENT_MATCHES_TERMINAL"
   },
   "dataCoverage": {
     "discoveredEvents": 1,
     "competitionsDiscovered": 1,
-    "competitionsWithOdds": 0,
-    "oddsEvents": 0,
+    "competitionsWithOdds": 1,
+    "competitionsDeferredByQuota": 0,
+    "oddsEvents": 1,
     "historyMatchedEvents": 0,
     "qualifiedEvents": 0,
-    "publishedEvents": 0,
-    "providerHealth": {
-      "FREE_DATA_MESH": {
-        "status": "GREEN",
-        "updatedAt": "2026-12-31T14:19:27Z",
-        "sources": {
-          "FOOTBALL_DATA_CO_UK": "PARTIAL",
-          "OPENFOOTBALL": "PARTIAL",
-          "OPENLIGADB": "GREEN",
-          "STATSBOMB_OPEN_DATA": "GREEN",
-          "CLUBELO": "RED"
-        },
-        "historyMatches": 19933
-      },
-      "THE_ODDS_API": {
-        "status": "LOW_ODDS_QUOTA",
-        "lastSuccessAt": "2026-12-31T21:30:05Z",
-        "consecutiveFailures": 0,
-        "lastFailureAt": "2026-12-31T21:27:14Z",
-        "lastStatus": 401,
-        "lastError": "{\"message\":\"Usage quota has been reached. See usage plans at https://the-odds-api.com\",\"error_code\":\"OUT_OF_USAGE_CREDITS\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#out-of-usage-credits\"}\n",
-        "retryAfterSeconds": 0
-      }
-    },
-    "quota": {
-      "requestsRemaining": "0",
-      "requestsUsed": "500",
-      "requestsLast": "0",
-      "estimatedCreditsThisRun": 0
-    },
-    "quotaByKey": {
-      "PRIMARY": {
-        "requestsRemaining": "0",
-        "requestsUsed": "500",
-        "requestsLast": "0",
-        "estimatedCreditsThisRun": 0
-      }
-    },
+    "topThreeEligibleEvents": 1,
+    "premiumQualifiedEvents": 0,
+    "marketCandidates": 5,
+    "publishedEvents": 1,
     "historyMatches": 15743,
     "historyCoverageStart": "2019-06-01T00:00:00Z",
     "historyCoverageEnd": "2027-05-30T00:00:00Z",
     "historyComplete": false,
+    "clubEloApplied": 0,
     "freeDataMesh": {
       "status": "GREEN",
       "sources": {
@@ -73,8 +63,8 @@
         "STATSBOMB_OPEN_DATA": "GREEN",
         "CLUBELO": "RED"
       },
-      "ingested": 11997,
-      "duplicates": 11946,
+      "ingested": 10076,
+      "duplicates": 9882,
       "historyMatches": 19984,
       "coverageStart": "2019-06-01T00:00:00Z",
       "coverageEnd": "2027-05-30T00:00:00Z"
@@ -109,8 +99,37 @@
     },
     "fonbetMode": "OBSERVATIONAL_SOURCE_INCOMPLETE",
     "fonbetConfirmedEvents": 0,
-    "status": "INSUFFICIENT_QUALITY_EVENTS",
-    "updatedAt": "2026-12-31T21:27:17Z"
+    "providerHealth": {
+      "FREE_DATA_MESH": {
+        "status": "GREEN",
+        "updatedAt": "2026-12-31T14:19:27Z",
+        "sources": {
+          "FOOTBALL_DATA_CO_UK": "PARTIAL",
+          "OPENFOOTBALL": "PARTIAL",
+          "OPENLIGADB": "GREEN",
+          "STATSBOMB_OPEN_DATA": "GREEN",
+          "CLUBELO": "RED"
+        },
+        "historyMatches": 19933
+      },
+      "THE_ODDS_API": {
+        "status": "GREEN",
+        "lastSuccessAt": "2027-01-01T02:15:16Z",
+        "consecutiveFailures": 0,
+        "lastFailureAt": "2026-12-31T21:27:14Z",
+        "lastStatus": 401,
+        "lastError": "{\"message\":\"Usage quota has been reached. See usage plans at https://the-odds-api.com\",\"error_code\":\"OUT_OF_USAGE_CREDITS\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#out-of-usage-credits\"}\n",
+        "retryAfterSeconds": 0
+      }
+    },
+    "quota": {
+      "requestsRemaining": "498",
+      "requestsUsed": "2",
+      "requestsLast": "2",
+      "estimatedCreditsThisRun": 2
+    },
+    "status": "GREEN",
+    "updatedAt": "2027-01-01T02:05:00Z"
   },
   "lossDiagnostics": {
     "settledFinancialEntriesAudited": 52,
@@ -930,22 +949,1029 @@
     "policyMigration": "PROSPECTIVE_ONLY_NO_HISTORICAL_REWRITE"
   },
   "expresses": [],
-  "dailyAnalysis": [],
-  "bestBets": [],
+  "dailyAnalysis": [
+    {
+      "id": "analysis-72b9db6497aebc0fa4eb",
+      "recordType": "DAILY_ANALYSIS",
+      "rank": 1,
+      "eventId": "78cc63b9496334fc174f074da3dd75a8",
+      "sport": "soccer",
+      "sportLabel": "Футбол",
+      "sportKey": "soccer_australia_aleague",
+      "league": "A-League",
+      "country": "Австралия",
+      "countryRu": "Австралия",
+      "leagueRu": "А-Лига",
+      "home": "Auckland FC",
+      "away": "Adelaide United",
+      "homeRu": "Окленд",
+      "awayRu": "Аделаида Юнайтед",
+      "commenceTime": "2027-01-01T04:00:00Z",
+      "marketKey": "totals",
+      "market": "TOTAL_UNDER",
+      "marketFamily": "TOTAL",
+      "selectionCode": "UNDER",
+      "pick": "Тотал меньше 3.5",
+      "pickRu": "Тотал меньше 3.5",
+      "bookmakerRu": "Леовегас (Се)",
+      "point": 3.5,
+      "bookmakerOdds": 1.64,
+      "odds": 1.64,
+      "bookmaker": "LeoVegas (SE)",
+      "bookmakerKey": "leovegas_se",
+      "oddsLastUpdate": "2027-01-01T02:14:45Z",
+      "oddsAgeMinutes": 0.0,
+      "quoteCount": 4,
+      "oddsMinimum": 1.59,
+      "oddsMedian": 1.605,
+      "oddsMaximum": 1.64,
+      "modelProbability": 0.568076,
+      "probability": 0.568076,
+      "probabilityPercent": 56.8,
+      "statisticalProbability": 0.702385,
+      "marketProbability": 0.577246,
+      "edge": -0.140465,
+      "edgePercent": -14.05,
+      "expectedValue": -0.283679,
+      "expectedValuePercent": -28.37,
+      "confidence": 43.7,
+      "conservativeProbability": 0.436781,
+      "uncertaintyMargin": 0.131295,
+      "marketStability": 89.2,
+      "reliabilityScore": 54.5513,
+      "marketPolicy": "FOOTBALL_STANDARD_MARKETS_ONLY_NO_ASIAN_LINES",
+      "dataTier": "MARKET",
+      "dataQuality": 34.0,
+      "agreement": 73.2,
+      "anomaly": 7.8,
+      "analysisScore": 54.5513,
+      "bestBetScore": 64.9931,
+      "expectedScore": "1.5 : 1.3",
+      "expectedHomeGoals": 1.4563,
+      "expectedAwayGoals": 1.2966,
+      "modelComponents": {
+        "marketExpectedHome": 1.4563,
+        "marketExpectedAway": 1.2966,
+        "historyAvailable": false,
+        "homeCanonicalTeamId": null,
+        "awayCanonicalTeamId": null,
+        "homeNameMatch": 0.0,
+        "awayNameMatch": 0.5
+      },
+      "mostLikelyScores": [
+        {
+          "score": "1:1",
+          "probability": 0.1204
+        },
+        {
+          "score": "1:0",
+          "probability": 0.0928
+        },
+        {
+          "score": "2:1",
+          "probability": 0.0876
+        },
+        {
+          "score": "0:1",
+          "probability": 0.0826
+        }
+      ],
+      "homeWinProbability": 0.409265,
+      "drawProbability": 0.254359,
+      "awayWinProbability": 0.336376,
+      "expectedResult": "Наиболее вероятна победа: Аукланд ФК",
+      "expectedResultRu": "Наиболее вероятна победа: Аукланд ФК",
+      "reason": "Наиболее вероятна победа: Аукланд ФК. Для рынка «Тотал меньше 3.5» модель оценивает вероятность в 56.8%. Расчёт опирается на безмаржинальный рыночный консенсус; преимущество над рынком -14.0 п.п.",
+      "reasonRu": "Наиболее вероятна победа: Аукланд ФК. Для рынка «Тотал меньше 3.5» модель оценивает вероятность в 56.8%. Расчёт опирается на безмаржинальный рыночный консенсус; преимущество над рынком -14.0 п.п.",
+      "sourceNotes": [
+        "Букмекерский консенсус без достаточной истории обеих команд"
+      ],
+      "learningAdjustment": -0.024187,
+      "learningEvidence": [
+        {
+          "segment": "SPORT|soccer",
+          "samples": 730,
+          "bias": -0.0144,
+          "weight": 1.0,
+          "hitRate": 0.5411,
+          "averagePredicted": 0.5555,
+          "brierScore": 0.251917
+        },
+        {
+          "segment": "MARKET|soccer|TOTAL",
+          "samples": 445,
+          "bias": -0.0304,
+          "weight": 1.0,
+          "hitRate": 0.5596,
+          "averagePredicted": 0.5899,
+          "brierScore": 0.251074
+        },
+        {
+          "segment": "MARKET_DETAIL|soccer|TOTAL_UNDER@3.5",
+          "samples": 170,
+          "bias": -0.0642,
+          "weight": 1.0,
+          "hitRate": 0.5353,
+          "averagePredicted": 0.5995,
+          "brierScore": 0.258604
+        },
+        {
+          "segment": "ODDS|soccer|MID",
+          "samples": 396,
+          "bias": -0.0116,
+          "weight": 1.0,
+          "hitRate": 0.5808,
+          "averagePredicted": 0.5924,
+          "brierScore": 0.250255
+        },
+        {
+          "segment": "DATA_TIER|soccer|MARKET",
+          "samples": 109,
+          "bias": -0.0501,
+          "weight": 0.579,
+          "hitRate": 0.5046,
+          "averagePredicted": 0.5547,
+          "brierScore": 0.246202
+        },
+        {
+          "segment": "PROBABILITY|soccer|P50",
+          "samples": 317,
+          "bias": -0.0123,
+          "weight": 1.0,
+          "hitRate": 0.5457,
+          "averagePredicted": 0.5581,
+          "brierScore": 0.247079
+        },
+        {
+          "segment": "MARKET_TIER|soccer|TOTAL|MARKET",
+          "samples": 71,
+          "bias": -0.0355,
+          "weight": 0.264,
+          "hitRate": 0.5211,
+          "averagePredicted": 0.5566,
+          "brierScore": 0.248915
+        }
+      ],
+      "qualification": {
+        "qualified": false,
+        "failures": [
+          "Недостаточная консервативная вероятность",
+          "Недостаточная расчётная вероятность",
+          "Недостаточное преимущество над рынком",
+          "Недостаточное математическое ожидание",
+          "Недостаточная полнота данных",
+          "Нет независимой статистической модели команд"
+        ]
+      },
+      "alternatives": [
+        {
+          "marketKey": "h2h",
+          "market": "HOME_WIN",
+          "marketFamily": "OUTCOME",
+          "selectionCode": "HOME",
+          "pick": "Победа Auckland FC",
+          "pickRu": "Победа Аукланд ФК",
+          "bookmakerRu": "Бетфаир",
+          "point": null,
+          "bookmakerOdds": 2.28,
+          "odds": 2.28,
+          "bookmaker": "Betfair",
+          "bookmakerKey": "betfair_ex_eu",
+          "oddsLastUpdate": "2027-01-01T02:15:10Z",
+          "oddsAgeMinutes": 0.0,
+          "quoteCount": 19,
+          "modelProbability": 0.440271,
+          "probability": 0.440271,
+          "probabilityPercent": 44.0,
+          "statisticalProbability": 0.409265,
+          "marketProbability": 0.438075,
+          "edge": -0.120727,
+          "edgePercent": -12.07,
+          "expectedValue": -0.276446,
+          "expectedValuePercent": -27.64,
+          "confidence": 31.7,
+          "conservativeProbability": 0.317348,
+          "uncertaintyMargin": 0.122923,
+          "marketStability": 62.9,
+          "reliabilityScore": 38.4993,
+          "marketPolicy": "R14_FOOTBALL_STANDARD_MARKETS_ONLY",
+          "dataTier": "MARKET",
+          "dataQuality": 34.0,
+          "agreement": 91.9,
+          "anomaly": 23.1,
+          "analysisScore": 38.4993,
+          "bestBetScore": 46.7617,
+          "qualification": {
+            "qualified": false,
+            "failures": [
+              "Недостаточная консервативная вероятность",
+              "Недостаточная расчётная вероятность",
+              "Недостаточное преимущество над рынком",
+              "Недостаточное математическое ожидание",
+              "Недостаточная полнота данных",
+              "Нет независимой статистической модели команд"
+            ]
+          }
+        },
+        {
+          "marketKey": "h2h",
+          "market": "AWAY_WIN",
+          "marketFamily": "OUTCOME",
+          "selectionCode": "AWAY",
+          "pick": "Победа Adelaide United",
+          "pickRu": "Победа Аделаиде Юнайтед",
+          "bookmakerRu": "Унибет (Нл)",
+          "point": null,
+          "bookmakerOdds": 3.2,
+          "odds": 3.2,
+          "bookmaker": "Unibet (NL)",
+          "bookmakerKey": "unibet_nl",
+          "oddsLastUpdate": "2027-01-01T02:14:38Z",
+          "oddsAgeMinutes": 0.0,
+          "quoteCount": 19,
+          "modelProbability": 0.304139,
+          "probability": 0.304139,
+          "probabilityPercent": 30.4,
+          "statisticalProbability": 0.336376,
+          "marketProbability": 0.314103,
+          "edge": -0.143528,
+          "edgePercent": -14.35,
+          "expectedValue": -0.45416,
+          "expectedValuePercent": -45.42,
+          "confidence": 17.1,
+          "conservativeProbability": 0.170575,
+          "uncertaintyMargin": 0.133564,
+          "marketStability": 51.2,
+          "reliabilityScore": 18.9665,
+          "marketPolicy": "R14_FOOTBALL_STANDARD_MARKETS_ONLY",
+          "dataTier": "MARKET",
+          "dataQuality": 34.0,
+          "agreement": 92.5,
+          "anomaly": 30.3,
+          "analysisScore": 18.9665,
+          "bestBetScore": 24.3919,
+          "qualification": {
+            "qualified": false,
+            "failures": [
+              "Недостаточная консервативная вероятность",
+              "Недостаточная расчётная вероятность",
+              "Недостаточное преимущество над рынком",
+              "Недостаточное математическое ожидание",
+              "Недостаточная полнота данных",
+              "Линия недостаточно стабильна",
+              "Нет независимой статистической модели команд"
+            ]
+          }
+        },
+        {
+          "marketKey": "totals",
+          "market": "TOTAL_OVER",
+          "marketFamily": "TOTAL",
+          "selectionCode": "OVER",
+          "pick": "Тотал больше 3.5",
+          "pickRu": "Тотал больше 3.5",
+          "bookmakerRu": "Гтбец",
+          "point": 3.5,
+          "bookmakerOdds": 2.29,
+          "odds": 2.29,
+          "bookmaker": "GTbets",
+          "bookmakerKey": "gtbets",
+          "oddsLastUpdate": "2027-01-01T02:15:11Z",
+          "oddsAgeMinutes": 0.0,
+          "quoteCount": 4,
+          "modelProbability": 0.395553,
+          "probability": 0.395553,
+          "probabilityPercent": 39.6,
+          "statisticalProbability": 0.297615,
+          "marketProbability": 0.422754,
+          "edge": -0.158495,
+          "edgePercent": -15.85,
+          "expectedValue": -0.394848,
+          "expectedValuePercent": -39.48,
+          "confidence": 26.4,
+          "conservativeProbability": 0.264258,
+          "uncertaintyMargin": 0.131295,
+          "marketStability": 75.2,
+          "reliabilityScore": 0.7368,
+          "marketPolicy": "R14_FOOTBALL_STANDARD_MARKETS_ONLY",
+          "dataTier": "MARKET",
+          "dataQuality": 34.0,
+          "agreement": 73.2,
+          "anomaly": 16.0,
+          "analysisScore": 0.7368,
+          "bestBetScore": 1.765,
+          "qualification": {
+            "qualified": false,
+            "failures": [
+              "Модель счёта не подтверждает выбранное направление тотала",
+              "Консенсус букмекеров не подтверждает выбранное направление тотала",
+              "Ожидаемая сумма голов недостаточна для ставки на больше",
+              "Недостаточная консервативная вероятность",
+              "Недостаточная расчётная вероятность",
+              "Недостаточное преимущество над рынком",
+              "Недостаточное математическое ожидание",
+              "Недостаточная полнота данных",
+              "Нет независимой статистической модели команд"
+            ]
+          }
+        },
+        {
+          "marketKey": "totals",
+          "market": "TOTAL_UNDER",
+          "marketFamily": "TOTAL",
+          "selectionCode": "UNDER",
+          "pick": "Тотал меньше 2.5",
+          "pickRu": "Тотал меньше 2.5",
+          "bookmakerRu": "Бецсон",
+          "point": 2.5,
+          "bookmakerOdds": 2.52,
+          "odds": 2.52,
+          "bookmaker": "Betsson",
+          "bookmakerKey": "betsson",
+          "oddsLastUpdate": "2027-01-01T02:15:10Z",
+          "oddsAgeMinutes": 0.0,
+          "quoteCount": 5,
+          "modelProbability": 0.371088,
+          "probability": 0.371088,
+          "probabilityPercent": 37.1,
+          "statisticalProbability": 0.480742,
+          "marketProbability": 0.38502,
+          "edge": -0.145226,
+          "edgePercent": -14.52,
+          "expectedValue": -0.395721,
+          "expectedValuePercent": -39.57,
+          "confidence": 24.0,
+          "conservativeProbability": 0.239793,
+          "uncertaintyMargin": 0.131295,
+          "marketStability": 69.1,
+          "reliabilityScore": -2.3378,
+          "marketPolicy": "R14_FOOTBALL_STANDARD_MARKETS_ONLY",
+          "dataTier": "MARKET",
+          "dataQuality": 34.0,
+          "agreement": 79.1,
+          "anomaly": 19.5,
+          "analysisScore": -2.3378,
+          "bestBetScore": -1.7381,
+          "qualification": {
+            "qualified": false,
+            "failures": [
+              "Модель счёта не подтверждает выбранное направление тотала",
+              "Консенсус букмекеров не подтверждает выбранное направление тотала",
+              "Ожидаемая сумма голов слишком высока для ставки на меньше",
+              "Недостаточная консервативная вероятность",
+              "Недостаточная расчётная вероятность",
+              "Недостаточное преимущество над рынком",
+              "Недостаточное математическое ожидание",
+              "Недостаточная полнота данных",
+              "Нет независимой статистической модели команд"
+            ]
+          }
+        }
+      ],
+      "status": "pending",
+      "score": "",
+      "publishedAt": "2027-01-01T02:05:00Z",
+      "settledAt": null,
+      "isBestBet": true,
+      "stake": 0.0,
+      "profit": 0.0,
+      "sourceMarker": "V10_R15F_R3_FINAL_COGNITIVE_PORTFOLIO",
+      "financialMode": "EXPRESS_LEG",
+      "obviousMarketScore": 63.6321,
+      "strategyQualified": false,
+      "topThreeEligible": true,
+      "premiumQualified": false,
+      "premiumFailures": [
+        "Основной фильтр: Недостаточная консервативная вероятность",
+        "Основной фильтр: Недостаточная расчётная вероятность",
+        "Основной фильтр: Недостаточное преимущество над рынком",
+        "Основной фильтр: Недостаточное математическое ожидание",
+        "Основной фильтр: Недостаточная полнота данных",
+        "Основной фильтр: Нет независимой статистической модели команд",
+        "Нет полноценной истории обеих команд",
+        "Недостаточное качество данных",
+        "Недостаточная консервативная вероятность"
+      ],
+      "publicationTier": "ОСНОВНОЙ",
+      "matchDossier": {
+        "dataTier": "MARKET",
+        "dataQuality": 34.0,
+        "expectedHomeGoals": 1.4563,
+        "expectedAwayGoals": 1.2966,
+        "expectedTotalGoals": 2.753,
+        "homeWinProbability": 0.409265357779564,
+        "drawProbability": 0.2543588565750268,
+        "awayWinProbability": 0.3363757856454093,
+        "mostLikelyScores": [
+          {
+            "score": "1:1",
+            "probability": 0.1204
+          },
+          {
+            "score": "1:0",
+            "probability": 0.0928
+          },
+          {
+            "score": "2:1",
+            "probability": 0.0876
+          },
+          {
+            "score": "0:1",
+            "probability": 0.0826
+          }
+        ],
+        "components": {
+          "marketExpectedHome": 1.4563,
+          "marketExpectedAway": 1.2966,
+          "historyAvailable": false,
+          "homeCanonicalTeamId": null,
+          "awayCanonicalTeamId": null,
+          "homeNameMatch": 0.0,
+          "awayNameMatch": 0.5
+        },
+        "sources": [
+          "Букмекерский консенсус без достаточной истории обеих команд"
+        ]
+      },
+      "selectionRationale": {
+        "reasons": [
+          "Консервативная вероятность 43.7%",
+          "Качество данных 34/100",
+          "Подтверждение 4 букмекерами"
+        ],
+        "rejectedAlternatives": [
+          {
+            "pick": "Победа Аукланд ФК",
+            "probabilityPercent": 31.7,
+            "odds": 2.28,
+            "reason": "Основной фильтр: Недостаточная консервативная вероятность; Основной фильтр: Недостаточная расчётная вероятность; Основной фильтр: Недостаточное преимущество над рынком; Основной фильтр: Недостаточное математическое ожидание; Основной фильтр: Недостаточная полнота данных; Основной фильтр: Нет независимой статистической модели команд; Нет полноценной истории обеих команд; Недостаточное качество данных; Недостаточная консервативная вероятность"
+          },
+          {
+            "pick": "Победа Аделаиде Юнайтед",
+            "probabilityPercent": 17.1,
+            "odds": 3.2,
+            "reason": "Основной фильтр: Недостаточная консервативная вероятность; Основной фильтр: Недостаточная расчётная вероятность; Основной фильтр: Недостаточное преимущество над рынком; Основной фильтр: Недостаточное математическое ожидание; Основной фильтр: Недостаточная полнота данных; Основной фильтр: Линия недостаточно стабильна; Основной фильтр: Нет независимой статистической модели команд; Нет полноценной истории обеих команд; Недостаточное качество данных; Недостаточная консервативная вероятность"
+          },
+          {
+            "pick": "Тотал больше 3.5",
+            "probabilityPercent": 26.4,
+            "odds": 2.29,
+            "reason": "Основной фильтр: Модель счёта не подтверждает выбранное направление тотала; Основной фильтр: Консенсус букмекеров не подтверждает выбранное направление тотала; Основной фильтр: Ожидаемая сумма голов недостаточна для ставки на больше; Основной фильтр: Недостаточная консервативная вероятность; Основной фильтр: Недостаточная расчётная вероятность; Основной фильтр: Недостаточное преимущество над рынком; Основной фильтр: Недостаточное математическое ожидание; Основной фильтр: Недостаточная полнота данных; Основной фильтр: Нет независимой статистической модели команд; Нет полноценной истории обеих команд; Недостаточное качество данных; Недостаточная консервативная вероятность; История и модель голов противоречат направлению тотала"
+          },
+          {
+            "pick": "Тотал меньше 2.5",
+            "probabilityPercent": 24.0,
+            "odds": 2.52,
+            "reason": "Основной фильтр: Модель счёта не подтверждает выбранное направление тотала; Основной фильтр: Консенсус букмекеров не подтверждает выбранное направление тотала; Основной фильтр: Ожидаемая сумма голов слишком высока для ставки на меньше; Основной фильтр: Недостаточная консервативная вероятность; Основной фильтр: Недостаточная расчётная вероятность; Основной фильтр: Недостаточное преимущество над рынком; Основной фильтр: Недостаточное математическое ожидание; Основной фильтр: Недостаточная полнота данных; Основной фильтр: Нет независимой статистической модели команд; Нет полноценной истории обеих команд; Недостаточное качество данных; Недостаточная консервативная вероятность; История и модель голов противоречат направлению тотала"
+          }
+        ]
+      },
+      "fonbetAvailability": "SOURCE_UNAVAILABLE",
+      "operationalDayId": "2026-12-31-MSK-0800",
+      "operationalWindowStart": "2026-12-31T05:00:00Z",
+      "operationalWindowEnd": "2027-01-01T05:00:00Z",
+      "selectionWindowStart": "2027-01-01T02:50:00Z",
+      "selectionWindowEnd": "2027-01-01T05:00:00Z",
+      "selectionWindowPolicy": "ROLLING_PREMATCH_HORIZON_72H_BREADTH_FIRST",
+      "selectionGeneratedAt": "2027-01-01T02:05:00Z",
+      "publicationOperationalDayId": "2026-12-31-MSK-0800",
+      "publicationOperationalWindowStart": "2026-12-31T05:00:00Z",
+      "publicationOperationalWindowEnd": "2027-01-01T05:00:00Z",
+      "premiumVisible": false,
+      "premiumBankCoveredByTopThree": false,
+      "stakePercent": 0.0,
+      "bestBetSelection": {
+        "id": "ranked-dc027ebd6c66db4bf702",
+        "pick": "Тотал меньше 3.5",
+        "market": "TOTAL_UNDER",
+        "marketFamily": "TOTAL",
+        "point": 3.5,
+        "odds": 1.64,
+        "probabilityPercent": 56.8,
+        "edgePercent": -14.05
+      },
+      "batchId": "batch-1b0f582888d82a1a6d05",
+      "batchSequence": 97,
+      "batchStatus": "ACTIVE"
+    }
+  ],
+  "bestBets": [
+    {
+      "id": "ranked-dc027ebd6c66db4bf702",
+      "recordType": "BEST_BET",
+      "rank": 1,
+      "eventId": "78cc63b9496334fc174f074da3dd75a8",
+      "sport": "soccer",
+      "sportLabel": "Футбол",
+      "sportKey": "soccer_australia_aleague",
+      "league": "A-League",
+      "country": "Австралия",
+      "countryRu": "Австралия",
+      "leagueRu": "А-Лига",
+      "home": "Auckland FC",
+      "away": "Adelaide United",
+      "homeRu": "Окленд",
+      "awayRu": "Аделаида Юнайтед",
+      "commenceTime": "2027-01-01T04:00:00Z",
+      "marketKey": "totals",
+      "market": "TOTAL_UNDER",
+      "marketFamily": "TOTAL",
+      "selectionCode": "UNDER",
+      "pick": "Тотал меньше 3.5",
+      "pickRu": "Тотал меньше 3.5",
+      "bookmakerRu": "Леовегас (Се)",
+      "point": 3.5,
+      "bookmakerOdds": 1.64,
+      "odds": 1.64,
+      "bookmaker": "LeoVegas (SE)",
+      "bookmakerKey": "leovegas_se",
+      "oddsLastUpdate": "2027-01-01T02:14:45Z",
+      "oddsAgeMinutes": 0.0,
+      "quoteCount": 4,
+      "oddsMinimum": 1.59,
+      "oddsMedian": 1.605,
+      "oddsMaximum": 1.64,
+      "modelProbability": 0.568076,
+      "probability": 0.568076,
+      "probabilityPercent": 56.8,
+      "statisticalProbability": 0.702385,
+      "marketProbability": 0.577246,
+      "edge": -0.140465,
+      "edgePercent": -14.05,
+      "expectedValue": -0.283679,
+      "expectedValuePercent": -28.37,
+      "confidence": 43.7,
+      "conservativeProbability": 0.436781,
+      "uncertaintyMargin": 0.131295,
+      "marketStability": 89.2,
+      "reliabilityScore": 54.5513,
+      "marketPolicy": "FOOTBALL_STANDARD_MARKETS_ONLY_NO_ASIAN_LINES",
+      "dataTier": "MARKET",
+      "dataQuality": 34.0,
+      "agreement": 73.2,
+      "anomaly": 7.8,
+      "analysisScore": 54.5513,
+      "bestBetScore": 64.9931,
+      "expectedScore": "1.5 : 1.3",
+      "expectedHomeGoals": 1.4563,
+      "expectedAwayGoals": 1.2966,
+      "modelComponents": {
+        "marketExpectedHome": 1.4563,
+        "marketExpectedAway": 1.2966,
+        "historyAvailable": false,
+        "homeCanonicalTeamId": null,
+        "awayCanonicalTeamId": null,
+        "homeNameMatch": 0.0,
+        "awayNameMatch": 0.5
+      },
+      "mostLikelyScores": [
+        {
+          "score": "1:1",
+          "probability": 0.1204
+        },
+        {
+          "score": "1:0",
+          "probability": 0.0928
+        },
+        {
+          "score": "2:1",
+          "probability": 0.0876
+        },
+        {
+          "score": "0:1",
+          "probability": 0.0826
+        }
+      ],
+      "homeWinProbability": 0.409265,
+      "drawProbability": 0.254359,
+      "awayWinProbability": 0.336376,
+      "expectedResult": "Наиболее вероятна победа: Аукланд ФК",
+      "expectedResultRu": "Наиболее вероятна победа: Аукланд ФК",
+      "reason": "Наиболее вероятна победа: Аукланд ФК. Для рынка «Тотал меньше 3.5» модель оценивает вероятность в 56.8%. Расчёт опирается на безмаржинальный рыночный консенсус; преимущество над рынком -14.0 п.п.",
+      "reasonRu": "Наиболее вероятна победа: Аукланд ФК. Для рынка «Тотал меньше 3.5» модель оценивает вероятность в 56.8%. Расчёт опирается на безмаржинальный рыночный консенсус; преимущество над рынком -14.0 п.п.",
+      "sourceNotes": [
+        "Букмекерский консенсус без достаточной истории обеих команд"
+      ],
+      "learningAdjustment": -0.024187,
+      "learningEvidence": [
+        {
+          "segment": "SPORT|soccer",
+          "samples": 730,
+          "bias": -0.0144,
+          "weight": 1.0,
+          "hitRate": 0.5411,
+          "averagePredicted": 0.5555,
+          "brierScore": 0.251917
+        },
+        {
+          "segment": "MARKET|soccer|TOTAL",
+          "samples": 445,
+          "bias": -0.0304,
+          "weight": 1.0,
+          "hitRate": 0.5596,
+          "averagePredicted": 0.5899,
+          "brierScore": 0.251074
+        },
+        {
+          "segment": "MARKET_DETAIL|soccer|TOTAL_UNDER@3.5",
+          "samples": 170,
+          "bias": -0.0642,
+          "weight": 1.0,
+          "hitRate": 0.5353,
+          "averagePredicted": 0.5995,
+          "brierScore": 0.258604
+        },
+        {
+          "segment": "ODDS|soccer|MID",
+          "samples": 396,
+          "bias": -0.0116,
+          "weight": 1.0,
+          "hitRate": 0.5808,
+          "averagePredicted": 0.5924,
+          "brierScore": 0.250255
+        },
+        {
+          "segment": "DATA_TIER|soccer|MARKET",
+          "samples": 109,
+          "bias": -0.0501,
+          "weight": 0.579,
+          "hitRate": 0.5046,
+          "averagePredicted": 0.5547,
+          "brierScore": 0.246202
+        },
+        {
+          "segment": "PROBABILITY|soccer|P50",
+          "samples": 317,
+          "bias": -0.0123,
+          "weight": 1.0,
+          "hitRate": 0.5457,
+          "averagePredicted": 0.5581,
+          "brierScore": 0.247079
+        },
+        {
+          "segment": "MARKET_TIER|soccer|TOTAL|MARKET",
+          "samples": 71,
+          "bias": -0.0355,
+          "weight": 0.264,
+          "hitRate": 0.5211,
+          "averagePredicted": 0.5566,
+          "brierScore": 0.248915
+        }
+      ],
+      "qualification": {
+        "qualified": false,
+        "failures": [
+          "Недостаточная консервативная вероятность",
+          "Недостаточная расчётная вероятность",
+          "Недостаточное преимущество над рынком",
+          "Недостаточное математическое ожидание",
+          "Недостаточная полнота данных",
+          "Нет независимой статистической модели команд"
+        ]
+      },
+      "alternatives": [
+        {
+          "marketKey": "h2h",
+          "market": "HOME_WIN",
+          "marketFamily": "OUTCOME",
+          "selectionCode": "HOME",
+          "pick": "Победа Auckland FC",
+          "pickRu": "Победа Аукланд ФК",
+          "bookmakerRu": "Бетфаир",
+          "point": null,
+          "bookmakerOdds": 2.28,
+          "odds": 2.28,
+          "bookmaker": "Betfair",
+          "bookmakerKey": "betfair_ex_eu",
+          "oddsLastUpdate": "2027-01-01T02:15:10Z",
+          "oddsAgeMinutes": 0.0,
+          "quoteCount": 19,
+          "modelProbability": 0.440271,
+          "probability": 0.440271,
+          "probabilityPercent": 44.0,
+          "statisticalProbability": 0.409265,
+          "marketProbability": 0.438075,
+          "edge": -0.120727,
+          "edgePercent": -12.07,
+          "expectedValue": -0.276446,
+          "expectedValuePercent": -27.64,
+          "confidence": 31.7,
+          "conservativeProbability": 0.317348,
+          "uncertaintyMargin": 0.122923,
+          "marketStability": 62.9,
+          "reliabilityScore": 38.4993,
+          "marketPolicy": "R14_FOOTBALL_STANDARD_MARKETS_ONLY",
+          "dataTier": "MARKET",
+          "dataQuality": 34.0,
+          "agreement": 91.9,
+          "anomaly": 23.1,
+          "analysisScore": 38.4993,
+          "bestBetScore": 46.7617,
+          "qualification": {
+            "qualified": false,
+            "failures": [
+              "Недостаточная консервативная вероятность",
+              "Недостаточная расчётная вероятность",
+              "Недостаточное преимущество над рынком",
+              "Недостаточное математическое ожидание",
+              "Недостаточная полнота данных",
+              "Нет независимой статистической модели команд"
+            ]
+          }
+        },
+        {
+          "marketKey": "h2h",
+          "market": "AWAY_WIN",
+          "marketFamily": "OUTCOME",
+          "selectionCode": "AWAY",
+          "pick": "Победа Adelaide United",
+          "pickRu": "Победа Аделаиде Юнайтед",
+          "bookmakerRu": "Унибет (Нл)",
+          "point": null,
+          "bookmakerOdds": 3.2,
+          "odds": 3.2,
+          "bookmaker": "Unibet (NL)",
+          "bookmakerKey": "unibet_nl",
+          "oddsLastUpdate": "2027-01-01T02:14:38Z",
+          "oddsAgeMinutes": 0.0,
+          "quoteCount": 19,
+          "modelProbability": 0.304139,
+          "probability": 0.304139,
+          "probabilityPercent": 30.4,
+          "statisticalProbability": 0.336376,
+          "marketProbability": 0.314103,
+          "edge": -0.143528,
+          "edgePercent": -14.35,
+          "expectedValue": -0.45416,
+          "expectedValuePercent": -45.42,
+          "confidence": 17.1,
+          "conservativeProbability": 0.170575,
+          "uncertaintyMargin": 0.133564,
+          "marketStability": 51.2,
+          "reliabilityScore": 18.9665,
+          "marketPolicy": "R14_FOOTBALL_STANDARD_MARKETS_ONLY",
+          "dataTier": "MARKET",
+          "dataQuality": 34.0,
+          "agreement": 92.5,
+          "anomaly": 30.3,
+          "analysisScore": 18.9665,
+          "bestBetScore": 24.3919,
+          "qualification": {
+            "qualified": false,
+            "failures": [
+              "Недостаточная консервативная вероятность",
+              "Недостаточная расчётная вероятность",
+              "Недостаточное преимущество над рынком",
+              "Недостаточное математическое ожидание",
+              "Недостаточная полнота данных",
+              "Линия недостаточно стабильна",
+              "Нет независимой статистической модели команд"
+            ]
+          }
+        },
+        {
+          "marketKey": "totals",
+          "market": "TOTAL_OVER",
+          "marketFamily": "TOTAL",
+          "selectionCode": "OVER",
+          "pick": "Тотал больше 3.5",
+          "pickRu": "Тотал больше 3.5",
+          "bookmakerRu": "Гтбец",
+          "point": 3.5,
+          "bookmakerOdds": 2.29,
+          "odds": 2.29,
+          "bookmaker": "GTbets",
+          "bookmakerKey": "gtbets",
+          "oddsLastUpdate": "2027-01-01T02:15:11Z",
+          "oddsAgeMinutes": 0.0,
+          "quoteCount": 4,
+          "modelProbability": 0.395553,
+          "probability": 0.395553,
+          "probabilityPercent": 39.6,
+          "statisticalProbability": 0.297615,
+          "marketProbability": 0.422754,
+          "edge": -0.158495,
+          "edgePercent": -15.85,
+          "expectedValue": -0.394848,
+          "expectedValuePercent": -39.48,
+          "confidence": 26.4,
+          "conservativeProbability": 0.264258,
+          "uncertaintyMargin": 0.131295,
+          "marketStability": 75.2,
+          "reliabilityScore": 0.7368,
+          "marketPolicy": "R14_FOOTBALL_STANDARD_MARKETS_ONLY",
+          "dataTier": "MARKET",
+          "dataQuality": 34.0,
+          "agreement": 73.2,
+          "anomaly": 16.0,
+          "analysisScore": 0.7368,
+          "bestBetScore": 1.765,
+          "qualification": {
+            "qualified": false,
+            "failures": [
+              "Модель счёта не подтверждает выбранное направление тотала",
+              "Консенсус букмекеров не подтверждает выбранное направление тотала",
+              "Ожидаемая сумма голов недостаточна для ставки на больше",
+              "Недостаточная консервативная вероятность",
+              "Недостаточная расчётная вероятность",
+              "Недостаточное преимущество над рынком",
+              "Недостаточное математическое ожидание",
+              "Недостаточная полнота данных",
+              "Нет независимой статистической модели команд"
+            ]
+          }
+        },
+        {
+          "marketKey": "totals",
+          "market": "TOTAL_UNDER",
+          "marketFamily": "TOTAL",
+          "selectionCode": "UNDER",
+          "pick": "Тотал меньше 2.5",
+          "pickRu": "Тотал меньше 2.5",
+          "bookmakerRu": "Бецсон",
+          "point": 2.5,
+          "bookmakerOdds": 2.52,
+          "odds": 2.52,
+          "bookmaker": "Betsson",
+          "bookmakerKey": "betsson",
+          "oddsLastUpdate": "2027-01-01T02:15:10Z",
+          "oddsAgeMinutes": 0.0,
+          "quoteCount": 5,
+          "modelProbability": 0.371088,
+          "probability": 0.371088,
+          "probabilityPercent": 37.1,
+          "statisticalProbability": 0.480742,
+          "marketProbability": 0.38502,
+          "edge": -0.145226,
+          "edgePercent": -14.52,
+          "expectedValue": -0.395721,
+          "expectedValuePercent": -39.57,
+          "confidence": 24.0,
+          "conservativeProbability": 0.239793,
+          "uncertaintyMargin": 0.131295,
+          "marketStability": 69.1,
+          "reliabilityScore": -2.3378,
+          "marketPolicy": "R14_FOOTBALL_STANDARD_MARKETS_ONLY",
+          "dataTier": "MARKET",
+          "dataQuality": 34.0,
+          "agreement": 79.1,
+          "anomaly": 19.5,
+          "analysisScore": -2.3378,
+          "bestBetScore": -1.7381,
+          "qualification": {
+            "qualified": false,
+            "failures": [
+              "Модель счёта не подтверждает выбранное направление тотала",
+              "Консенсус букмекеров не подтверждает выбранное направление тотала",
+              "Ожидаемая сумма голов слишком высока для ставки на меньше",
+              "Недостаточная консервативная вероятность",
+              "Недостаточная расчётная вероятность",
+              "Недостаточное преимущество над рынком",
+              "Недостаточное математическое ожидание",
+              "Недостаточная полнота данных",
+              "Нет независимой статистической модели команд"
+            ]
+          }
+        }
+      ],
+      "status": "pending",
+      "score": "",
+      "publishedAt": "2027-01-01T02:05:00Z",
+      "settledAt": null,
+      "isBestBet": true,
+      "stake": 0.0,
+      "stakePercent": 0.0,
+      "profit": 0.0,
+      "sourceMarker": "V10_R15F_R3_FINAL_COGNITIVE_PORTFOLIO",
+      "financialMode": "INFORMATIONAL_ONLY",
+      "obviousMarketScore": 63.6321,
+      "strategyQualified": false,
+      "topThreeEligible": true,
+      "premiumQualified": false,
+      "premiumFailures": [
+        "Основной фильтр: Недостаточная консервативная вероятность",
+        "Основной фильтр: Недостаточная расчётная вероятность",
+        "Основной фильтр: Недостаточное преимущество над рынком",
+        "Основной фильтр: Недостаточное математическое ожидание",
+        "Основной фильтр: Недостаточная полнота данных",
+        "Основной фильтр: Нет независимой статистической модели команд",
+        "Нет полноценной истории обеих команд",
+        "Недостаточное качество данных",
+        "Недостаточная консервативная вероятность"
+      ],
+      "publicationTier": "ОСНОВНОЙ",
+      "matchDossier": {
+        "dataTier": "MARKET",
+        "dataQuality": 34.0,
+        "expectedHomeGoals": 1.4563,
+        "expectedAwayGoals": 1.2966,
+        "expectedTotalGoals": 2.753,
+        "homeWinProbability": 0.409265357779564,
+        "drawProbability": 0.2543588565750268,
+        "awayWinProbability": 0.3363757856454093,
+        "mostLikelyScores": [
+          {
+            "score": "1:1",
+            "probability": 0.1204
+          },
+          {
+            "score": "1:0",
+            "probability": 0.0928
+          },
+          {
+            "score": "2:1",
+            "probability": 0.0876
+          },
+          {
+            "score": "0:1",
+            "probability": 0.0826
+          }
+        ],
+        "components": {
+          "marketExpectedHome": 1.4563,
+          "marketExpectedAway": 1.2966,
+          "historyAvailable": false,
+          "homeCanonicalTeamId": null,
+          "awayCanonicalTeamId": null,
+          "homeNameMatch": 0.0,
+          "awayNameMatch": 0.5
+        },
+        "sources": [
+          "Букмекерский консенсус без достаточной истории обеих команд"
+        ]
+      },
+      "selectionRationale": {
+        "reasons": [
+          "Консервативная вероятность 43.7%",
+          "Качество данных 34/100",
+          "Подтверждение 4 букмекерами"
+        ],
+        "rejectedAlternatives": [
+          {
+            "pick": "Победа Аукланд ФК",
+            "probabilityPercent": 31.7,
+            "odds": 2.28,
+            "reason": "Основной фильтр: Недостаточная консервативная вероятность; Основной фильтр: Недостаточная расчётная вероятность; Основной фильтр: Недостаточное преимущество над рынком; Основной фильтр: Недостаточное математическое ожидание; Основной фильтр: Недостаточная полнота данных; Основной фильтр: Нет независимой статистической модели команд; Нет полноценной истории обеих команд; Недостаточное качество данных; Недостаточная консервативная вероятность"
+          },
+          {
+            "pick": "Победа Аделаиде Юнайтед",
+            "probabilityPercent": 17.1,
+            "odds": 3.2,
+            "reason": "Основной фильтр: Недостаточная консервативная вероятность; Основной фильтр: Недостаточная расчётная вероятность; Основной фильтр: Недостаточное преимущество над рынком; Основной фильтр: Недостаточное математическое ожидание; Основной фильтр: Недостаточная полнота данных; Основной фильтр: Линия недостаточно стабильна; Основной фильтр: Нет независимой статистической модели команд; Нет полноценной истории обеих команд; Недостаточное качество данных; Недостаточная консервативная вероятность"
+          },
+          {
+            "pick": "Тотал больше 3.5",
+            "probabilityPercent": 26.4,
+            "odds": 2.29,
+            "reason": "Основной фильтр: Модель счёта не подтверждает выбранное направление тотала; Основной фильтр: Консенсус букмекеров не подтверждает выбранное направление тотала; Основной фильтр: Ожидаемая сумма голов недостаточна для ставки на больше; Основной фильтр: Недостаточная консервативная вероятность; Основной фильтр: Недостаточная расчётная вероятность; Основной фильтр: Недостаточное преимущество над рынком; Основной фильтр: Недостаточное математическое ожидание; Основной фильтр: Недостаточная полнота данных; Основной фильтр: Нет независимой статистической модели команд; Нет полноценной истории обеих команд; Недостаточное качество данных; Недостаточная консервативная вероятность; История и модель голов противоречат направлению тотала"
+          },
+          {
+            "pick": "Тотал меньше 2.5",
+            "probabilityPercent": 24.0,
+            "odds": 2.52,
+            "reason": "Основной фильтр: Модель счёта не подтверждает выбранное направление тотала; Основной фильтр: Консенсус букмекеров не подтверждает выбранное направление тотала; Основной фильтр: Ожидаемая сумма голов слишком высока для ставки на меньше; Основной фильтр: Недостаточная консервативная вероятность; Основной фильтр: Недостаточная расчётная вероятность; Основной фильтр: Недостаточное преимущество над рынком; Основной фильтр: Недостаточное математическое ожидание; Основной фильтр: Недостаточная полнота данных; Основной фильтр: Нет независимой статистической модели команд; Нет полноценной истории обеих команд; Недостаточное качество данных; Недостаточная консервативная вероятность; История и модель голов противоречат направлению тотала"
+          }
+        ]
+      },
+      "fonbetAvailability": "SOURCE_UNAVAILABLE",
+      "operationalDayId": "2026-12-31-MSK-0800",
+      "operationalWindowStart": "2026-12-31T05:00:00Z",
+      "operationalWindowEnd": "2027-01-01T05:00:00Z",
+      "selectionWindowStart": "2027-01-01T02:50:00Z",
+      "selectionWindowEnd": "2027-01-01T05:00:00Z",
+      "selectionWindowPolicy": "ROLLING_PREMATCH_HORIZON_72H_BREADTH_FIRST",
+      "selectionGeneratedAt": "2027-01-01T02:05:00Z",
+      "publicationOperationalDayId": "2026-12-31-MSK-0800",
+      "publicationOperationalWindowStart": "2026-12-31T05:00:00Z",
+      "publicationOperationalWindowEnd": "2027-01-01T05:00:00Z",
+      "sourceAnalysisId": "analysis-72b9db6497aebc0fa4eb",
+      "rankLabel": "Самый надёжный прогноз",
+      "stakeAssignedAt": null,
+      "bankPolicy": "NO_BANK_UNLESS_GUARD_AND_POSITIVE_EV",
+      "statusLabel": "Ожидается",
+      "premiumLabel": null,
+      "batchId": "batch-1b0f582888d82a1a6d05",
+      "batchSequence": 97,
+      "batchStatus": "ACTIVE"
+    }
+  ],
   "dailyAudit": {
-    "status": "NO_CURRENT_PUBLICATION",
-    "schemaValid": true,
-    "publishedCount": 0,
-    "updatedAt": "2026-12-31T21:27:17Z",
-    "reason": "NO_QUALIFIED_EVENTS_IN_CURRENT_OPERATIONAL_DAY"
+    "status": "SKIPPED",
+    "reason": "REQUIRES_15_RECORDS_GOT_1"
   },
   "systemNarrative": {
-    "status": "WAITING_FOR_NEXT_SELECTION",
-    "title": "Формируется новая подборка",
-    "lead": "Официальных прогнозов сейчас нет.",
-    "body": "Система продолжает prematch-поиск и опубликует только матчи, прошедшие полный контроль качества.",
+    "title": "Я проверяю не количество прогнозов, а качество решения",
+    "lead": "Найдено 1 событий, контроль качества прошли 0, опубликовано 1.",
+    "body": "Среднее качество опубликованных данных — 34/100. AI-аудит: SKIPPED. Я сравниваю исходы, тоталы, обе забьют и командные тоталы, а затем учусь на каждом подтверждённом результате.",
+    "focus": [
+      "не повышать уверенность без фактов",
+      "отбрасывать слабые матчи",
+      "снижать повторяющиеся ошибки"
+    ],
+    "tone": "EVIDENCE_FIRST",
     "generatedBy": "DETERMINISTIC_SYSTEM",
-    "updatedAt": "2026-12-31T21:27:17Z"
+    "modelUsed": null,
+    "updatedAt": "2027-01-01T02:05:00Z"
   },
   "shadowLearning": {
     "statistics": {
