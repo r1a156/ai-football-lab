@@ -1,24 +1,173 @@
 {
   "version": "V10_R15F_CF_AI_R1",
-  "operationalDayId": "2026-12-05-MSK-0800",
-  "inputFingerprint": "f0ddfcfb7b238cf9d110018f677435adda4d2ba69257d327ac90b235aa4dd20b",
-  "createdAt": "2026-12-05T07:29:23.852898Z",
+  "operationalDayId": "2027-01-02-MSK-0800",
+  "inputFingerprint": "3e69c8622b09aa272803611acba41a28cc08ff0c7dc7cead7e61367528423dae",
+  "createdAt": "2027-01-02T10:42:37.182230Z",
   "logicalRunConsumed": true,
   "technicalAttempts": 1,
-  "schemaValid": false,
-  "status": "INVALID_RESPONSE_FALLBACK",
   "modelRequested": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
   "modelUsed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-  "requestId": "54e942c6-aff2-4feb-bd02-033be8eba1c3",
+  "requestId": "85ae0646-a838-460d-a135-951c13fa262d",
   "usage": {
-    "prompt_tokens": 19984,
-    "completion_tokens": 3094,
-    "total_tokens": 23078,
+    "prompt_tokens": 19587,
+    "completion_tokens": 1600,
+    "total_tokens": 21187,
     "prompt_tokens_details": {
       "cached_tokens": 0
     },
-    "neurons": 1166.5943603515625
+    "neurons": 850.0281982421875
   },
-  "latencySeconds": 93.819,
-  "error": "CLOUDFLARE_AI_EXPRESS_DISTRIBUTION_INVALID"
+  "latencySeconds": 54.759,
+  "schemaValid": true,
+  "response": {
+    "status": "PASS",
+    "orderedEventIds": [
+      "906346f7b6b9a79b8e1995cdcbfc8120",
+      "19cd4e77eb4b0ccc0a46af26273d2cc6",
+      "af77ba575e7ab544baf7f063b89d1d3c",
+      "ff08e916069f446df13d7d0f27d89022",
+      "04357cc76f851e944bfa1720de056416",
+      "463e4b62d1ce56e5db8c960ad4543782",
+      "4bd66ae5f4eab058b126a6429c2a429f",
+      "8f6ffa84b862696e58ac925c172d29dc",
+      "dfb7f9c3ba3d6e3293e6efd9f2b99f39",
+      "65fb374c9824e5fc73c075002d5bf2d9",
+      "24b0001e0f61d0669a43906bf86fe4ee",
+      "34def6f4750119856258d02831d6c9ea",
+      "c56867f3f674ea9250a42bfb53903091",
+      "cada5c8a52a62c6c13d3afe23ca1b4c5",
+      "21f498137d04d93d35bf418f2a99467a"
+    ],
+    "decisions": [
+      {
+        "eventId": "906346f7b6b9a79b8e1995cdcbfc8120",
+        "selectedMarketKey": "totals",
+        "riskPenalty": 0.01,
+        "reason": "Победа Реннес"
+      },
+      {
+        "eventId": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+        "selectedMarketKey": "totals",
+        "riskPenalty": 0.02,
+        "reason": "Победа Лазио"
+      },
+      {
+        "eventId": "af77ba575e7ab544baf7f063b89d1d3c",
+        "selectedMarketKey": "totals",
+        "riskPenalty": 0.03,
+        "reason": "Тотал больше 1.5"
+      },
+      {
+        "eventId": "ff08e916069f446df13d7d0f27d89022",
+        "selectedMarketKey": "totals",
+        "riskPenalty": 0.04,
+        "reason": "Тотал больше 2.5"
+      },
+      {
+        "eventId": "04357cc76f851e944bfa1720de056416",
+        "selectedMarketKey": "totals",
+        "riskPenalty": 0.05,
+        "reason": "Тотал меньше 3.5"
+      },
+      {
+        "eventId": "463e4b62d1ce56e5db8c960ad4543782",
+        "selectedMarketKey": "totals",
+        "riskPenalty": 0.06,
+        "reason": "Тотал меньше 3.5"
+      },
+      {
+        "eventId": "4bd66ae5f4eab058b126a6429c2a429f",
+        "selectedMarketKey": "totals",
+        "riskPenalty": 0.07,
+        "reason": "Тотал меньше 2.5"
+      },
+      {
+        "eventId": "8f6ffa84b862696e58ac925c172d29dc",
+        "selectedMarketKey": "h2h",
+        "riskPenalty": 0.08,
+        "reason": "Победа Лориент"
+      },
+      {
+        "eventId": "dfb7f9c3ba3d6e3293e6efd9f2b99f39",
+        "selectedMarketKey": "totals",
+        "riskPenalty": 0.01,
+        "reason": "Тотал меньше 2.5"
+      },
+      {
+        "eventId": "65fb374c9824e5fc73c075002d5bf2d9",
+        "selectedMarketKey": "h2h",
+        "riskPenalty": 0.02,
+        "reason": "Победа Брентфорд"
+      },
+      {
+        "eventId": "24b0001e0f61d0669a43906bf86fe4ee",
+        "selectedMarketKey": "h2h",
+        "riskPenalty": 0.03,
+        "reason": "Победа Монтпеллиер"
+      },
+      {
+        "eventId": "34def6f4750119856258d02831d6c9ea",
+        "selectedMarketKey": "h2h",
+        "riskPenalty": 0.04,
+        "reason": "Победа Реал Сокиедад"
+      },
+      {
+        "eventId": "c56867f3f674ea9250a42bfb53903091",
+        "selectedMarketKey": "h2h",
+        "riskPenalty": 0.05,
+        "reason": "Победа АК Милан"
+      },
+      {
+        "eventId": "cada5c8a52a62c6c13d3afe23ca1b4c5",
+        "selectedMarketKey": "h2h",
+        "riskPenalty": 0.06,
+        "reason": "Победа Ноттингхам Форест"
+      },
+      {
+        "eventId": "21f498137d04d93d35bf418f2a99467a",
+        "selectedMarketKey": "h2h",
+        "riskPenalty": 0.07,
+        "reason": "Победа Ас Монако"
+      }
+    ],
+    "topSingles": [
+      "906346f7b6b9a79b8e1995cdcbfc8120",
+      "19cd4e77eb4b0ccc0a46af26273d2cc6",
+      "af77ba575e7ab544baf7f063b89d1d3c"
+    ],
+    "expresses": {
+      "A": [
+        "906346f7b6b9a79b8e1995cdcbfc8120",
+        "19cd4e77eb4b0ccc0a46af26273d2cc6",
+        "af77ba575e7ab544baf7f063b89d1d3c",
+        "ff08e916069f446df13d7d0f27d89022",
+        "04357cc76f851e944bfa1720de056416"
+      ],
+      "B": [
+        "463e4b62d1ce56e5db8c960ad4543782",
+        "4bd66ae5f4eab058b126a6429c2a429f",
+        "8f6ffa84b862696e58ac925c172d29dc",
+        "dfb7f9c3ba3d6e3293e6efd9f2b99f39",
+        "65fb374c9824e5fc73c075002d5bf2d9"
+      ],
+      "C": [
+        "24b0001e0f61d0669a43906bf86fe4ee",
+        "34def6f4750119856258d02831d6c9ea",
+        "c56867f3f674ea9250a42bfb53903091",
+        "cada5c8a52a62c6c13d3afe23ca1b4c5",
+        "21f498137d04d93d35bf418f2a99467a"
+      ]
+    },
+    "systemMessage": {
+      "title": "Проверка завершена",
+      "lead": "Система проверила все события и определила лучшие ординары и экспрессы",
+      "body": "Система проанализировала все 15 событий и определила лучшие ординары и экспрессы. Рекомендуем обратить внимание на топ-3 ординара и экспрессы A, B и C.",
+      "focus": [
+        "906346f7b6b9a79b8e1995cdcbfc8120",
+        "19cd4e77eb4b0ccc0a46af26273d2cc6",
+        "af77ba575e7ab544baf7f063b89d1d3c"
+      ]
+    },
+    "globalWarnings": []
+  }
 }
